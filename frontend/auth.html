@@ -1,0 +1,963 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tài khoản Thành viên | VELOUR Fashion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      background: #FDFBF7;
+      font-family: var(--font-body);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .auth-page-wrapper {
+      width: 100%;
+      min-height: 100vh;
+      display: flex;
+    }
+
+    /* CỘT TRÁI: 3D LUXURY FASHION STAGE VỚI THREE.JS */
+    .auth-visual-column {
+      flex: 1.1;
+      background: #111113;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 60px 64px;
+      color: #ffffff;
+      overflow: hidden;
+    }
+
+    #auth-3d-canvas-container {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+      pointer-events: all;
+      cursor: grab;
+    }
+
+    #auth-3d-canvas-container:active {
+      cursor: grabbing;
+    }
+
+    .auth-3d-hint {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: rgba(182, 155, 114, 0.12);
+      border: 1px solid rgba(182, 155, 114, 0.3);
+      padding: 6px 14px;
+      border-radius: 20px;
+      margin-top: 14px;
+      backdrop-filter: blur(4px);
+    }
+
+    .auth-visual-inner {
+      position: relative;
+      z-index: 2;
+      pointer-events: none;
+    }
+
+    .auth-brand-logo, .auth-3d-hint {
+      pointer-events: auto;
+    }
+
+    .auth-brand-logo {
+      font-family: var(--font-display);
+      font-size: 36px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      color: #fff;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .auth-brand-logo span { color: var(--accent); }
+
+    .auth-brand-tagline {
+      font-size: 13px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      opacity: 0.8;
+      margin-top: 6px;
+    }
+
+    .auth-visual-quote {
+      font-family: var(--font-display);
+      font-style: italic;
+      font-size: 24px;
+      line-height: 1.5;
+      margin-top: 24px;
+      max-width: 460px;
+    }
+
+    .auth-member-perks {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 12px;
+      padding: 24px;
+      max-width: 460px;
+    }
+
+    .perk-item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      font-size: 14px;
+    }
+
+    .perk-icon-wrap {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: rgba(201, 164, 106, 0.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    /* CỘT PHẢI: FORM CHUYÊN NGHIỆP */
+    .auth-form-column {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 48px 72px;
+      background: #ffffff;
+      position: relative;
+    }
+
+    .auth-top-nav {
+      position: absolute;
+      top: 36px;
+      left: 72px;
+      right: 72px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .auth-back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+    .auth-back-link:hover { color: var(--black); }
+
+    .auth-nav-admin {
+      font-size: 13px;
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .auth-tabs-header {
+      display: inline-flex;
+      background: #F4F2EC;
+      padding: 6px;
+      border-radius: 40px;
+      margin-bottom: 32px;
+      margin-top: 40px;
+      border: 1px solid rgba(0, 0, 0, 0.04);
+      gap: 6px;
+      align-self: flex-start;
+    }
+
+    .auth-tab-btn {
+      background: transparent;
+      border: none;
+      padding: 10px 24px;
+      font-size: 15px;
+      font-weight: 600;
+      font-family: var(--font-body);
+      color: var(--text-secondary);
+      cursor: pointer;
+      border-radius: 30px;
+      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .auth-tab-btn:hover {
+      color: var(--black);
+    }
+
+    .auth-tab-btn.active {
+      color: var(--black);
+      background: #ffffff;
+      box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    }
+
+    /* Bo tròn các trường nhập liệu và nút bấm trong auth */
+    .auth-form-column .form-input {
+      border-radius: 14px;
+      padding: 14px 20px;
+      background: #FAFAFA;
+      border: 1.5px solid #E8E8E8;
+      font-size: 15px;
+      transition: all 0.25s ease;
+    }
+
+    .auth-form-column .form-input:focus {
+      background: #ffffff;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 4px rgba(182, 155, 114, 0.15);
+    }
+
+    .auth-form-column .btn-primary {
+      border-radius: 14px;
+      box-shadow: 0 6px 20px rgba(182, 155, 114, 0.25);
+      transition: all 0.3s ease;
+    }
+
+    .auth-form-column .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(182, 155, 114, 0.35);
+    }
+
+    .auth-form-column .sample-box {
+      border-radius: 14px !important;
+    }
+
+    .auth-form-column .sample-btn {
+      border-radius: 20px !important;
+    }
+
+    @media (max-width: 992px) {
+      .auth-page-wrapper { flex-direction: column; }
+      .auth-visual-column { display: none; }
+      .auth-form-column { padding: 80px 24px 40px; min-height: 100vh; }
+      .auth-top-nav { left: 24px; right: 24px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="auth-page-wrapper">
+
+    <!-- CỘT 1: HÌNH ẢNH LOOKBOOK THỜI TRANG CAO CẤP VỚI KHÔNG GIAN 3D INTERACTIVE -->
+    <div class="auth-visual-column">
+      <div id="auth-3d-canvas-container"></div>
+
+      <div class="auth-visual-inner">
+        <a href="index.html" class="auth-brand-logo">VELOUR<span>.</span></a>
+        <div class="auth-brand-tagline">Haute Couture & Ready-to-Wear</div>
+        <div class="auth-3d-hint">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+          Mô hình 3D Mannequin mặc váy dạ hội Couture (Kéo xoay 360°)
+        </div>
+        <div class="auth-visual-quote">
+          "Phong cách là một phương thức để nói lên bạn là ai mà không cần phải cất lời."
+        </div>
+        <div style="font-size: 14px; opacity: 0.8; margin-top: 8px;">— Rachel Zoe</div>
+      </div>
+
+      <div class="auth-visual-inner auth-member-perks">
+        <div style="font-weight: 700; font-size: 15px; letter-spacing: 0.5px; margin-bottom: 4px;">ĐẶC QUYỀN HỘI VIÊN VELOUR</div>
+        
+        <div class="perk-item">
+          <div class="perk-icon-wrap">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+          </div>
+          <div>Sản phẩm chính hãng thiết kế & may đo chuẩn mực</div>
+        </div>
+
+        <div class="perk-item">
+          <div class="perk-icon-wrap">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <div>Tích điểm chi tiêu nâng hạng thành viên: Bạc, Vàng, Kim Cương</div>
+        </div>
+
+        <div class="perk-item">
+          <div class="perk-icon-wrap">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="13" x="1" y="6" rx="2"/><circle cx="16" cy="18" r="2"/><circle cx="6" cy="18" r="2"/><path d="M17 9h4l2 4v5h-2"/></svg>
+          </div>
+          <div>Miễn phí vận chuyển toàn quốc cho đơn từ 500.000 ₫</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CỘT 2: FORM ĐĂNG NHẬP / ĐĂNG KÝ -->
+    <div class="auth-form-column">
+      <div class="auth-top-nav">
+        <a href="index.html" class="auth-back-link">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+          Trang chủ cửa hàng
+        </a>
+        <a href="admin.html" class="auth-nav-admin">Cổng Quản trị viên →</a>
+      </div>
+
+      <!-- VIEW KHI ĐÃ ĐĂNG NHẬP -->
+      <div id="auth-panel-active" style="display: none;">
+        <div style="margin-bottom: 24px;">
+          <div style="display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px; background: rgba(46, 125, 50, 0.1); color: #2E7D32; border-radius: 20px; font-size: 12px; font-weight: 600; margin-bottom: 12px;">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            Đang trực tuyến
+          </div>
+          <h2 style="font-family: var(--font-display); font-size: 26px; font-weight: 700; color: var(--black); margin-bottom: 6px;">Tài khoản thành viên</h2>
+          <p style="font-size: 14px; color: var(--text-secondary);">Bạn hiện đang đăng nhập vào hệ thống VELOUR Fashion</p>
+        </div>
+
+        <div style="background: #FDFBF7; border: 1px solid var(--border); border-radius: 12px; padding: 22px; margin-bottom: 24px;">
+          <div style="display: flex; align-items: center; gap: 16px; border-bottom: 1px solid var(--border); padding-bottom: 16px; margin-bottom: 16px;">
+            <div id="active-user-avatar" style="width: 54px; height: 54px; border-radius: 50%; background: var(--accent); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 700;">
+              U
+            </div>
+            <div>
+              <div id="active-user-name" style="font-size: 18px; font-weight: 700; color: var(--black);">Khách hàng</div>
+              <div style="display: flex; align-items: center; gap: 8px; margin-top: 4px;">
+                <span id="active-user-rank" class="badge badge-gold" style="font-size: 11px;">Thành viên</span>
+                <span id="active-user-id" class="badge badge-info" style="font-size: 11px;">KH000</span>
+              </div>
+            </div>
+          </div>
+
+          <div style="font-size: 13px; line-height: 2.1; color: var(--text-secondary);">
+            <div><strong>Email:</strong> <span id="active-user-email">-</span></div>
+            <div><strong>Số điện thoại:</strong> <span id="active-user-phone">-</span></div>
+            <div><strong>Địa chỉ:</strong> <span id="active-user-address">-</span></div>
+          </div>
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 12px; margin-bottom: 20px;">
+          <a href="index.html" class="btn btn-primary w-full" style="padding: 14px; font-size: 14px; font-weight: 700; text-align: center; display: flex; align-items: center; justify-content: center; gap: 8px; text-decoration: none;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            Về trang chủ mua sắm
+          </a>
+          <a href="order-tracking.html" class="btn btn-secondary w-full" style="padding: 14px; font-size: 14px; font-weight: 600; text-align: center; display: flex; align-items: center; justify-content: center; gap: 8px; text-decoration: none;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 14 14"/></svg>
+            Tra cứu đơn hàng của tôi
+          </a>
+          <button type="button" onclick="handleCustomerLogout(true)" class="btn btn-outline w-full" style="padding: 14px; font-size: 14px; font-weight: 600; color: var(--danger); border-color: var(--danger); display: flex; align-items: center; justify-content: center; gap: 8px;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+            Đăng xuất tài khoản
+          </button>
+        </div>
+
+        <div style="text-align: center; font-size: 13px; color: var(--text-secondary);">
+          Muốn đăng nhập tài khoản khác? 
+          <a href="javascript:void(0)" onclick="handleSwitchCustomer()" style="color: var(--accent); font-weight: 600;">Bấm vào đây</a>
+        </div>
+      </div>
+
+      <!-- TABS CHUYỂN ĐỔI -->
+      <div class="auth-tabs-header">
+        <button type="button" class="auth-tab-btn active" id="btn-tab-login" onclick="switchAuthTab('login')">
+          Đăng nhập
+        </button>
+        <button type="button" class="auth-tab-btn" id="btn-tab-register" onclick="switchAuthTab('register')">
+          Đăng ký tài khoản
+        </button>
+      </div>
+
+      <!-- FORM 1: ĐĂNG NHẬP -->
+      <div id="auth-panel-login">
+        <div style="margin-bottom: 24px;">
+          <h2 style="font-family: var(--font-display); font-size: 26px; font-weight: 700; color: var(--black); margin-bottom: 6px;">Chào mừng trở lại</h2>
+          <p style="font-size: 14px; color: var(--text-secondary);">Vui lòng nhập Email hoặc Số điện thoại để truy cập tài khoản</p>
+        </div>
+
+        <form onsubmit="handlePageLogin(event)">
+          <div class="form-group" style="margin-bottom: 18px;">
+            <label class="form-label required" for="page-login-identifier">Email hoặc Số điện thoại</label>
+            <input type="text" id="page-login-identifier" class="form-input" placeholder="kh001@example.com hoặc 0900197531" required>
+          </div>
+
+          <div class="form-group" style="margin-bottom: 16px;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px;">
+              <label class="form-label required" for="page-login-pass" style="margin-bottom: 0;">Mật khẩu</label>
+              <a href="javascript:void(0)" onclick="showToast('Vui lòng liên hệ Hotline 1900 6868 để đặt lại mật khẩu', 'info')" style="font-size: 12px; color: var(--accent); text-decoration: none;">Quên mật khẩu?</a>
+            </div>
+            <input type="password" id="page-login-pass" class="form-input" placeholder="Nhập mật khẩu" required>
+          </div>
+
+          <!-- Gợi ý tài khoản mẫu 1 chạm -->
+          <div class="sample-box" style="background: #F8F9FA; border: 1px dashed var(--border); border-radius: 14px; padding: 12px 18px; font-size: 13px; color: var(--text-secondary); margin-bottom: 24px; display: flex; align-items: center; justify-content: space-between;">
+            <div>Tài khoản mẫu: <strong>kh001@example.com</strong></div>
+            <button type="button" onclick="fillPageSampleCustomer('kh001@example.com', '123456')" class="btn btn-secondary btn-sm sample-btn" style="padding: 6px 16px; font-size: 12px; border-radius: 20px;">
+              Điền nhanh
+            </button>
+          </div>
+
+          <button type="submit" id="btn-page-login-submit" class="btn btn-primary w-full" style="padding: 16px; font-size: 15px; font-weight: 700; margin-bottom: 20px;">
+            Đăng nhập tài khoản
+          </button>
+
+          <div style="text-align: center; font-size: 14px; color: var(--text-secondary);">
+            Chưa có tài khoản thành viên? 
+            <a href="javascript:void(0)" onclick="switchAuthTab('register')" style="color: var(--accent); font-weight: 600;">Đăng ký ngay</a>
+          </div>
+        </form>
+      </div>
+
+      <!-- FORM 2: ĐĂNG KÝ -->
+      <div id="auth-panel-register" style="display: none;">
+        <div style="margin-bottom: 20px;">
+          <h2 style="font-family: var(--font-display); font-size: 26px; font-weight: 700; color: var(--black); margin-bottom: 6px;">Đăng ký thành viên</h2>
+          <p style="font-size: 14px; color: var(--text-secondary);">Điền thông tin để tạo tài khoản và nhận ưu đãi độc quyền</p>
+        </div>
+
+        <form onsubmit="handlePageRegister(event)">
+          <div class="form-group" style="margin-bottom: 14px;">
+            <label class="form-label required" for="page-reg-name">Họ và tên</label>
+            <input type="text" id="page-reg-name" class="form-input" placeholder="Ví dụ: Nguyễn Văn A" required>
+          </div>
+
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 14px;">
+            <div class="form-group">
+              <label class="form-label required" for="page-reg-email">Email</label>
+              <input type="email" id="page-reg-email" class="form-input" placeholder="vidu@gmail.com" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label required" for="page-reg-phone">Số điện thoại</label>
+              <input type="tel" id="page-reg-phone" class="form-input" placeholder="0912345678" required>
+            </div>
+          </div>
+
+          <div class="form-group" style="margin-bottom: 14px;">
+            <label class="form-label required" for="page-reg-pass">Mật khẩu (tối thiểu 6 ký tự)</label>
+            <input type="password" id="page-reg-pass" class="form-input" placeholder="••••••••" minlength="6" required>
+          </div>
+
+          <div class="form-group" style="margin-bottom: 20px;">
+            <label class="form-label" for="page-reg-address">Địa chỉ nhận hàng mặc định</label>
+            <input type="text" id="page-reg-address" class="form-input" placeholder="Số nhà, tên đường, phường, quận/huyện, TP">
+          </div>
+
+          <button type="submit" id="btn-page-reg-submit" class="btn btn-primary w-full" style="padding: 16px; font-size: 15px; font-weight: 700; margin-bottom: 20px;">
+            Hoàn tất tạo tài khoản
+          </button>
+
+          <div style="text-align: center; font-size: 14px; color: var(--text-secondary);">
+            Đã có tài khoản? 
+            <a href="javascript:void(0)" onclick="switchAuthTab('login')" style="color: var(--accent); font-weight: 600;">Đăng nhập</a>
+          </div>
+        </form>
+      </div>
+
+    </div>
+
+  </div>
+
+  <div id="toast-container"></div>
+
+  <!-- SCRIPTS -->
+  <script src="js/api.js"></script>
+  <script src="js/utils.js"></script>
+  <script>
+    function checkLoggedInState() {
+      const customer = (typeof CustomerSession !== 'undefined') ? CustomerSession.get() : null;
+      const activePanel = document.getElementById('auth-panel-active');
+      const loginPanel = document.getElementById('auth-panel-login');
+      const regPanel = document.getElementById('auth-panel-register');
+      const tabsHeader = document.querySelector('.auth-tabs-header');
+
+      if (customer && customer.ho_ten) {
+        if (tabsHeader) tabsHeader.style.display = 'none';
+        if (loginPanel) loginPanel.style.display = 'none';
+        if (regPanel) regPanel.style.display = 'none';
+        if (activePanel) {
+          activePanel.style.display = 'block';
+          document.getElementById('active-user-name').textContent = customer.ho_ten || 'Khách hàng';
+          document.getElementById('active-user-avatar').textContent = (customer.ho_ten || 'K').charAt(0).toUpperCase();
+          document.getElementById('active-user-id').textContent = customer._id || '-';
+          document.getElementById('active-user-rank').textContent = customer.hang_tv || 'Thành viên';
+          document.getElementById('active-user-email').textContent = customer.email || '-';
+          document.getElementById('active-user-phone').textContent = customer.so_dien_thoai || '-';
+          document.getElementById('active-user-address').textContent = customer.dia_chi || 'Chưa cập nhật';
+        }
+      } else {
+        if (tabsHeader) tabsHeader.style.display = 'flex';
+        if (activePanel) activePanel.style.display = 'none';
+        const urlParams = new URLSearchParams(window.location.search);
+        if (urlParams.get('tab') === 'register') {
+          switchAuthTab('register');
+        } else {
+          switchAuthTab('login');
+        }
+      }
+    }
+
+    function handleSwitchCustomer() {
+      if (typeof CustomerSession !== 'undefined') CustomerSession.clear();
+      checkLoggedInState();
+      switchAuthTab('login');
+      showToast('Vui lòng nhập thông tin tài khoản khác', 'info');
+    }
+
+    function switchAuthTab(tab) {
+      const loginPanel = document.getElementById('auth-panel-login');
+      const regPanel = document.getElementById('auth-panel-register');
+      const loginBtn = document.getElementById('btn-tab-login');
+      const regBtn = document.getElementById('btn-tab-register');
+
+      if (tab === 'login') {
+        if (loginPanel) loginPanel.style.display = 'block';
+        if (regPanel) regPanel.style.display = 'none';
+        if (loginBtn) loginBtn.classList.add('active');
+        if (regBtn) regBtn.classList.remove('active');
+      } else {
+        if (loginPanel) loginPanel.style.display = 'none';
+        if (regPanel) regPanel.style.display = 'block';
+        if (loginBtn) loginBtn.classList.remove('active');
+        if (regBtn) regBtn.classList.add('active');
+      }
+    }
+
+    function fillPageSampleCustomer(email, pass) {
+      document.getElementById('page-login-identifier').value = email;
+      document.getElementById('page-login-pass').value = pass;
+    }
+
+    async function handlePageLogin(e) {
+      e.preventDefault();
+      const identifier = document.getElementById('page-login-identifier').value.trim();
+      const password = document.getElementById('page-login-pass').value;
+      const btn = document.getElementById('btn-page-login-submit');
+
+      btn.disabled = true;
+      btn.textContent = 'Đang đăng nhập...';
+
+      try {
+        const res = await CustomerAuthAPI.login(identifier, password);
+        if (res.success && res.data) {
+          CustomerSession.set(res.data.token, res.data.customer);
+          showToast(`Đăng nhập thành công! Xin chào ${res.data.customer.ho_ten}`, 'success');
+          
+          setTimeout(() => {
+            const urlParams = new URLSearchParams(window.location.search);
+            const redirectParam = urlParams.get('redirect');
+            if (redirectParam && !redirectParam.includes('auth.html') && !redirectParam.includes('admin.html')) {
+              window.location.href = redirectParam;
+            } else {
+              window.location.href = 'index.html';
+            }
+          }, 800);
+        } else {
+          showToast(res.message || 'Đăng nhập không thành công', 'error');
+        }
+      } catch (err) {
+        showToast(err.message || 'Lỗi kết nối máy chủ', 'error');
+      } finally {
+        btn.disabled = false;
+        btn.textContent = 'Đăng nhập tài khoản';
+      }
+    }
+
+    async function handlePageRegister(e) {
+      e.preventDefault();
+      const ho_ten = document.getElementById('page-reg-name').value.trim();
+      const email = document.getElementById('page-reg-email').value.trim();
+      const so_dien_thoai = document.getElementById('page-reg-phone').value.trim();
+      const mat_khau = document.getElementById('page-reg-pass').value;
+      const dia_chi = document.getElementById('page-reg-address').value.trim();
+      const btn = document.getElementById('btn-page-reg-submit');
+
+      btn.disabled = true;
+      btn.textContent = 'Đang xử lý tạo tài khoản...';
+
+      try {
+        const res = await CustomerAuthAPI.register({ ho_ten, email, so_dien_thoai, mat_khau, dia_chi });
+        if (res.success && res.data) {
+          CustomerSession.set(res.data.token, res.data.customer);
+          showToast(`Chào mừng thành viên mới: ${res.data.customer.ho_ten}!`, 'success');
+          setTimeout(() => {
+            window.location.href = 'index.html';
+          }, 800);
+        } else {
+          showToast(res.message || 'Đăng ký không thành công', 'error');
+        }
+      } catch (err) {
+        showToast(err.message || 'Lỗi kết nối máy chủ', 'error');
+      } finally {
+        btn.disabled = false;
+        btn.textContent = 'Hoàn tất tạo tài khoản';
+      }
+    }
+
+    // Khởi tạo trạng thái khi tải trang
+    window.addEventListener('DOMContentLoaded', () => {
+      checkLoggedInState();
+    });
+  </script>
+
+  <!-- Three.js Engine for 3D Visual Column -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script>
+    // =========================================================================
+    // 3D HAUTE COUTURE MANNEQUIN STAGE (THREE.JS)
+    // =========================================================================
+    (function initAuth3D() {
+      const container = document.getElementById('auth-3d-canvas-container');
+      if (!container || typeof THREE === 'undefined') return;
+
+      const scene = new THREE.Scene();
+      scene.fog = new THREE.FogExp2(0x111113, 0.04);
+
+      const camera = new THREE.PerspectiveCamera(45, container.clientWidth / container.clientHeight, 0.1, 100);
+      camera.position.set(0, 1.2, 5.5);
+
+      const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+      renderer.setSize(container.clientWidth, container.clientHeight);
+      renderer.shadowMap.enabled = true;
+      renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+      container.appendChild(renderer.domElement);
+
+      // LIGHTING
+      const ambientLight = new THREE.AmbientLight(0xffffff, 0.6);
+      scene.add(ambientLight);
+
+      // Gold key light
+      const keyLight = new THREE.SpotLight(0xD4AF37, 2.5);
+      keyLight.position.set(3, 5, 4);
+      keyLight.angle = Math.PI / 4;
+      keyLight.penumbra = 0.8;
+      keyLight.castShadow = true;
+      scene.add(keyLight);
+
+      // Cool rim light
+      const rimLight = new THREE.DirectionalLight(0xA0B2C6, 1.2);
+      rimLight.position.set(-4, 3, -3);
+      scene.add(rimLight);
+
+      // Warm ground bounce
+      const bounceLight = new THREE.PointLight(0xB69B72, 1.0, 10);
+      bounceLight.position.set(0, -1, 2);
+      scene.add(bounceLight);
+
+      // LUXURY STAGE PLATFORM (Circular Pedestal)
+      const pedestalGeo = new THREE.CylinderGeometry(1.6, 1.8, 0.15, 64);
+      const pedestalMat = new THREE.MeshStandardMaterial({
+        color: 0x1a1a1e,
+        metalness: 0.85,
+        roughness: 0.25
+      });
+      const pedestal = new THREE.Mesh(pedestalGeo, pedestalMat);
+      pedestal.position.y = -1.65;
+      pedestal.receiveShadow = true;
+      scene.add(pedestal);
+
+      // Gold Pedestal Ring
+      const ringGeo = new THREE.TorusGeometry(1.62, 0.02, 16, 100);
+      const ringMat = new THREE.MeshStandardMaterial({
+        color: 0xD4AF37,
+        metalness: 0.95,
+        roughness: 0.15,
+        emissive: 0x735c18,
+        emissiveIntensity: 0.3
+      });
+      const goldRing = new THREE.Mesh(ringGeo, ringMat);
+      goldRing.rotation.x = Math.PI / 2;
+      goldRing.position.y = -1.57;
+      scene.add(goldRing);
+
+      // HAUTE COUTURE FASHION MANNEQUIN (Geometric Form)
+      const mannequinGroup = new THREE.Group();
+
+      // MATERIALS
+      const mannequinMat = new THREE.MeshStandardMaterial({
+        color: 0x1f1f23,
+        metalness: 0.65,
+        roughness: 0.35
+      });
+
+      const goldTrimMat = new THREE.MeshStandardMaterial({
+        color: 0xE6C875,
+        metalness: 0.95,
+        roughness: 0.18,
+        emissive: 0x5a4812,
+        emissiveIntensity: 0.25
+      });
+
+      // Velvet / Satin luxury gown material (Deep Royal Noir & Gold Sheen)
+      const gownFabricMat = new THREE.MeshPhysicalMaterial({
+        color: 0x151518,
+        roughness: 0.38,
+        metalness: 0.12,
+        clearcoat: 0.7,
+        clearcoatRoughness: 0.25,
+        sheen: 1.0,
+        sheenColor: new THREE.Color(0xD4AF37),
+        side: THREE.DoubleSide
+      });
+
+      // Champagne Gold Silk for Belt & Accent
+      const silkGoldMat = new THREE.MeshStandardMaterial({
+        color: 0xC9A86A,
+        metalness: 0.85,
+        roughness: 0.28
+      });
+
+      // 1. Mannequin Stand Pole & Base Connector
+      const standPoleGeo = new THREE.CylinderGeometry(0.022, 0.022, 2.3, 32);
+      const standPole = new THREE.Mesh(standPoleGeo, goldTrimMat);
+      standPole.position.y = -0.55;
+      mannequinGroup.add(standPole);
+
+      // Gold Neck & Head Crown Finial
+      const neckGeo = new THREE.CylinderGeometry(0.09, 0.11, 0.28, 32);
+      const neck = new THREE.Mesh(neckGeo, mannequinMat);
+      neck.position.y = 1.05;
+      mannequinGroup.add(neck);
+
+      const collarChokerGeo = new THREE.TorusGeometry(0.105, 0.015, 16, 40);
+      const collarChoker = new THREE.Mesh(collarChokerGeo, goldTrimMat);
+      collarChoker.rotation.x = Math.PI / 2;
+      collarChoker.position.y = 0.98;
+      mannequinGroup.add(collarChoker);
+
+      const crownFinialGeo = new THREE.SphereGeometry(0.1, 32, 32);
+      crownFinialGeo.scale(1, 0.6, 1);
+      const crownFinial = new THREE.Mesh(crownFinialGeo, goldTrimMat);
+      crownFinial.position.y = 1.22;
+      mannequinGroup.add(crownFinial);
+
+      // 2. Torso / Mannequin Body Foundation
+      // Upper Chest / Bustier (Corset Dress Top)
+      const bustGeo = new THREE.CylinderGeometry(0.36, 0.30, 0.42, 36);
+      const bust = new THREE.Mesh(bustGeo, gownFabricMat);
+      bust.position.y = 0.72;
+      bust.castShadow = true;
+      mannequinGroup.add(bust);
+
+      // Sweetheart Neckline Cups
+      const leftCupGeo = new THREE.SphereGeometry(0.14, 32, 16, 0, Math.PI * 2, 0, Math.PI * 0.6);
+      const leftCup = new THREE.Mesh(leftCupGeo, gownFabricMat);
+      leftCup.position.set(-0.13, 0.78, 0.18);
+      leftCup.rotation.x = 0.35;
+      mannequinGroup.add(leftCup);
+
+      const rightCup = leftCup.clone();
+      rightCup.position.x = 0.13;
+      mannequinGroup.add(rightCup);
+
+      // Tailored Shoulders
+      const leftShoulderGeo = new THREE.SphereGeometry(0.1, 32, 32);
+      const leftShoulder = new THREE.Mesh(leftShoulderGeo, mannequinMat);
+      leftShoulder.position.set(-0.38, 0.88, 0);
+      mannequinGroup.add(leftShoulder);
+
+      const rightShoulder = leftShoulder.clone();
+      rightShoulder.position.x = 0.38;
+      mannequinGroup.add(rightShoulder);
+
+      // Slim Elegant Waist (Corset Bodice)
+      const waistGeo = new THREE.CylinderGeometry(0.28, 0.24, 0.32, 36);
+      const waist = new THREE.Mesh(waistGeo, gownFabricMat);
+      waist.position.y = 0.38;
+      waist.castShadow = true;
+      mannequinGroup.add(waist);
+
+      // Gold Belt with Velour Monogram Buckle
+      const beltGeo = new THREE.TorusGeometry(0.265, 0.022, 16, 50);
+      const belt = new THREE.Mesh(beltGeo, silkGoldMat);
+      belt.rotation.x = Math.PI / 2;
+      belt.position.y = 0.25;
+      mannequinGroup.add(belt);
+
+      const buckleGeo = new THREE.BoxGeometry(0.08, 0.06, 0.03);
+      const buckle = new THREE.Mesh(buckleGeo, goldTrimMat);
+      buckle.position.set(0, 0.25, 0.28);
+      mannequinGroup.add(buckle);
+
+      // 3. ELEGANT DRAPED GOWN / BALL SKIRT (Váy dạ hội lộng lẫy xòe mềm mại)
+      // Upper Flute of the Skirt (Hông váy ôm nhẹ)
+      const upperSkirtGeo = new THREE.CylinderGeometry(0.25, 0.52, 0.55, 48, 1, true);
+      const upperSkirt = new THREE.Mesh(upperSkirtGeo, gownFabricMat);
+      upperSkirt.position.y = -0.02;
+      upperSkirt.castShadow = true;
+      mannequinGroup.add(upperSkirt);
+
+      // Main Flared Ballgown Skirt with Flutes (Tùng váy xòe lớn)
+      const skirtGeo = new THREE.CylinderGeometry(0.51, 1.15, 1.1, 64, 16, true);
+      // Áp dụng gợn sóng xếp ly tự nhiên (natural fabric pleats)
+      const pos = skirtGeo.attributes.position;
+      for (let i = 0; i < pos.count; i++) {
+        const x = pos.getX(i);
+        const y = pos.getY(i);
+        const z = pos.getZ(i);
+        const angle = Math.atan2(z, x);
+        const radius = Math.sqrt(x * x + z * z);
+        // Tạo 12 nếp gấp lượn sóng couture (ripples) càng xuống dưới càng bồng bềnh
+        const pleatFactor = (0.55 - y) * 0.075;
+        const wave = Math.sin(angle * 12) * pleatFactor;
+        const newRadius = radius + wave;
+        pos.setX(i, Math.cos(angle) * newRadius);
+        pos.setZ(i, Math.sin(angle) * newRadius);
+      }
+      skirtGeo.computeVertexNormals();
+      const mainSkirt = new THREE.Mesh(skirtGeo, gownFabricMat);
+      mainSkirt.position.y = -0.78;
+      mainSkirt.castShadow = true;
+      mannequinGroup.add(mainSkirt);
+
+      // Golden Hem Lining at bottom of dress (Viền chân váy ánh vàng)
+      const hemRingGeo = new THREE.TorusGeometry(1.16, 0.018, 16, 64);
+      const hemRing = new THREE.Mesh(hemRingGeo, goldTrimMat);
+      hemRing.rotation.x = Math.PI / 2;
+      hemRing.position.y = -1.33;
+      mannequinGroup.add(hemRing);
+
+      // Luxury Floating Couture Ribbon / Scarf Sash (Dải lụa vàng mềm mại cuốn quanh váy)
+      const ribbonCurve = new THREE.CatmullRomCurve3([
+        new THREE.Vector3(-0.42, 0.65, 0.25),
+        new THREE.Vector3(0.0, 0.35, 0.38),
+        new THREE.Vector3(0.55, -0.05, 0.35),
+        new THREE.Vector3(0.65, -0.65, -0.15),
+        new THREE.Vector3(0.0, -0.95, -0.65),
+        new THREE.Vector3(-0.75, -0.7, 0.2),
+        new THREE.Vector3(-0.5, -0.1, 0.45),
+        new THREE.Vector3(-0.42, 0.65, 0.25)
+      ], true);
+      const ribbonGeo = new THREE.TubeGeometry(ribbonCurve, 100, 0.024, 12, true);
+      const ribbonMesh = new THREE.Mesh(ribbonGeo, goldTrimMat);
+      mannequinGroup.add(ribbonMesh);
+
+      // Outer Couture Halo Rings
+      const halo1Geo = new THREE.TorusGeometry(1.25, 0.012, 16, 100);
+      const halo1 = new THREE.Mesh(halo1Geo, goldTrimMat);
+      halo1.rotation.x = Math.PI / 3.2;
+      halo1.position.y = 0.1;
+      mannequinGroup.add(halo1);
+
+      const halo2Geo = new THREE.TorusGeometry(1.45, 0.008, 16, 100);
+      const halo2 = new THREE.Mesh(halo2Geo, new THREE.MeshBasicMaterial({ color: 0xD4AF37, transparent: true, opacity: 0.45 }));
+      halo2.rotation.y = Math.PI / 4;
+      halo2.rotation.x = -Math.PI / 5;
+      halo2.position.y = 0.05;
+      mannequinGroup.add(halo2);
+
+      // FLOATING AMBIENT PARTICLES (Couture Sparkles)
+      const particleCount = 75;
+      const particleGeo = new THREE.BufferGeometry();
+      const posArray = new Float32Array(particleCount * 3);
+      for (let i = 0; i < particleCount * 3; i += 3) {
+        posArray[i] = (Math.random() - 0.5) * 5;
+        posArray[i + 1] = (Math.random() - 0.5) * 4 + 0.5;
+        posArray[i + 2] = (Math.random() - 0.5) * 4;
+      }
+      particleGeo.setAttribute('position', new THREE.BufferAttribute(posArray, 3));
+      const particleMat = new THREE.PointsMaterial({
+        size: 0.035,
+        color: 0xD4AF37,
+        transparent: true,
+        opacity: 0.8
+      });
+      const particleSystem = new THREE.Points(particleGeo, particleMat);
+      scene.add(particleSystem);
+
+      scene.add(mannequinGroup);
+
+      // INTERACTION: MOUSE DRAG ROTATION & HOVER
+      let isDragging = false;
+      let previousMousePosition = { x: 0, y: 0 };
+      let targetRotationY = 0;
+      let targetRotationX = 0;
+
+      container.addEventListener('mousedown', (e) => {
+        isDragging = true;
+        previousMousePosition = { x: e.clientX, y: e.clientY };
+      });
+
+      window.addEventListener('mousemove', (e) => {
+        // Parallax cursor tracking
+        const rect = container.getBoundingClientRect();
+        if (e.clientX >= rect.left && e.clientX <= rect.right && e.clientY >= rect.top && e.clientY <= rect.bottom) {
+          const mouseNormX = ((e.clientX - rect.left) / rect.width) * 2 - 1;
+          const mouseNormY = -((e.clientY - rect.top) / rect.height) * 2 + 1;
+          camera.position.x += (mouseNormX * 0.4 - camera.position.x) * 0.05;
+          camera.position.y += (1.2 + mouseNormY * 0.3 - camera.position.y) * 0.05;
+          camera.lookAt(0, 0.2, 0);
+        }
+
+        if (!isDragging) return;
+        const deltaX = e.clientX - previousMousePosition.x;
+        const deltaY = e.clientY - previousMousePosition.y;
+
+        targetRotationY += deltaX * 0.01;
+        targetRotationX += deltaY * 0.005;
+        targetRotationX = Math.max(-0.25, Math.min(0.35, targetRotationX));
+
+        previousMousePosition = { x: e.clientX, y: e.clientY };
+      });
+
+      window.addEventListener('mouseup', () => { isDragging = false; });
+
+      // Touch events for mobile/tablet
+      container.addEventListener('touchstart', (e) => {
+        if (e.touches.length === 1) {
+          isDragging = true;
+          previousMousePosition = { x: e.touches[0].clientX, y: e.touches[0].clientY };
+        }
+      });
+      window.addEventListener('touchmove', (e) => {
+        if (!isDragging || e.touches.length !== 1) return;
+        const deltaX = e.touches[0].clientX - previousMousePosition.x;
+        targetRotationY += deltaX * 0.015;
+        previousMousePosition = { x: e.touches[0].clientX, y: e.touches[0].clientY };
+      });
+      window.addEventListener('touchend', () => { isDragging = false; });
+
+      // ANIMATION LOOP
+      let clock = new THREE.Clock();
+      function animate() {
+        requestAnimationFrame(animate);
+        const elapsedTime = clock.getElapsedTime();
+
+        // Smooth rotation damping
+        if (!isDragging) {
+          targetRotationY += 0.004; // Auto spin slowly
+        }
+        mannequinGroup.rotation.y += (targetRotationY - mannequinGroup.rotation.y) * 0.08;
+        mannequinGroup.rotation.x += (targetRotationX - mannequinGroup.rotation.x) * 0.08;
+
+        // Floating subtle breathing motion
+        mannequinGroup.position.y = Math.sin(elapsedTime * 1.5) * 0.04;
+        halo1.rotation.z = elapsedTime * 0.3;
+        halo2.rotation.z = -elapsedTime * 0.2;
+
+        // Subtle particle drift
+        particleSystem.rotation.y = elapsedTime * 0.03;
+
+        renderer.render(scene, camera);
+      }
+      animate();
+
+      // RESPONSIVE RESIZE
+      window.addEventListener('resize', () => {
+        if (!container.clientWidth || !container.clientHeight) return;
+        camera.aspect = container.clientWidth / container.clientHeight;
+        camera.updateProjectionMatrix();
+        renderer.setSize(container.clientWidth, container.clientHeight);
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,1056 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chi tiết sản phẩm - THE C.I.U</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* Luxury Product Detail Interactive Swatches & Gallery */
+    .product-gallery-wrapper {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+    }
+    .product-thumbnails-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      width: 80px;
+      flex-shrink: 0;
+    }
+    .thumb-item {
+      width: 76px;
+      height: 98px;
+      border-radius: 8px;
+      overflow: hidden;
+      cursor: pointer;
+      border: 2px solid transparent;
+      transition: all 0.25s ease;
+      background: #f8f8f8;
+      position: relative;
+    }
+    .thumb-item:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+    .thumb-item.active {
+      border-color: #171717;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    }
+    .thumb-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .product-main-img-box {
+      flex: 1;
+      position: relative;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #f7f6f2;
+      aspect-ratio: 3/4;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    }
+    .product-main-img-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.3s ease;
+    }
+    .product-main-img-box:hover img {
+      transform: scale(1.03);
+    }
+    .active-color-badge {
+      position: absolute;
+      bottom: 16px;
+      left: 16px;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(8px);
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 600;
+      color: #171717;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .active-color-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      border: 1px solid rgba(0,0,0,0.15);
+    }
+    
+    /* Modern Color Swatches with Real Palette Dots */
+    .color-swatch-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .color-swatch-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 16px;
+      border-radius: 30px;
+      border: 1.5px solid #E2E2E2;
+      background: #FFFFFF;
+      font-size: 13px;
+      font-weight: 500;
+      color: #333333;
+      cursor: pointer;
+      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .color-swatch-btn:hover {
+      border-color: var(--accent);
+      transform: translateY(-1px);
+    }
+    .color-swatch-btn.selected {
+      border-color: #171717;
+      background: #171717;
+      color: #FFFFFF;
+      font-weight: 600;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.15);
+    }
+    .color-circle-dot {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      border: 1px solid rgba(0,0,0,0.2);
+      flex-shrink: 0;
+    }
+    .color-swatch-btn.selected .color-circle-dot {
+      border-color: #FFFFFF;
+      box-shadow: 0 0 0 1px rgba(255,255,255,0.4);
+    }
+
+    /* Modern Size Chips */
+    .size-chips-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+    .size-chip-btn {
+      min-width: 48px;
+      height: 44px;
+      padding: 0 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 10px;
+      border: 1.5px solid #E2E2E2;
+      background: #FFFFFF;
+      font-size: 14px;
+      font-weight: 600;
+      color: #222222;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .size-chip-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .size-chip-btn.selected {
+      background: #171717;
+      border-color: #171717;
+      color: #FFFFFF;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    }
+    .size-chip-btn.out-of-stock {
+      opacity: 0.35;
+      text-decoration: line-through;
+      cursor: not-allowed;
+      border-style: dashed;
+    }
+
+    @media (max-width: 768px) {
+      .product-gallery-wrapper {
+        flex-direction: column-reverse;
+      }
+      .product-thumbnails-list {
+        flex-direction: row;
+        width: 100%;
+        overflow-x: auto;
+      }
+      .thumb-item {
+        width: 64px;
+        height: 80px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- TOP ANNOUNCEMENT BAR -->
+  <div class="announcement-bar">
+    <span>☀️ <strong>BST MÙA HÈ 2026</strong> · SUMMER VIBES XINH XẮN & NĂNG ĐỘNG</span>
+    <span style="opacity:0.4">•</span>
+    <span>🚚 MIỄN PHÍ VẬN CHUYỂN ĐƠN TỪ 299.000Đ</span>
+    <span style="opacity:0.4">•</span>
+    <span>🔄 ĐỔI TRẢ 30 NGÀY TẬN NƠI</span>
+  </div>
+
+  <!-- HEADER -->
+  <header id="header" class="scrolled">
+    <div class="container">
+      <div class="header-inner">
+        <div class="header-logo"><a href="index.html" class="logo-text">THE C.I.U<span class="logo-dot"></span></a></div>
+        <nav class="header-nav">
+          <a href="index.html" class="nav-link">Trang chủ</a>
+          <a href="products.html" class="nav-link">Sản phẩm</a>
+          <a href="cart.html" class="nav-link">Giỏ hàng</a>
+          <a href="favorites.html" class="nav-link">Yêu thích</a>
+        </nav>
+        <div class="header-actions">
+          <button class="icon-btn" id="cart-btn" title="Giỏ hàng">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+            <span id="cart-badge" style="display:none">0</span>
+          </button>
+          <a href="admin.html" class="icon-btn" title="Cổng Quản trị viên (Admin)" style="color:var(--accent);">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><circle cx="12" cy="11" r="3"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- CART DRAWER -->
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <aside class="cart-drawer" id="cart-drawer">
+    <div class="cart-header"><span class="cart-header-title">Giỏ hàng</span><button class="cart-close" id="cart-close">✕</button></div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-footer" id="cart-footer"></div>
+  </aside>
+
+  <main>
+    <div class="container">
+      <!-- Breadcrumb -->
+      <div class="breadcrumb" style="padding: calc(var(--header-height) + 24px) 0 24px; justify-content: flex-start;">
+        <a href="index.html">Trang chủ</a>
+        <span>›</span>
+        <a href="products.html">Sản phẩm</a>
+        <span>›</span>
+        <span id="breadcrumb-name">Chi tiết sản phẩm</span>
+      </div>
+
+      <!-- Loading state -->
+      <div id="product-loading">
+        <div class="product-detail-grid" style="margin-top:0">
+          <div class="skeleton" style="aspect-ratio:3/4;border-radius:8px"></div>
+          <div>
+            <div class="skeleton" style="height:48px;margin-bottom:16px"></div>
+            <div class="skeleton" style="height:32px;width:40%;margin-bottom:32px"></div>
+            <div class="skeleton" style="height:16px;margin-bottom:8px"></div>
+            <div class="skeleton" style="height:16px;width:70%;margin-bottom:32px"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product Detail -->
+      <div id="product-detail" style="display:none">
+        <div class="product-detail-grid" style="margin-top:0">
+          <!-- Interactive Multi-Color Luxury Gallery -->
+          <div class="product-gallery">
+            <div class="product-gallery-wrapper">
+              <!-- Color Thumbnails Bar -->
+              <div class="product-thumbnails-list" id="product-thumbnails"></div>
+
+              <!-- Main Display Image with Color Badge -->
+              <div class="product-main-img-box">
+                <img id="product-img" src="" alt="" onerror="this.src='https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=600&q=80'">
+                <div class="active-color-badge" id="active-color-badge" style="display:none;">
+                  <span class="active-color-dot" id="active-color-dot"></span>
+                  <span id="active-color-name">Màu mặc định</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Info -->
+          <div>
+            <div style="font-size:12px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--text-muted);margin-bottom:8px" id="product-category"></div>
+            <h1 class="product-detail-name" id="product-name"></h1>
+            <div class="product-card-rating" id="product-rating" style="margin-bottom:16px"></div>
+            <div class="product-detail-price" id="product-price"></div>
+
+            <!-- Size Selection -->
+            <div id="size-section">
+              <div class="variant-label">Kích thước</div>
+              <div class="variant-options" id="size-options"></div>
+            </div>
+
+            <!-- Color Selection -->
+            <div id="color-section">
+              <div class="variant-label">Màu sắc</div>
+              <div class="variant-options" id="color-options"></div>
+            </div>
+
+            <!-- Stock Info -->
+            <div class="stock-info" id="stock-info"></div>
+
+            <!-- Quantity -->
+            <div style="margin-top:20px;margin-bottom:8px">
+              <div class="variant-label">Số lượng</div>
+              <div class="qty-control">
+                <button class="qty-btn" id="qty-minus">−</button>
+                <input type="number" class="qty-input" id="qty-input" value="1" min="1">
+                <button class="qty-btn" id="qty-plus">+</button>
+              </div>
+            </div>
+
+            <!-- Actions -->
+            <div class="product-actions" style="margin-top:24px;display:flex;gap:12px;align-items:center;">
+              <button class="btn btn-primary btn-lg" id="add-to-cart-btn" style="display:inline-flex;align-items:center;justify-content:center;gap:8px;flex:1;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+                Thêm vào giỏ
+              </button>
+              <button class="btn btn-dark btn-lg" id="buy-now-btn" style="display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:0 24px;">
+                Mua ngay
+              </button>
+              <button id="product-detail-fav-btn" class="icon-btn" style="width:48px;height:48px;border-radius:var(--radius-sm);border:1px solid var(--border);display:inline-flex;align-items:center;justify-content:center;" title="Lưu vào danh sách yêu thích">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>
+                </svg>
+              </button>
+            </div>
+
+            <div class="product-desc" id="product-desc"></div>
+
+            <!-- Product Info -->
+            <div style="background:var(--gray-light);border-radius:var(--radius-md);padding:20px;font-size:14px">
+              <div style="display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--border)">
+                <span style="color:var(--text-muted)">Mã sản phẩm</span>
+                <span id="product-id" style="font-weight:600"></span>
+              </div>
+              <div style="display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--border)">
+                <span style="color:var(--text-muted)">Danh mục</span>
+                <span id="product-category-name" style="font-weight:600"></span>
+              </div>
+              <div style="display:flex;justify-content:space-between;padding:8px 0">
+                <span style="color:var(--text-muted)">Trạng thái</span>
+                <span id="product-status" style="font-weight:600;color:var(--success)"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- REVIEWS SECTION -->
+        <div class="section-sm" style="border-top:1px solid var(--border);margin-top:48px">
+          <h2 class="section-title" style="font-size:28px;margin-bottom:32px">Đánh giá sản phẩm</h2>
+
+          <!-- Rating Summary -->
+          <div style="display:grid;grid-template-columns:auto 1fr;gap:40px;margin-bottom:40px;align-items:center" id="rating-summary">
+          </div>
+
+          <!-- Review Form -->
+          <div style="background:var(--gray-light);border-radius:var(--radius-md);padding:28px;margin-bottom:32px">
+            <h3 style="font-size:18px;font-weight:700;margin-bottom:20px">Viết đánh giá</h3>
+            <div class="form-group">
+              <label class="form-label required">Số sao</label>
+              <div id="star-rating-input" style="display:flex;gap:8px;font-size:28px;cursor:pointer">
+                <span data-star="1" onclick="setStar(1)">☆</span>
+                <span data-star="2" onclick="setStar(2)">☆</span>
+                <span data-star="3" onclick="setStar(3)">☆</span>
+                <span data-star="4" onclick="setStar(4)">☆</span>
+                <span data-star="5" onclick="setStar(5)">☆</span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Nội dung đánh giá</label>
+              <textarea class="form-input" id="review-content" rows="3" placeholder="Chia sẻ trải nghiệm của bạn..."></textarea>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Tên của bạn (tuỳ chọn)</label>
+              <input type="text" class="form-input" id="review-name" placeholder="Để trống nếu muốn ẩn danh">
+            </div>
+            <button class="btn btn-primary" id="submit-review-btn">Gửi đánh giá</button>
+          </div>
+
+          <!-- Reviews List -->
+          <div id="reviews-list"></div>
+        </div>
+
+        <!-- RELATED PRODUCTS -->
+        <div class="section-sm" style="border-top:1px solid var(--border)">
+          <h2 class="section-title" style="font-size:28px;margin-bottom:32px">Sản phẩm liên quan</h2>
+          <div class="products-grid" id="related-products"></div>
+        </div>
+      </div>
+
+      <!-- Error state -->
+      <div id="product-error" style="display:none">
+        <div class="empty-state">
+          <div class="empty-state-icon">😕</div>
+          <div class="empty-state-title">Không tìm thấy sản phẩm</div>
+          <a href="products.html" class="btn btn-dark">← Quay lại</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer id="footer" style="background:var(--black);padding:24px 0">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none;padding-top:0">
+        <span>© 2026 THE C.I.U</span>
+        <a href="products.html" style="color:rgba(255,255,255,0.4)">← Tiếp tục mua sắm</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast-container"></div>
+
+  <script src="js/utils.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/cart.js"></script>
+  <script>
+    let currentProduct = null;
+    let selectedSize = '';
+    let selectedColor = '';
+    let selectedStar = 0;
+
+    // Get product ID from URL
+    const urlParams = new URLSearchParams(window.location.search);
+    const productId = urlParams.get('id');
+
+    async function loadProduct() {
+      if (!productId) { showError(); return; }
+      try {
+        const res = await SanPhamAPI.getById(productId);
+        currentProduct = res.data;
+        renderProduct(currentProduct);
+        renderReviews(currentProduct.danh_gia, currentProduct.trung_binh_sao, currentProduct.so_danh_gia);
+        renderRelated(currentProduct.san_pham_lien_quan);
+        document.getElementById('product-loading').style.display = 'none';
+        document.getElementById('product-detail').style.display = 'block';
+        document.title = `${currentProduct.ten_sanpham} - THE C.I.U`;
+        updateDetailFavBtn(Wishlist.has(currentProduct._id));
+      } catch(e) {
+        try {
+          const localRes = await fetch('../database/sanpham_QuanLyBanQuanAo.json');
+          const allLocal = await localRes.json();
+          const sp = allLocal.find(p => p._id === productId);
+          if (!sp) throw new Error('Not found');
+          currentProduct = sp;
+          currentProduct.danh_gia = [];
+          currentProduct.trung_binh_sao = 4.9;
+          currentProduct.so_danh_gia = 36;
+          currentProduct.san_pham_lien_quan = allLocal.filter(p => p.danhmuc_id === sp.danhmuc_id && p._id !== sp._id).slice(0, 4);
+          renderProduct(currentProduct);
+          renderReviews([], 4.9, 36);
+          renderRelated(currentProduct.san_pham_lien_quan);
+          document.getElementById('product-loading').style.display = 'none';
+          document.getElementById('product-detail').style.display = 'block';
+          document.title = `${currentProduct.ten_sanpham} - THE C.I.U`;
+          updateDetailFavBtn(Wishlist.has(currentProduct._id));
+        } catch(fallbackErr) {
+          showError();
+        }
+      }
+    }
+
+
+    // BẢNG MÃ MÀU VÀ HÌNH ẢNH THEO TỪNG MÀU SẮC THỜI TRANG CAO CẤP
+    const COLOR_HEX_MAP = {
+      'Trắng': '#FFFFFF',
+      'Đen': '#18181A',
+      'Xanh': '#2C6E85',
+      'Be': '#D6C8B2',
+      'Đỏ': '#9B1B30',
+      'Xám': '#718096',
+      'Nâu': '#795548',
+      'Vàng': '#D4AF37'
+    };
+
+    // BẢNG MÀU CHUẨN XÁC THEO TỪNG DANH MỤC VÀ TỪNG LOẠI SẢN PHẨM CỤ THỂ
+    // Đảm bảo cùng loại áo/quần/đầm khi chọn màu nào sẽ ra đúng trang phục đó với màu đó!
+    const CATEGORY_COLOR_MAP = {
+      // DM01: Áo thun nam / Áo phông
+      'DM01': {
+        'Trắng': 'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=800&q=85',
+        'Đen': 'https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb?w=800&q=85',
+        'Xanh': 'https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=800&q=85',
+        'Be': 'https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=800&q=85'
+      },
+      // DM02: Áo sơ mi nam
+      'DM02': {
+        'Trắng': 'https://images.unsplash.com/photo-1598033129183-c4f50c736f10?w=800&q=85',
+        'Đen': 'https://images.unsplash.com/photo-1603252109303-2751441dd157?w=800&q=85',
+        'Xanh': 'https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=800&q=85',
+        'Be': 'https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=800&q=85'
+      },
+      // DM03: Quần jean nam
+      'DM03': {
+        'Xanh': 'https://images.unsplash.com/photo-1542272604-787c3835535d?w=800&q=85',
+        'Đen': 'https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=800&q=85',
+        'Trắng': 'https://images.unsplash.com/photo-1582552938357-32b906df40cb?w=800&q=85',
+        'Be': 'https://images.unsplash.com/photo-1555689502-c4b22d76c56f?w=800&q=85'
+      },
+      // DM04: Áo kiểu nữ / Áo phồng nữ / Áo sơ mi nữ
+      'DM04': {
+        'Trắng': 'https://images.pexels.com/photos/17128283/pexels-photo-17128283.jpeg?auto=compress&cs=tinysrgb&w=800', // Áo tiểu thư tay phồng trắng
+        'Đen': 'https://images.pexels.com/photos/12375736/pexels-photo-12375736.jpeg?auto=compress&cs=tinysrgb&w=800',   // Áo tiểu thư tay phồng đen
+        'Be': 'https://images.pexels.com/photos/16499808/pexels-photo-16499808.jpeg?auto=compress&cs=tinysrgb&w=800',    // Áo kiểu be/kem form chuẩn
+        'Xanh': 'https://images.unsplash.com/photo-1568252542512-9fe8fe9c87bb?w=800&q=85'                               // Áo kiểu xanh nhạt Hàn Quốc
+      },
+      // DM05: Váy đầm nữ
+      'DM05': {
+        'Trắng': 'https://images.unsplash.com/photo-1572804013427-4d7ca7268217?w=800&q=85', // Đầm hoa nhí trắng/sáng
+        'Đen': 'https://images.unsplash.com/photo-1539008835657-9e8e9680c956?w=800&q=85',   // Đầm dạ hội đen thanh lịch
+        'Xanh': 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=85',  // Đầm xanh thời trang
+        'Be': 'https://images.unsplash.com/photo-1583496661160-fb5218f5f46e?w=800&q=85'     // Váy đầm màu be nhẹ nhàng
+      },
+      // DM06: Quần nữ (quần tây, quần jean, short)
+      'DM06': {
+        'Trắng': 'https://images.unsplash.com/photo-1594226801341-41427b4e5c22?w=800&q=85', // Quần tây trắng nữ
+        'Đen': 'https://images.unsplash.com/photo-1548624313-0396c75e4b1a?w=800&q=85',     // Quần jean/tây đen nữ
+        'Xanh': 'https://images.unsplash.com/photo-1582552938357-32b906df40cb?w=800&q=85',  // Quần jean xanh nữ
+        'Be': 'https://images.unsplash.com/photo-1591195853828-11db59a44f43?w=800&q=85'     // Quần short/kaki be nữ
+      },
+      // DM07: Áo khoác (denim, bomber, chống nắng)
+      'DM07': {
+        'Xanh': 'https://images.unsplash.com/photo-1576995853123-5a10305d93c0?w=800&q=85',  // Áo khoác denim xanh
+        'Đen': 'https://images.unsplash.com/photo-1551028719-00167b16eac5?w=800&q=85',     // Áo khoác da/bomber đen
+        'Be': 'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800&q=85',    // Áo bomber/khoác be
+        'Trắng': 'https://images.unsplash.com/photo-1604644401890-0bd678c83788?w=800&q=85'  // Áo khoác trắng/sáng
+      },
+      // DM08: Đồ thể thao (áo tập, jogger, bộ thể thao)
+      'DM08': {
+        'Trắng': 'https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=800&q=85', // Áo thể thao trắng
+        'Đen': 'https://images.unsplash.com/photo-1539185441755-769473a23570?w=800&q=85',   // Bộ đồ thể thao đen
+        'Xanh': 'https://images.unsplash.com/photo-1617922001439-4a2e6562f328?w=800&q=85',  // Đồ thể thao xanh năng động
+        'Be': 'https://images.unsplash.com/photo-1556742044-3c52d6e88c62?w=800&q=85'     // Đồ thể thao ghi sáng/be
+      }
+    };
+
+    // Bộ sưu tập ảnh chuyên biệt cho từng mã sản phẩm khi đổi màu
+    function getProductColorImage(spId, colorName, defaultImg) {
+      const colorKey = colorName || 'Trắng';
+
+      // 1. Nếu có ảnh riêng cho sản phẩm cụ thể
+      const specificMap = {
+        'SP001': {
+          'Trắng': 'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=800&q=85',
+          'Đen': 'https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb?w=800&q=85',
+          'Xanh': 'https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=800&q=85',
+          'Be': 'https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=800&q=85'
+        },
+        'SP002': { // Áo thun nam oversize Shopee hot trend
+          'Trắng': 'https://images.pexels.com/photos/30710034/pexels-photo-30710034.jpeg?auto=compress&cs=tinysrgb&w=800',
+          'Đen': 'https://images.pexels.com/photos/28787884/pexels-photo-28787884.jpeg?auto=compress&cs=tinysrgb&w=800',
+          'Xanh': 'https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=800&q=85',
+          'Be': 'https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=800&q=85'
+        },
+        'SP003': { // Áo polo nam phối cổ
+          'Trắng': 'https://images.pexels.com/photos/1462637/pexels-photo-1462637.jpeg?auto=compress&cs=tinysrgb&w=800',
+          'Đen': 'https://images.pexels.com/photos/10901597/pexels-photo-10901597.jpeg?auto=compress&cs=tinysrgb&w=800',
+          'Be': 'https://images.pexels.com/photos/17898554/pexels-photo-17898554.jpeg?auto=compress&cs=tinysrgb&w=800',
+          'Xanh': 'https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=800&q=85'
+        },
+        'SP012': { // Áo kiểu nữ tay phồng - Mẫu tiểu thư hot trend Shopee / lookbook
+          'Trắng': 'https://images.pexels.com/photos/17128283/pexels-photo-17128283.jpeg?auto=compress&cs=tinysrgb&w=800', // Áo tiểu thư tay phồng trắng cực đẹp
+          'Đen': 'https://images.pexels.com/photos/12375736/pexels-photo-12375736.jpeg?auto=compress&cs=tinysrgb&w=800',   // Áo tiểu thư tay phồng đen sang chảnh
+          'Be': 'https://images.pexels.com/photos/16499808/pexels-photo-16499808.jpeg?auto=compress&cs=tinysrgb&w=800',    // Áo kiểu be/kem form chuẩn
+          'Xanh': 'https://images.unsplash.com/photo-1568252542512-9fe8fe9c87bb?w=800&q=85'                               // Áo kiểu xanh nhạt Hàn Quốc
+        }
+      };
+
+      if (specificMap[spId] && specificMap[spId][colorKey]) {
+        return specificMap[spId][colorKey];
+      }
+
+      // 2. Tìm theo danh mục của sản phẩm hiện tại
+      const dmId = (currentProduct && currentProduct.danhmuc_id) ? currentProduct.danhmuc_id : null;
+      if (dmId && CATEGORY_COLOR_MAP[dmId] && CATEGORY_COLOR_MAP[dmId][colorKey]) {
+        return CATEGORY_COLOR_MAP[dmId][colorKey];
+      }
+
+      // 3. Fallback theo danh mục đoán từ ID (SP001-SP004 -> DM01, SP005-SP008 -> DM02, v.v.)
+      const num = parseInt(spId.replace(/\D/g, ''), 10);
+      let inferredDm = 'DM01';
+      if (num >= 1 && num <= 4) inferredDm = 'DM01';
+      else if (num >= 5 && num <= 8) inferredDm = 'DM02';
+      else if (num >= 9 && num <= 11) inferredDm = 'DM03';
+      else if (num >= 12 && num <= 15) inferredDm = 'DM04';
+      else if (num >= 16 && num <= 18) inferredDm = 'DM05';
+      else if (num >= 19 && num <= 21) inferredDm = 'DM06';
+      else if (num >= 22 && num <= 24) inferredDm = 'DM07';
+      else if (num >= 25 && num <= 28) inferredDm = 'DM08';
+
+      if (CATEGORY_COLOR_MAP[inferredDm] && CATEGORY_COLOR_MAP[inferredDm][colorKey]) {
+        return CATEGORY_COLOR_MAP[inferredDm][colorKey];
+      }
+
+      return defaultImg || getProductImage(spId);
+    }
+
+    function renderProduct(sp) {
+      // Mặc định chọn màu đầu tiên
+      const firstMau = (sp.bien_the && sp.bien_the[0] && sp.bien_the[0].mau) ? sp.bien_the[0].mau : 'Trắng';
+      const initialImg = getProductColorImage(sp._id, firstMau);
+      document.getElementById('product-img').src = initialImg;
+      document.getElementById('product-img').alt = sp.ten_sanpham;
+      document.getElementById('breadcrumb-name').textContent = sp.ten_sanpham;
+      document.getElementById('product-name').textContent = sp.ten_sanpham;
+      document.getElementById('product-price').textContent = formatVND(sp.gia_ban);
+      document.getElementById('product-id').textContent = sp._id;
+      document.getElementById('product-category').textContent = sp.danhmuc_id;
+      document.getElementById('product-category-name').textContent = sp.danhmuc_id;
+      document.getElementById('product-status').textContent = sp.trang_thai;
+      document.getElementById('product-desc').innerHTML = `<p>${sp.mo_ta}</p>`;
+
+      // Rating
+      if (sp.so_danh_gia > 0) {
+        document.getElementById('product-rating').innerHTML =
+          renderStars(sp.trung_binh_sao) + `<span class="rating-count">${sp.trung_binh_sao}/5 (${sp.so_danh_gia} đánh giá)</span>`;
+      }
+
+      // Sizes: S, M, L, XL
+      const sizes = ['S', 'M', 'L', 'XL'];
+      const availableSizes = [...new Set(sp.bien_the.map(bt => bt.size))];
+      const allSizes = sizes.filter(s => availableSizes.includes(s)).concat(availableSizes.filter(s => !sizes.includes(s)));
+
+      document.getElementById('size-options').innerHTML = allSizes.map(s => {
+        const hasStock = sp.bien_the.some(bt => bt.size === s && bt.ton_kho > 0);
+        return `<button class="size-chip-btn ${!hasStock ? 'out-of-stock' : ''}" data-size="${s}" onclick="${hasStock ? `selectSize('${s}')` : ''}">${s}</button>`;
+      }).join('');
+
+      // Render danh sách màu sắc & thumbnails
+      renderThumbnails(sp);
+
+      // Tự động chọn biến thể có hàng đầu tiên
+      const firstInStock = sp.bien_the.find(bt => bt.ton_kho > 0);
+      if (firstInStock) {
+        selectSize(firstInStock.size);
+        selectColor(firstInStock.mau);
+      } else {
+        updateColorOptions();
+        updateStockInfo();
+      }
+    }
+
+    function renderThumbnails(sp) {
+      const thumbsContainer = document.getElementById('product-thumbnails');
+      if (!thumbsContainer) return;
+
+      const colors = [...new Set(sp.bien_the.map(bt => bt.mau))];
+      thumbsContainer.innerHTML = colors.map((mau, index) => {
+        const imgSrc = getProductColorImage(sp._id, mau);
+        return `
+          <div class="thumb-item ${index === 0 ? 'active' : ''}" data-color="${mau}" onclick="selectColor('${mau}')" title="Màu ${mau}">
+            <img src="${imgSrc}" alt="${sp.ten_sanpham} - Màu ${mau}">
+          </div>
+        `;
+      }).join('');
+    }
+
+    function selectSize(size) {
+      selectedSize = size;
+      document.querySelectorAll('[data-size]').forEach(el => el.classList.toggle('selected', el.dataset.size === size));
+      updateColorOptions();
+      updateStockInfo();
+    }
+
+    function updateColorOptions() {
+      if (!currentProduct) return;
+      const colors = ['Trắng', 'Đen', 'Xanh', 'Be'];
+      const availableColors = [...new Set(currentProduct.bien_the.map(bt => bt.mau))];
+      const allColors = colors.filter(c => availableColors.includes(c)).concat(availableColors.filter(c => !colors.includes(c)));
+
+      document.getElementById('color-options').innerHTML = allColors.map(mau => {
+        const hex = COLOR_HEX_MAP[mau] || '#CCCCCC';
+        const bt = currentProduct.bien_the.find(b => (!selectedSize || b.size === selectedSize) && b.mau === mau);
+        const hasStock = bt ? bt.ton_kho > 0 : true;
+
+        return `
+          <button class="color-swatch-btn ${!hasStock ? 'out-of-stock' : ''} ${selectedColor === mau ? 'selected' : ''}"
+            data-color="${mau}" onclick="selectColor('${mau}')" title="Chọn màu ${mau}">
+            <span class="color-circle-dot" style="background:${hex}; ${mau === 'Trắng' ? 'border:1px solid #ddd;' : ''}"></span>
+            <span>${mau}</span>
+          </button>
+        `;
+      }).join('');
+    }
+
+    // KHI BẤM CHỌN MÀU -> HÌNH ẢNH SẢN PHẨM LẬP TỨC ĐỔI SANG MÀU ĐÓ!
+    function selectColor(color) {
+      selectedColor = color;
+      if (!currentProduct) return;
+
+      // 1. Cập nhật trạng thái active của nút chọn màu
+      document.querySelectorAll('.color-swatch-btn').forEach(el => {
+        el.classList.toggle('selected', el.dataset.color === color);
+      });
+
+      // 2. Cập nhật thumbnail đang active
+      document.querySelectorAll('.thumb-item').forEach(el => {
+        el.classList.toggle('active', el.dataset.color === color);
+      });
+
+      // 3. ĐỔI ẢNH CHÍNH SANG MÀU TƯƠNG ỨNG MƯỢT MÀ
+      const mainImg = document.getElementById('product-img');
+      const newImgSrc = getProductColorImage(currentProduct._id, color);
+
+      if (mainImg && newImgSrc) {
+        // Hiệu ứng fade chuyển ảnh mượt mà
+        mainImg.style.opacity = '0.3';
+        mainImg.style.transform = 'scale(0.98)';
+        setTimeout(() => {
+          mainImg.src = newImgSrc;
+          mainImg.onload = () => {
+            mainImg.style.opacity = '1';
+            mainImg.style.transform = 'scale(1)';
+          };
+        }, 120);
+      }
+
+      // 4. Cập nhật huy hiệu màu đang chọn trên ảnh
+      const badge = document.getElementById('active-color-badge');
+      const dot = document.getElementById('active-color-dot');
+      const name = document.getElementById('active-color-name');
+      if (badge && dot && name) {
+        badge.style.display = 'flex';
+        name.textContent = `Màu ${color}`;
+        dot.style.background = COLOR_HEX_MAP[color] || '#333';
+      }
+
+      updateStockInfo();
+    }
+
+    function updateStockInfo() {
+      const el = document.getElementById('stock-info');
+      const addBtn = document.getElementById('add-to-cart-btn');
+      const buyBtn = document.getElementById('buy-now-btn');
+      if (!currentProduct) return;
+
+      const totalStock = (currentProduct.bien_the || []).reduce((sum, b) => sum + Math.max(0, b.ton_kho || 0), 0);
+      const isProductOutOfStock = currentProduct.trang_thai === 'Hết hàng' || totalStock <= 0;
+
+      if (isProductOutOfStock) {
+        el.innerHTML = '<span style="color:#ef4444;font-weight:700;">⚠️ TẠM HẾT HÀNG - Sản phẩm đã bán hết</span>';
+        el.className = 'stock-info out-of-stock';
+        if (addBtn) {
+          addBtn.disabled = true;
+          addBtn.style.opacity = '0.5';
+          addBtn.style.cursor = 'not-allowed';
+          addBtn.innerHTML = 'TẠM HẾT HÀNG';
+        }
+        if (buyBtn) {
+          buyBtn.disabled = true;
+          buyBtn.style.display = 'none';
+        }
+        return;
+      }
+
+      if (!selectedSize || !selectedColor) {
+        el.textContent = 'Chọn size và màu để xem tồn kho';
+        el.className = 'stock-info';
+        if (addBtn) {
+          addBtn.disabled = false;
+          addBtn.style.opacity = '1';
+          addBtn.style.cursor = 'pointer';
+          addBtn.innerHTML = `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg> Thêm vào giỏ`;
+        }
+        if (buyBtn) {
+          buyBtn.disabled = false;
+          buyBtn.style.display = 'inline-flex';
+        }
+        return;
+      }
+
+      const bt = currentProduct.bien_the.find(b => b.size === selectedSize && b.mau === selectedColor);
+      if (bt) {
+        if (bt.ton_kho <= 0) {
+          el.innerHTML = `<span style="color:#ef4444;font-weight:700;">Hết hàng (Size ${selectedSize} · Màu ${selectedColor})</span>`;
+          el.className = 'stock-info out-of-stock';
+          if (addBtn) {
+            addBtn.disabled = true;
+            addBtn.style.opacity = '0.5';
+            addBtn.style.cursor = 'not-allowed';
+            addBtn.innerHTML = 'TẠM HẾT HÀNG';
+          }
+          if (buyBtn) {
+            buyBtn.disabled = true;
+            buyBtn.style.display = 'none';
+          }
+        } else {
+          el.textContent = `Còn ${bt.ton_kho} sản phẩm trong kho (Size ${selectedSize} · Màu ${selectedColor})`;
+          el.className = `stock-info ${bt.ton_kho <= 5 ? 'low' : ''}`;
+          document.getElementById('qty-input').max = bt.ton_kho;
+          if (addBtn) {
+            addBtn.disabled = false;
+            addBtn.style.opacity = '1';
+            addBtn.style.cursor = 'pointer';
+            addBtn.innerHTML = `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg> Thêm vào giỏ`;
+          }
+          if (buyBtn) {
+            buyBtn.disabled = false;
+            buyBtn.style.display = 'inline-flex';
+          }
+        }
+      } else {
+        el.textContent = 'Còn hàng trong kho';
+        el.className = 'stock-info';
+      }
+    }
+
+    // Quantity controls
+    document.getElementById('qty-minus').addEventListener('click', () => {
+      const input = document.getElementById('qty-input');
+      if (parseInt(input.value) > 1) input.value = parseInt(input.value) - 1;
+    });
+
+    document.getElementById('qty-plus').addEventListener('click', () => {
+      const input = document.getElementById('qty-input');
+      const max = parseInt(input.max) || 99;
+      if (parseInt(input.value) < max) {
+        input.value = parseInt(input.value) + 1;
+      } else {
+        showToast(`Số lượng tối đa còn trong kho là ${max}`, 'warning');
+      }
+    });
+
+    document.getElementById('qty-input').addEventListener('input', (e) => {
+      let val = parseInt(e.target.value);
+      const max = parseInt(e.target.max) || 99;
+      if (isNaN(val) || val < 1) {
+        e.target.value = 1;
+      } else if (val > max) {
+        e.target.value = max;
+        showToast(`Số lượng tối đa trong kho chỉ còn ${max} sản phẩm`, 'warning');
+      }
+    });
+
+    // Add to cart
+    document.getElementById('add-to-cart-btn').addEventListener('click', () => {
+      if (!currentProduct) return;
+      const totalStock = (currentProduct.bien_the || []).reduce((sum, b) => sum + Math.max(0, b.ton_kho || 0), 0);
+      if (currentProduct.trang_thai === 'Hết hàng' || totalStock <= 0) {
+        showToast(`Sản phẩm "${currentProduct.ten_sanpham}" đã hết hàng!`, 'warning');
+        return;
+      }
+      if (!selectedSize || !selectedColor) { showToast('Vui lòng chọn size và màu', 'warning'); return; }
+      const bt = (currentProduct.bien_the || []).find(b => b.size === selectedSize && b.mau === selectedColor);
+      if (!bt || bt.ton_kho <= 0) {
+        showToast(`Sản phẩm (Size ${selectedSize} · Màu ${selectedColor}) đã hết hàng trong kho!`, 'warning');
+        return;
+      }
+      const qty = parseInt(document.getElementById('qty-input').value) || 1;
+      const colorImg = getProductColorImage(currentProduct._id, selectedColor);
+      const productToAdd = { ...currentProduct, hinh_anh: colorImg };
+      Cart.add(productToAdd, selectedSize, selectedColor, qty);
+    });
+
+    // Buy now
+    document.getElementById('buy-now-btn').addEventListener('click', () => {
+      if (!currentProduct) return;
+      const totalStock = (currentProduct.bien_the || []).reduce((sum, b) => sum + Math.max(0, b.ton_kho || 0), 0);
+      if (currentProduct.trang_thai === 'Hết hàng' || totalStock <= 0) {
+        showToast(`Sản phẩm "${currentProduct.ten_sanpham}" đã hết hàng!`, 'warning');
+        return;
+      }
+      if (!selectedSize || !selectedColor) { showToast('Vui lòng chọn size và màu', 'warning'); return; }
+      const bt = (currentProduct.bien_the || []).find(b => b.size === selectedSize && b.mau === selectedColor);
+      if (!bt || bt.ton_kho <= 0) {
+        showToast(`Sản phẩm (Size ${selectedSize} · Màu ${selectedColor}) đã hết hàng trong kho!`, 'warning');
+        return;
+      }
+      const qty = parseInt(document.getElementById('qty-input').value) || 1;
+      const colorImg = getProductColorImage(currentProduct._id, selectedColor);
+      const productToAdd = { ...currentProduct, hinh_anh: colorImg };
+      const success = Cart.add(productToAdd, selectedSize, selectedColor, qty);
+      if (success) {
+        window.location.href = 'checkout.html';
+      }
+    });
+
+    // Wishlist Button in Detail
+    const favBtn = document.getElementById('product-detail-fav-btn');
+    if (favBtn) {
+      favBtn.addEventListener('click', () => {
+        if (!currentProduct) return;
+        const isFav = Wishlist.toggle(currentProduct);
+        updateDetailFavBtn(isFav);
+      });
+    }
+
+    function updateDetailFavBtn(isFav) {
+      if (!favBtn) return;
+      favBtn.classList.toggle('active', isFav);
+      const icon = favBtn.querySelector('svg');
+      if (icon) {
+        icon.setAttribute('fill', isFav ? '#e53e3e' : 'none');
+        icon.setAttribute('stroke', isFav ? '#e53e3e' : 'currentColor');
+      }
+    }
+
+    // Render reviews
+    function renderReviews(reviews, avgStar, total) {
+      // Rating summary
+      const summary = document.getElementById('rating-summary');
+      summary.innerHTML = `
+        <div style="text-align:center;padding:24px;background:var(--gray-light);border-radius:var(--radius-md);min-width:140px">
+          <div style="font-size:64px;font-weight:700;font-family:var(--font-display);color:var(--black)">${avgStar || 0}</div>
+          <div style="font-size:20px;color:#F6AD55">${'★'.repeat(Math.round(avgStar || 0))}${'☆'.repeat(5 - Math.round(avgStar || 0))}</div>
+          <div style="font-size:13px;color:var(--text-muted);margin-top:4px">${total || 0} đánh giá</div>
+        </div>
+        <div style="flex:1">
+          ${[5,4,3,2,1].map(s => {
+            const cnt = reviews.filter(r => r.so_sao === s).length;
+            const pct = total > 0 ? Math.round(cnt/total*100) : 0;
+            return `<div style="display:flex;align-items:center;gap:12px;margin-bottom:8px">
+              <span style="font-size:13px;min-width:24px">${s}★</span>
+              <div style="flex:1;height:8px;background:var(--gray-mid);border-radius:4px;overflow:hidden">
+                <div style="height:100%;width:${pct}%;background:#F6AD55;border-radius:4px"></div>
+              </div>
+              <span style="font-size:12px;color:var(--text-muted);min-width:28px">${cnt}</span>
+            </div>`;
+          }).join('')}
+        </div>`;
+
+      // Reviews list
+      const list = document.getElementById('reviews-list');
+      if (!reviews.length) {
+        list.innerHTML = `<div class="empty-state" style="padding:40px"><div>Chưa có đánh giá nào. Hãy là người đầu tiên!</div></div>`;
+        return;
+      }
+      list.innerHTML = reviews.map(r => `
+        <div style="padding:20px 0;border-bottom:1px solid var(--border)">
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px">
+            <div style="font-weight:600">${r.khach_hang?.ho_ten || 'Khách hàng'}</div>
+            <span style="font-size:16px;color:#F6AD55">${'★'.repeat(r.so_sao)}${'☆'.repeat(5-r.so_sao)}</span>
+          </div>
+          <p style="font-size:15px;color:var(--text-secondary)">${r.noi_dung || ''}</p>
+          ${r.ngay_danh_gia ? `<div style="font-size:12px;color:var(--text-muted);margin-top:8px">${formatDate(r.ngay_danh_gia)}</div>` : ''}
+        </div>
+      `).join('');
+    }
+
+    // Star rating input
+    let hoverStar = 0;
+    function setStar(n) {
+      selectedStar = n;
+      updateStarDisplay(n);
+    }
+    function updateStarDisplay(n) {
+      document.querySelectorAll('#star-rating-input span').forEach((s, i) => {
+        s.textContent = i < n ? '★' : '☆';
+        s.style.color = i < n ? '#F6AD55' : 'var(--text-muted)';
+      });
+    }
+
+    // Submit review
+    document.getElementById('submit-review-btn').addEventListener('click', async () => {
+      if (!selectedStar) { showToast('Vui lòng chọn số sao', 'warning'); return; }
+      const noi_dung = document.getElementById('review-content').value.trim();
+      try {
+        await DanhGiaAPI.create({
+          sanpham_id: productId,
+          so_sao: selectedStar,
+          noi_dung
+        });
+        showToast('Gửi đánh giá thành công!', 'success');
+        document.getElementById('review-content').value = '';
+        document.getElementById('review-name').value = '';
+        selectedStar = 0;
+        updateStarDisplay(0);
+        loadProduct(); // Reload to get updated reviews
+      } catch(e) { showToast(e.message || 'Lỗi gửi đánh giá', 'error'); }
+    });
+
+    // Render related products
+    function renderRelated(products) {
+      if (!products || !products.length) { document.getElementById('related-products').innerHTML = '<p style="color:var(--text-muted)">Không có sản phẩm liên quan</p>'; return; }
+      document.getElementById('related-products').innerHTML = products.map(sp => `
+        <div class="product-card" onclick="window.location.href='product-detail.html?id=${sp._id}'" style="cursor:pointer">
+          <div class="product-card-img">
+            <img src="${getProductImage(sp._id)}" alt="${sp.ten_sanpham}" loading="lazy">
+          </div>
+          <div class="product-card-body">
+            <div class="product-card-name">${sp.ten_sanpham}</div>
+            <div class="product-card-footer">
+              <div class="product-price">${formatVND(sp.gia_ban)}</div>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function showError() {
+      document.getElementById('product-loading').style.display = 'none';
+      document.getElementById('product-error').style.display = 'block';
+    }
+
+    // Cart Drawer
+    const cartOverlay = document.getElementById('cart-overlay');
+    const cartDrawer = document.getElementById('cart-drawer');
+    function openCartDrawer() {
+      cartOverlay.classList.add('open');
+      cartDrawer.classList.add('open');
+      renderCartDrawer();
+    }
+    function closeCartDrawer() {
+      cartOverlay.classList.remove('open');
+      cartDrawer.classList.remove('open');
+    }
+    document.getElementById('cart-btn').addEventListener('click', openCartDrawer);
+    document.getElementById('cart-close').addEventListener('click', closeCartDrawer);
+    cartOverlay.addEventListener('click', closeCartDrawer);
+
+    function renderCartDrawer() {
+      const items = Cart.get();
+      const el = document.getElementById('cart-items');
+      const footer = document.getElementById('cart-footer');
+      if (!items.length) {
+        el.innerHTML = `<div class="cart-empty" style="text-align:center;padding:48px 20px;">
+          <div class="cart-empty-icon" style="margin-bottom:16px;">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="margin:0 auto;display:block;"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          </div>
+          <div style="font-size:16px;font-weight:600;margin-bottom:6px;color:var(--text-primary);">Giỏ hàng đang trống</div>
+          <p style="color:var(--text-muted);font-size:13px;">Hãy chọn các thiết kế thời trang yêu thích</p>
+        </div>`;
+        footer.innerHTML = '';
+        return;
+      }
+      el.innerHTML = items.map(i => `<div class="cart-item">
+        <div class="cart-item-img"><img src="${i.hinh_anh}" alt="${i.ten_sanpham}" onerror="this.src='https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=200'"></div>
+        <div><div class="cart-item-name">${i.ten_sanpham}</div><div class="cart-item-variant">${i.size} · ${i.mau}</div>
+        <div class="cart-item-controls">
+          <div class="cart-item-qty">
+            <button class="cart-qty-btn" onclick="Cart.updateQuantity('${i.sanpham_id}','${i.size}','${i.mau}',${i.so_luong-1});renderCartDrawer()">−</button>
+            <span class="cart-qty-num">${i.so_luong}</span>
+            <button class="cart-qty-btn" onclick="Cart.updateQuantity('${i.sanpham_id}','${i.size}','${i.mau}',${i.so_luong+1});renderCartDrawer()">+</button>
+          </div>
+          <button class="cart-item-delete" onclick="Cart.remove('${i.sanpham_id}','${i.size}','${i.mau}');renderCartDrawer()" title="Xóa">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/></svg>
+          </button>
+        </div></div>
+        <div class="cart-item-price">${formatVND(i.gia_ban*i.so_luong)}</div>
+      </div>`).join('');
+      footer.innerHTML = `<div class="cart-total"><span>Tổng</span><span>${formatVND(Cart.getTotal())}</span></div>
+        <a href="checkout.html" class="btn btn-primary btn-full">Thanh toán →</a>`;
+    }
+
+    Cart.updateBadge();
+    loadProduct();
+  </script>
+
+  <!-- Lenis Smooth Scroll -->
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+
+  <!-- GSAP + ScrollTrigger + Flip -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/Flip.min.js"></script>
+  <script src="js/gsap-animations.js"></script>
+  <script src="js/page-transitions.js"></script>
+  <!-- THE C.I.U AI Stylist Chatbot -->
+  <script src="js/chatbot.js?v=2.0"></script>
+</body>
+</html>

@@ -1,0 +1,1327 @@
+[
+    {
+        "_id":  "DH001",
+        "khachhang_id":  "KH008",
+        "ngay_dat":  "2026-01-07T01:00:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP014",
+                             "ten_sanpham":  "Áo sơ mi nữ công sở",
+                             "so_luong":  2,
+                             "don_gia":  369000,
+                             "thanh_tien":  738000
+                         }
+                     ],
+        "tong_tien":  738000,
+        "trang_thai":  "Đã giao"
+    },
+    {
+        "_id":  "DH002",
+        "khachhang_id":  "KH015",
+        "ngay_dat":  "2026-01-13T02:00:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP005",
+                             "ten_sanpham":  "Áo sơ mi nam trắng dài tay",
+                             "so_luong":  1,
+                             "don_gia":  389000,
+                             "thanh_tien":  389000
+                         }
+                     ],
+        "tong_tien":  389000,
+        "trang_thai":  "Đang giao"
+    },
+    {
+        "_id":  "DH003",
+        "khachhang_id":  "KH002",
+        "ngay_dat":  "2026-01-19T03:00:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP012",
+                             "ten_sanpham":  "Áo kiểu nữ tay phồng",
+                             "so_luong":  3,
+                             "don_gia":  319000,
+                             "thanh_tien":  957000
+                         },
+                         {
+                             "sanpham_id":  "SP002",
+                             "ten_sanpham":  "Áo thun nam oversize",
+                             "so_luong":  1,
+                             "don_gia":  249000,
+                             "thanh_tien":  249000
+                         },
+                         {
+                             "sanpham_id":  "SP028",
+                             "ten_sanpham":  "Áo chạy bộ phản quang",
+                             "so_luong":  1,
+                             "don_gia":  299000,
+                             "thanh_tien":  299000
+                         }
+                     ],
+        "tong_tien":  1505000,
+        "trang_thai":  "Chờ xác nhận"
+    },
+    {
+        "_id":  "DH004",
+        "khachhang_id":  "KH009",
+        "ngay_dat":  "2026-01-25T04:00:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP001",
+                             "ten_sanpham":  "Áo thun nam basic cotton",
+                             "so_luong":  3,
+                             "don_gia":  189000,
+                             "thanh_tien":  567000
+                         },
+                         {
+                             "sanpham_id":  "SP010",
+                             "ten_sanpham":  "Quần jean nam ống suông",
+                             "so_luong":  3,
+                             "don_gia":  529000,
+                             "thanh_tien":  1587000
+                         }
+                     ],
+        "tong_tien":  2154000,
+        "trang_thai":  "Đã giao"
+    },
+    {
+        "_id":  "DH005",
+        "khachhang_id":  "KH016",
+        "ngay_dat":  "2026-01-31T05:00:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP001",
+                             "ten_sanpham":  "Áo thun nam basic cotton",
+                             "so_luong":  2,
+                             "don_gia":  189000,
+                             "thanh_tien":  378000
+                         }
+                     ],
+        "tong_tien":  378000,
+        "trang_thai":  "Đã giao"
+    },
+    {
+        "_id":  "DH006",
+        "khachhang_id":  "KH003",
+        "ngay_dat":  "2026-02-06T06:00:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP012",
+                             "ten_sanpham":  "Áo kiểu nữ tay phồng",
+                             "so_luong":  3,
+                             "don_gia":  319000,
+                             "thanh_tien":  957000
+                         }
+                     ],
+        "tong_tien":  957000,
+        "trang_thai":  "Đang giao"
+    },
+    {
+        "_id":  "DH007",
+        "khachhang_id":  "KH010",
+        "ngay_dat":  "2026-02-12T07:00:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP024",
+                             "ten_sanpham":  "Áo khoác chống nắng",
+                             "so_luong":  1,
+                             "don_gia":  359000,
+                             "thanh_tien":  359000
+                         },
+                         {
+                             "sanpham_id":  "SP004",
+                             "ten_sanpham":  "Áo thun nam in hình",
+                             "so_luong":  2,
+                             "don_gia":  219000,
+                             "thanh_tien":  438000
+                         },
+                         {
+                             "sanpham_id":  "SP026",
+                             "ten_sanpham":  "Quần jogger thể thao",
+                             "so_luong":  1,
+                             "don_gia":  389000,
+                             "thanh_tien":  389000
+                         },
+                         {
+                             "sanpham_id":  "SP012",
+                             "ten_sanpham":  "Áo kiểu nữ tay phồng",
+                             "so_luong":  1,
+                             "don_gia":  319000,
+                             "thanh_tien":  319000
+                         }
+                     ],
+        "tong_tien":  1505000,
+        "trang_thai":  "Đã giao"
+    },
+    {
+        "_id":  "DH008",
+        "khachhang_id":  "KH017",
+        "ngay_dat":  "2026-02-18T08:00:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP023",
+                             "ten_sanpham":  "Áo khoác bomber",
+                             "so_luong":  3,
+                             "don_gia":  699000,
+                             "thanh_tien":  2097000
+                         },
+                         {
+                             "sanpham_id":  "SP001",
+                             "ten_sanpham":  "Áo thun nam basic cotton",
+                             "so_luong":  1,
+                             "don_gia":  189000,
+                             "thanh_tien":  189000
+                         },
+                         {
+                             "sanpham_id":  "SP007",
+                             "ten_sanpham":  "Áo sơ mi nam Oxford",
+                             "so_luong":  1,
+                             "don_gia":  459000,
+                             "thanh_tien":  459000
+                         },
+                         {
+                             "sanpham_id":  "SP027",
+                             "ten_sanpham":  "Bộ thể thao nữ",
+                             "so_luong":  3,
+                             "don_gia":  549000,
+                             "thanh_tien":  1647000
+                         }
+                     ],
+        "tong_tien":  4392000,
+        "trang_thai":  "Đã giao"
+    },
+    {
+        "_id":  "DH009",
+        "khachhang_id":  "KH004",
+        "ngay_dat":  "2026-02-24T09:00:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP023",
+                             "ten_sanpham":  "Áo khoác bomber",
+                             "so_luong":  2,
+                             "don_gia":  699000,
+                             "thanh_tien":  1398000
+                         },
+                         {
+                             "sanpham_id":  "SP008",
+                             "ten_sanpham":  "Áo sơ mi nam linen",
+                             "so_luong":  2,
+                             "don_gia":  499000,
+                             "thanh_tien":  998000
+                         },
+                         {
+                             "sanpham_id":  "SP027",
+                             "ten_sanpham":  "Bộ thể thao nữ",
+                             "so_luong":  1,
+                             "don_gia":  549000,
+                             "thanh_tien":  549000
+                         }
+                     ],
+        "tong_tien":  2945000,
+        "trang_thai":  "Đang giao"
+    },
+    {
+        "_id":  "DH010",
+        "khachhang_id":  "KH011",
+        "ngay_dat":  "2026-03-02T10:00:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP005",
+                             "ten_sanpham":  "Áo sơ mi nam trắng dài tay",
+                             "so_luong":  3,
+                             "don_gia":  389000,
+                             "thanh_tien":  1167000
+                         },
+                         {
+                             "sanpham_id":  "SP004",
+                             "ten_sanpham":  "Áo thun nam in hình",
+                             "so_luong":  3,
+                             "don_gia":  219000,
+                             "thanh_tien":  657000
+                         }
+                     ],
+        "tong_tien":  1824000,
+        "trang_thai":  "Đã giao"
+    },
+    {
+        "_id":  "DH011",
+        "khachhang_id":  "KH018",
+        "ngay_dat":  "2026-03-08T11:00:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP008",
+                             "ten_sanpham":  "Áo sơ mi nam linen",
+                             "so_luong":  3,
+                             "don_gia":  499000,
+                             "thanh_tien":  1497000
+                         },
+                         {
+                             "sanpham_id":  "SP004",
+                             "ten_sanpham":  "Áo thun nam in hình",
+                             "so_luong":  1,
+                             "don_gia":  219000,
+                             "thanh_tien":  219000
+                         }
+                     ],
+        "tong_tien":  1716000,
+        "trang_thai":  "Đã giao"
+    },
+    {
+        "_id":  "DH012",
+        "khachhang_id":  "KH005",
+        "ngay_dat":  "2026-03-14T00:00:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP018",
+                             "ten_sanpham":  "Đầm dự tiệc thanh lịch",
+                             "so_luong":  3,
+                             "don_gia":  799000,
+                             "thanh_tien":  2397000
+                         },
+                         {
+                             "sanpham_id":  "SP028",
+                             "ten_sanpham":  "Áo chạy bộ phản quang",
+                             "so_luong":  1,
+                             "don_gia":  299000,
+                             "thanh_tien":  299000
+                         },
+                         {
+                             "sanpham_id":  "SP009",
+                             "ten_sanpham":  "Quần jean nam slim fit",
+                             "so_luong":  3,
+                             "don_gia":  479000,
+                             "thanh_tien":  1437000
+                         }
+                     ],
+        "tong_tien":  4133000,
+        "trang_thai":  "Đã hủy"
+    },
+    {
+        "_id":  "DH013",
+        "khachhang_id":  "KH012",
+        "ngay_dat":  "2026-03-20T01:00:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP005",
+                             "ten_sanpham":  "Áo sơ mi nam trắng dài tay",
+                             "so_luong":  1,
+                             "don_gia":  389000,
+                             "thanh_tien":  389000
+                         },
+                         {
+                             "sanpham_id":  "SP001",
+                             "ten_sanpham":  "Áo thun nam basic cotton",
+                             "so_luong":  2,
+                             "don_gia":  189000,
+                             "thanh_tien":  378000
+                         }
+                     ],
+        "tong_tien":  767000,
+        "trang_thai":  "Đang giao"
+    },
+    {
+        "_id":  "DH014",
+        "khachhang_id":  "KH019",
+        "ngay_dat":  "2026-03-26T02:00:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP016",
+                             "ten_sanpham":  "Đầm hoa nhí dáng midi",
+                             "so_luong":  3,
+                             "don_gia":  489000,
+                             "thanh_tien":  1467000
+                         },
+                         {
+                             "sanpham_id":  "SP020",
+                             "ten_sanpham":  "Quần tây nữ lưng cao",
+                             "so_luong":  1,
+                             "don_gia":  419000,
+                             "thanh_tien":  419000
+                         },
+                         {
+                             "sanpham_id":  "SP015",
+                             "ten_sanpham":  "Áo croptop nữ",
+                             "so_luong":  2,
+                             "don_gia":  229000,
+                             "thanh_tien":  458000
+                         },
+                         {
+                             "sanpham_id":  "SP022",
+                             "ten_sanpham":  "Áo khoác denim unisex",
+                             "so_luong":  3,
+                             "don_gia":  649000,
+                             "thanh_tien":  1947000
+                         }
+                     ],
+        "tong_tien":  4291000,
+        "trang_thai":  "Đã giao"
+    },
+    {
+        "_id":  "DH015",
+        "khachhang_id":  "KH006",
+        "ngay_dat":  "2026-04-01T03:00:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP026",
+                             "ten_sanpham":  "Quần jogger thể thao",
+                             "so_luong":  2,
+                             "don_gia":  389000,
+                             "thanh_tien":  778000
+                         },
+                         {
+                             "sanpham_id":  "SP010",
+                             "ten_sanpham":  "Quần jean nam ống suông",
+                             "so_luong":  1,
+                             "don_gia":  529000,
+                             "thanh_tien":  529000
+                         },
+                         {
+                             "sanpham_id":  "SP009",
+                             "ten_sanpham":  "Quần jean nam slim fit",
+                             "so_luong":  2,
+                             "don_gia":  479000,
+                             "thanh_tien":  958000
+                         },
+                         {
+                             "sanpham_id":  "SP008",
+                             "ten_sanpham":  "Áo sơ mi nam linen",
+                             "so_luong":  2,
+                             "don_gia":  499000,
+                             "thanh_tien":  998000
+                         }
+                     ],
+        "tong_tien":  3263000,
+        "trang_thai":  "Chờ xác nhận"
+    },
+    {
+        "_id":  "DH016",
+        "khachhang_id":  "KH013",
+        "ngay_dat":  "2026-04-07T04:00:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP012",
+                             "ten_sanpham":  "Áo kiểu nữ tay phồng",
+                             "so_luong":  1,
+                             "don_gia":  319000,
+                             "thanh_tien":  319000
+                         },
+                         {
+                             "sanpham_id":  "SP026",
+                             "ten_sanpham":  "Quần jogger thể thao",
+                             "so_luong":  2,
+                             "don_gia":  389000,
+                             "thanh_tien":  778000
+                         },
+                         {
+                             "sanpham_id":  "SP019",
+                             "ten_sanpham":  "Quần jean nữ ống rộng",
+                             "so_luong":  2,
+                             "don_gia":  459000,
+                             "thanh_tien":  918000
+                         }
+                     ],
+        "tong_tien":  2015000,
+        "trang_thai":  "Đã hủy"
+    },
+    {
+        "_id":  "DH017",
+        "khachhang_id":  "KH020",
+        "ngay_dat":  "2026-04-13T05:00:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP010",
+                             "ten_sanpham":  "Quần jean nam ống suông",
+                             "so_luong":  1,
+                             "don_gia":  529000,
+                             "thanh_tien":  529000
+                         },
+                         {
+                             "sanpham_id":  "SP016",
+                             "ten_sanpham":  "Đầm hoa nhí dáng midi",
+                             "so_luong":  2,
+                             "don_gia":  489000,
+                             "thanh_tien":  978000
+                         },
+                         {
+                             "sanpham_id":  "SP013",
+                             "ten_sanpham":  "Áo thun nữ cổ tròn",
+                             "so_luong":  2,
+                             "don_gia":  199000,
+                             "thanh_tien":  398000
+                         },
+                         {
+                             "sanpham_id":  "SP020",
+                             "ten_sanpham":  "Quần tây nữ lưng cao",
+                             "so_luong":  2,
+                             "don_gia":  419000,
+                             "thanh_tien":  838000
+                         }
+                     ],
+        "tong_tien":  2743000,
+        "trang_thai":  "Chờ xác nhận"
+    },
+    {
+        "_id":  "DH018",
+        "khachhang_id":  "KH007",
+        "ngay_dat":  "2026-04-19T06:00:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP013",
+                             "ten_sanpham":  "Áo thun nữ cổ tròn",
+                             "so_luong":  1,
+                             "don_gia":  199000,
+                             "thanh_tien":  199000
+                         },
+                         {
+                             "sanpham_id":  "SP028",
+                             "ten_sanpham":  "Áo chạy bộ phản quang",
+                             "so_luong":  2,
+                             "don_gia":  299000,
+                             "thanh_tien":  598000
+                         },
+                         {
+                             "sanpham_id":  "SP004",
+                             "ten_sanpham":  "Áo thun nam in hình",
+                             "so_luong":  3,
+                             "don_gia":  219000,
+                             "thanh_tien":  657000
+                         }
+                     ],
+        "tong_tien":  1454000,
+        "trang_thai":  "Chờ xác nhận"
+    },
+    {
+        "_id":  "DH019",
+        "khachhang_id":  "KH014",
+        "ngay_dat":  "2026-04-25T07:00:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP025",
+                             "ten_sanpham":  "Áo thể thao nhanh khô",
+                             "so_luong":  2,
+                             "don_gia":  259000,
+                             "thanh_tien":  518000
+                         },
+                         {
+                             "sanpham_id":  "SP007",
+                             "ten_sanpham":  "Áo sơ mi nam Oxford",
+                             "so_luong":  1,
+                             "don_gia":  459000,
+                             "thanh_tien":  459000
+                         }
+                     ],
+        "tong_tien":  977000,
+        "trang_thai":  "Đã giao"
+    },
+    {
+        "_id":  "DH020",
+        "khachhang_id":  "KH001",
+        "ngay_dat":  "2026-05-01T08:00:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP028",
+                             "ten_sanpham":  "Áo chạy bộ phản quang",
+                             "so_luong":  2,
+                             "don_gia":  299000,
+                             "thanh_tien":  598000
+                         },
+                         {
+                             "sanpham_id":  "SP012",
+                             "ten_sanpham":  "Áo kiểu nữ tay phồng",
+                             "so_luong":  2,
+                             "don_gia":  319000,
+                             "thanh_tien":  638000
+                         }
+                     ],
+        "tong_tien":  1236000,
+        "trang_thai":  "Đã giao"
+    },
+    {
+        "_id":  "DH021",
+        "khachhang_id":  "KH008",
+        "ngay_dat":  "2026-05-07T09:00:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP008",
+                             "ten_sanpham":  "Áo sơ mi nam linen",
+                             "so_luong":  1,
+                             "don_gia":  499000,
+                             "thanh_tien":  499000
+                         },
+                         {
+                             "sanpham_id":  "SP024",
+                             "ten_sanpham":  "Áo khoác chống nắng",
+                             "so_luong":  2,
+                             "don_gia":  359000,
+                             "thanh_tien":  718000
+                         },
+                         {
+                             "sanpham_id":  "SP014",
+                             "ten_sanpham":  "Áo sơ mi nữ công sở",
+                             "so_luong":  3,
+                             "don_gia":  369000,
+                             "thanh_tien":  1107000
+                         },
+                         {
+                             "sanpham_id":  "SP013",
+                             "ten_sanpham":  "Áo thun nữ cổ tròn",
+                             "so_luong":  1,
+                             "don_gia":  199000,
+                             "thanh_tien":  199000
+                         }
+                     ],
+        "tong_tien":  2523000,
+        "trang_thai":  "Đã giao"
+    },
+    {
+        "_id":  "DH022",
+        "khachhang_id":  "KH015",
+        "ngay_dat":  "2026-05-13T10:00:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP017",
+                             "ten_sanpham":  "Váy chữ A xếp ly",
+                             "so_luong":  1,
+                             "don_gia":  399000,
+                             "thanh_tien":  399000
+                         },
+                         {
+                             "sanpham_id":  "SP002",
+                             "ten_sanpham":  "Áo thun nam oversize",
+                             "so_luong":  1,
+                             "don_gia":  249000,
+                             "thanh_tien":  249000
+                         },
+                         {
+                             "sanpham_id":  "SP001",
+                             "ten_sanpham":  "Áo thun nam basic cotton",
+                             "so_luong":  2,
+                             "don_gia":  189000,
+                             "thanh_tien":  378000
+                         },
+                         {
+                             "sanpham_id":  "SP026",
+                             "ten_sanpham":  "Quần jogger thể thao",
+                             "so_luong":  2,
+                             "don_gia":  389000,
+                             "thanh_tien":  778000
+                         }
+                     ],
+        "tong_tien":  1804000,
+        "trang_thai":  "Đã giao"
+    },
+    {
+        "_id":  "DH023",
+        "khachhang_id":  "KH002",
+        "ngay_dat":  "2026-05-19T11:00:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP024",
+                             "ten_sanpham":  "Áo khoác chống nắng",
+                             "so_luong":  2,
+                             "don_gia":  359000,
+                             "thanh_tien":  718000
+                         },
+                         {
+                             "sanpham_id":  "SP008",
+                             "ten_sanpham":  "Áo sơ mi nam linen",
+                             "so_luong":  2,
+                             "don_gia":  499000,
+                             "thanh_tien":  998000
+                         },
+                         {
+                             "sanpham_id":  "SP022",
+                             "ten_sanpham":  "Áo khoác denim unisex",
+                             "so_luong":  3,
+                             "don_gia":  649000,
+                             "thanh_tien":  1947000
+                         }
+                     ],
+        "tong_tien":  3663000,
+        "trang_thai":  "Đang giao"
+    },
+    {
+        "_id":  "DH024",
+        "khachhang_id":  "KH009",
+        "ngay_dat":  "2026-05-25T00:00:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP010",
+                             "ten_sanpham":  "Quần jean nam ống suông",
+                             "so_luong":  1,
+                             "don_gia":  529000,
+                             "thanh_tien":  529000
+                         }
+                     ],
+        "tong_tien":  529000,
+        "trang_thai":  "Đang giao"
+    },
+    {
+        "_id":  "DH025",
+        "khachhang_id":  "KH016",
+        "ngay_dat":  "2026-05-31T01:00:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP012",
+                             "ten_sanpham":  "Áo kiểu nữ tay phồng",
+                             "so_luong":  3,
+                             "don_gia":  319000,
+                             "thanh_tien":  957000
+                         },
+                         {
+                             "sanpham_id":  "SP006",
+                             "ten_sanpham":  "Áo sơ mi nam caro",
+                             "so_luong":  3,
+                             "don_gia":  349000,
+                             "thanh_tien":  1047000
+                         },
+                         {
+                             "sanpham_id":  "SP003",
+                             "ten_sanpham":  "Áo polo nam phối cổ",
+                             "so_luong":  1,
+                             "don_gia":  329000,
+                             "thanh_tien":  329000
+                         },
+                         {
+                             "sanpham_id":  "SP021",
+                             "ten_sanpham":  "Quần short nữ kaki",
+                             "so_luong":  2,
+                             "don_gia":  279000,
+                             "thanh_tien":  558000
+                         }
+                     ],
+        "tong_tien":  2891000,
+        "trang_thai":  "Đã hủy"
+    },
+    {
+        "_id":  "DH026",
+        "khachhang_id":  "KH003",
+        "ngay_dat":  "2026-06-06T02:00:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP017",
+                             "ten_sanpham":  "Váy chữ A xếp ly",
+                             "so_luong":  3,
+                             "don_gia":  399000,
+                             "thanh_tien":  1197000
+                         }
+                     ],
+        "tong_tien":  1197000,
+        "trang_thai":  "Đã giao"
+    },
+    {
+        "_id":  "DH027",
+        "khachhang_id":  "KH010",
+        "ngay_dat":  "2026-06-12T03:00:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP022",
+                             "ten_sanpham":  "Áo khoác denim unisex",
+                             "so_luong":  1,
+                             "don_gia":  649000,
+                             "thanh_tien":  649000
+                         }
+                     ],
+        "tong_tien":  649000,
+        "trang_thai":  "Đã giao"
+    },
+    {
+        "_id":  "DH028",
+        "khachhang_id":  "KH017",
+        "ngay_dat":  "2026-06-18T04:00:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP008",
+                             "ten_sanpham":  "Áo sơ mi nam linen",
+                             "so_luong":  1,
+                             "don_gia":  499000,
+                             "thanh_tien":  499000
+                         },
+                         {
+                             "sanpham_id":  "SP020",
+                             "ten_sanpham":  "Quần tây nữ lưng cao",
+                             "so_luong":  3,
+                             "don_gia":  419000,
+                             "thanh_tien":  1257000
+                         },
+                         {
+                             "sanpham_id":  "SP021",
+                             "ten_sanpham":  "Quần short nữ kaki",
+                             "so_luong":  2,
+                             "don_gia":  279000,
+                             "thanh_tien":  558000
+                         },
+                         {
+                             "sanpham_id":  "SP024",
+                             "ten_sanpham":  "Áo khoác chống nắng",
+                             "so_luong":  3,
+                             "don_gia":  359000,
+                             "thanh_tien":  1077000
+                         }
+                     ],
+        "tong_tien":  3391000,
+        "trang_thai":  "Đã giao"
+    },
+    {
+        "_id":  "DH029",
+        "khachhang_id":  "KH004",
+        "ngay_dat":  "2026-06-24T05:00:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP006",
+                             "ten_sanpham":  "Áo sơ mi nam caro",
+                             "so_luong":  1,
+                             "don_gia":  349000,
+                             "thanh_tien":  349000
+                         },
+                         {
+                             "sanpham_id":  "SP011",
+                             "ten_sanpham":  "Quần jean nam xanh đậm",
+                             "so_luong":  3,
+                             "don_gia":  429000,
+                             "thanh_tien":  1287000
+                         },
+                         {
+                             "sanpham_id":  "SP021",
+                             "ten_sanpham":  "Quần short nữ kaki",
+                             "so_luong":  2,
+                             "don_gia":  279000,
+                             "thanh_tien":  558000
+                         },
+                         {
+                             "sanpham_id":  "SP014",
+                             "ten_sanpham":  "Áo sơ mi nữ công sở",
+                             "so_luong":  1,
+                             "don_gia":  369000,
+                             "thanh_tien":  369000
+                         }
+                     ],
+        "tong_tien":  2563000,
+        "trang_thai":  "Đã giao"
+    },
+    {
+        "_id":  "DH030",
+        "khachhang_id":  "KH011",
+        "ngay_dat":  "2026-06-30T06:00:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP006",
+                             "ten_sanpham":  "Áo sơ mi nam caro",
+                             "so_luong":  2,
+                             "don_gia":  349000,
+                             "thanh_tien":  698000
+                         }
+                     ],
+        "tong_tien":  698000,
+        "trang_thai":  "Đã giao"
+    },
+    {
+        "_id":  "DH031",
+        "khachhang_id":  "KH018",
+        "ngay_dat":  "2026-07-06T07:00:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP018",
+                             "ten_sanpham":  "Đầm dự tiệc thanh lịch",
+                             "so_luong":  2,
+                             "don_gia":  799000,
+                             "thanh_tien":  1598000
+                         },
+                         {
+                             "sanpham_id":  "SP024",
+                             "ten_sanpham":  "Áo khoác chống nắng",
+                             "so_luong":  2,
+                             "don_gia":  359000,
+                             "thanh_tien":  718000
+                         },
+                         {
+                             "sanpham_id":  "SP004",
+                             "ten_sanpham":  "Áo thun nam in hình",
+                             "so_luong":  1,
+                             "don_gia":  219000,
+                             "thanh_tien":  219000
+                         }
+                     ],
+        "tong_tien":  2535000,
+        "trang_thai":  "Đang giao"
+    },
+    {
+        "_id":  "DH032",
+        "khachhang_id":  "KH005",
+        "ngay_dat":  "2026-07-12T08:00:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP022",
+                             "ten_sanpham":  "Áo khoác denim unisex",
+                             "so_luong":  1,
+                             "don_gia":  649000,
+                             "thanh_tien":  649000
+                         }
+                     ],
+        "tong_tien":  649000,
+        "trang_thai":  "Đã giao"
+    },
+    {
+        "_id":  "DH033",
+        "khachhang_id":  "KH012",
+        "ngay_dat":  "2026-07-18T09:00:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP002",
+                             "ten_sanpham":  "Áo thun nam oversize",
+                             "so_luong":  3,
+                             "don_gia":  249000,
+                             "thanh_tien":  747000
+                         },
+                         {
+                             "sanpham_id":  "SP004",
+                             "ten_sanpham":  "Áo thun nam in hình",
+                             "so_luong":  2,
+                             "don_gia":  219000,
+                             "thanh_tien":  438000
+                         },
+                         {
+                             "sanpham_id":  "SP015",
+                             "ten_sanpham":  "Áo croptop nữ",
+                             "so_luong":  2,
+                             "don_gia":  229000,
+                             "thanh_tien":  458000
+                         },
+                         {
+                             "sanpham_id":  "SP027",
+                             "ten_sanpham":  "Bộ thể thao nữ",
+                             "so_luong":  3,
+                             "don_gia":  549000,
+                             "thanh_tien":  1647000
+                         }
+                     ],
+        "tong_tien":  3290000,
+        "trang_thai":  "Đang giao"
+    },
+    {
+        "_id":  "DH034",
+        "khachhang_id":  "KH019",
+        "ngay_dat":  "2026-07-24T10:00:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP003",
+                             "ten_sanpham":  "Áo polo nam phối cổ",
+                             "so_luong":  3,
+                             "don_gia":  329000,
+                             "thanh_tien":  987000
+                         },
+                         {
+                             "sanpham_id":  "SP021",
+                             "ten_sanpham":  "Quần short nữ kaki",
+                             "so_luong":  3,
+                             "don_gia":  279000,
+                             "thanh_tien":  837000
+                         }
+                     ],
+        "tong_tien":  1824000,
+        "trang_thai":  "Đã hủy"
+    },
+    {
+        "_id":  "DH035",
+        "khachhang_id":  "KH006",
+        "ngay_dat":  "2026-07-30T11:00:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP004",
+                             "ten_sanpham":  "Áo thun nam in hình",
+                             "so_luong":  1,
+                             "don_gia":  219000,
+                             "thanh_tien":  219000
+                         },
+                         {
+                             "sanpham_id":  "SP020",
+                             "ten_sanpham":  "Quần tây nữ lưng cao",
+                             "so_luong":  2,
+                             "don_gia":  419000,
+                             "thanh_tien":  838000
+                         },
+                         {
+                             "sanpham_id":  "SP009",
+                             "ten_sanpham":  "Quần jean nam slim fit",
+                             "so_luong":  2,
+                             "don_gia":  479000,
+                             "thanh_tien":  958000
+                         },
+                         {
+                             "sanpham_id":  "SP015",
+                             "ten_sanpham":  "Áo croptop nữ",
+                             "so_luong":  1,
+                             "don_gia":  229000,
+                             "thanh_tien":  229000
+                         }
+                     ],
+        "tong_tien":  2244000,
+        "trang_thai":  "Đã hủy"
+    },
+    {
+        "_id":  "DH036",
+        "khachhang_id":  "KH013",
+        "ngay_dat":  "2026-08-05T00:00:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP008",
+                             "ten_sanpham":  "Áo sơ mi nam linen",
+                             "so_luong":  1,
+                             "don_gia":  499000,
+                             "thanh_tien":  499000
+                         },
+                         {
+                             "sanpham_id":  "SP017",
+                             "ten_sanpham":  "Váy chữ A xếp ly",
+                             "so_luong":  3,
+                             "don_gia":  399000,
+                             "thanh_tien":  1197000
+                         }
+                     ],
+        "tong_tien":  1696000,
+        "trang_thai":  "Chờ xác nhận"
+    },
+    {
+        "_id":  "DH037",
+        "khachhang_id":  "KH020",
+        "ngay_dat":  "2026-08-11T01:00:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP003",
+                             "ten_sanpham":  "Áo polo nam phối cổ",
+                             "so_luong":  3,
+                             "don_gia":  329000,
+                             "thanh_tien":  987000
+                         }
+                     ],
+        "tong_tien":  987000,
+        "trang_thai":  "Đã giao"
+    },
+    {
+        "_id":  "DH038",
+        "khachhang_id":  "KH007",
+        "ngay_dat":  "2026-08-17T02:00:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP020",
+                             "ten_sanpham":  "Quần tây nữ lưng cao",
+                             "so_luong":  2,
+                             "don_gia":  419000,
+                             "thanh_tien":  838000
+                         },
+                         {
+                             "sanpham_id":  "SP022",
+                             "ten_sanpham":  "Áo khoác denim unisex",
+                             "so_luong":  2,
+                             "don_gia":  649000,
+                             "thanh_tien":  1298000
+                         }
+                     ],
+        "tong_tien":  2136000,
+        "trang_thai":  "Đã giao"
+    },
+    {
+        "_id":  "DH039",
+        "khachhang_id":  "KH014",
+        "ngay_dat":  "2026-08-23T03:00:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP013",
+                             "ten_sanpham":  "Áo thun nữ cổ tròn",
+                             "so_luong":  3,
+                             "don_gia":  199000,
+                             "thanh_tien":  597000
+                         },
+                         {
+                             "sanpham_id":  "SP011",
+                             "ten_sanpham":  "Quần jean nam xanh đậm",
+                             "so_luong":  1,
+                             "don_gia":  429000,
+                             "thanh_tien":  429000
+                         },
+                         {
+                             "sanpham_id":  "SP016",
+                             "ten_sanpham":  "Đầm hoa nhí dáng midi",
+                             "so_luong":  2,
+                             "don_gia":  489000,
+                             "thanh_tien":  978000
+                         },
+                         {
+                             "sanpham_id":  "SP002",
+                             "ten_sanpham":  "Áo thun nam oversize",
+                             "so_luong":  3,
+                             "don_gia":  249000,
+                             "thanh_tien":  747000
+                         }
+                     ],
+        "tong_tien":  2751000,
+        "trang_thai":  "Đã giao"
+    },
+    {
+        "_id":  "DH040",
+        "khachhang_id":  "KH001",
+        "ngay_dat":  "2026-08-29T04:00:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP027",
+                             "ten_sanpham":  "Bộ thể thao nữ",
+                             "so_luong":  3,
+                             "don_gia":  549000,
+                             "thanh_tien":  1647000
+                         }
+                     ],
+        "tong_tien":  1647000,
+        "trang_thai":  "Chờ xác nhận"
+    },
+    {
+        "_id":  "DH041",
+        "khachhang_id":  "KH008",
+        "ngay_dat":  "2026-09-04T05:00:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP006",
+                             "ten_sanpham":  "Áo sơ mi nam caro",
+                             "so_luong":  3,
+                             "don_gia":  349000,
+                             "thanh_tien":  1047000
+                         },
+                         {
+                             "sanpham_id":  "SP027",
+                             "ten_sanpham":  "Bộ thể thao nữ",
+                             "so_luong":  2,
+                             "don_gia":  549000,
+                             "thanh_tien":  1098000
+                         }
+                     ],
+        "tong_tien":  2145000,
+        "trang_thai":  "Chờ xác nhận"
+    },
+    {
+        "_id":  "DH042",
+        "khachhang_id":  "KH015",
+        "ngay_dat":  "2026-09-10T06:00:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP022",
+                             "ten_sanpham":  "Áo khoác denim unisex",
+                             "so_luong":  3,
+                             "don_gia":  649000,
+                             "thanh_tien":  1947000
+                         },
+                         {
+                             "sanpham_id":  "SP014",
+                             "ten_sanpham":  "Áo sơ mi nữ công sở",
+                             "so_luong":  1,
+                             "don_gia":  369000,
+                             "thanh_tien":  369000
+                         },
+                         {
+                             "sanpham_id":  "SP025",
+                             "ten_sanpham":  "Áo thể thao nhanh khô",
+                             "so_luong":  1,
+                             "don_gia":  259000,
+                             "thanh_tien":  259000
+                         }
+                     ],
+        "tong_tien":  2575000,
+        "trang_thai":  "Đang giao"
+    },
+    {
+        "_id":  "DH043",
+        "khachhang_id":  "KH002",
+        "ngay_dat":  "2026-09-16T07:00:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP002",
+                             "ten_sanpham":  "Áo thun nam oversize",
+                             "so_luong":  2,
+                             "don_gia":  249000,
+                             "thanh_tien":  498000
+                         },
+                         {
+                             "sanpham_id":  "SP001",
+                             "ten_sanpham":  "Áo thun nam basic cotton",
+                             "so_luong":  3,
+                             "don_gia":  189000,
+                             "thanh_tien":  567000
+                         }
+                     ],
+        "tong_tien":  1065000,
+        "trang_thai":  "Đã giao"
+    },
+    {
+        "_id":  "DH044",
+        "khachhang_id":  "KH009",
+        "ngay_dat":  "2026-09-22T08:00:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP015",
+                             "ten_sanpham":  "Áo croptop nữ",
+                             "so_luong":  3,
+                             "don_gia":  229000,
+                             "thanh_tien":  687000
+                         },
+                         {
+                             "sanpham_id":  "SP010",
+                             "ten_sanpham":  "Quần jean nam ống suông",
+                             "so_luong":  2,
+                             "don_gia":  529000,
+                             "thanh_tien":  1058000
+                         },
+                         {
+                             "sanpham_id":  "SP005",
+                             "ten_sanpham":  "Áo sơ mi nam trắng dài tay",
+                             "so_luong":  1,
+                             "don_gia":  389000,
+                             "thanh_tien":  389000
+                         },
+                         {
+                             "sanpham_id":  "SP008",
+                             "ten_sanpham":  "Áo sơ mi nam linen",
+                             "so_luong":  1,
+                             "don_gia":  499000,
+                             "thanh_tien":  499000
+                         }
+                     ],
+        "tong_tien":  2633000,
+        "trang_thai":  "Đã giao"
+    },
+    {
+        "_id":  "DH045",
+        "khachhang_id":  "KH016",
+        "ngay_dat":  "2026-09-28T09:00:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP022",
+                             "ten_sanpham":  "Áo khoác denim unisex",
+                             "so_luong":  3,
+                             "don_gia":  649000,
+                             "thanh_tien":  1947000
+                         },
+                         {
+                             "sanpham_id":  "SP028",
+                             "ten_sanpham":  "Áo chạy bộ phản quang",
+                             "so_luong":  2,
+                             "don_gia":  299000,
+                             "thanh_tien":  598000
+                         }
+                     ],
+        "tong_tien":  2545000,
+        "trang_thai":  "Chờ xác nhận"
+    },
+    {
+        "_id":  "DH046",
+        "khachhang_id":  "KH003",
+        "ngay_dat":  "2026-10-05T14:30:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP029",
+                             "ten_sanpham":  "Áo khoác nam có mũ Daily Wear trượt nước chống UV 99%",
+                             "so_luong":  1,
+                             "don_gia":  499000,
+                             "thanh_tien":  499000
+                         },
+                         {
+                             "sanpham_id":  "SP044",
+                             "ten_sanpham":  "Quần dài nam Kaki Excool co giãn 4 chiều chống nhăn",
+                             "so_luong":  1,
+                             "don_gia":  449000,
+                             "thanh_tien":  449000
+                         }
+                     ],
+        "tong_tien":  948000,
+        "trang_thai":  "Đã giao"
+    },
+    {
+        "_id":  "DH047",
+        "khachhang_id":  "KH009",
+        "ngay_dat":  "2026-10-12T09:15:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP031",
+                             "ten_sanpham":  "Áo phao siêu nhẹ Ultrawarm chần bông cao cấp",
+                             "so_luong":  2,
+                             "don_gia":  699000,
+                             "thanh_tien":  1398000
+                         },
+                         {
+                             "sanpham_id":  "SP036",
+                             "ten_sanpham":  "Áo giữ nhiệt nam Ex-Warm cổ tròn mỏng nhẹ",
+                             "so_luong":  3,
+                             "don_gia":  199000,
+                             "thanh_tien":  597000
+                         }
+                     ],
+        "tong_tien":  1995000,
+        "trang_thai":  "Đã giao"
+    },
+    {
+        "_id":  "DH048",
+        "khachhang_id":  "KH014",
+        "ngay_dat":  "2026-10-18T16:45:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP034",
+                             "ten_sanpham":  "Áo khoác thể thao nữ Studio Slim Fit tôn dáng",
+                             "so_luong":  1,
+                             "don_gia":  459000,
+                             "thanh_tien":  459000
+                         },
+                         {
+                             "sanpham_id":  "SP048",
+                             "ten_sanpham":  "Quần legging nữ cạp cao định hình Motion nâng mông",
+                             "so_luong":  2,
+                             "don_gia":  299000,
+                             "thanh_tien":  598000
+                         }
+                     ],
+        "tong_tien":  1057000,
+        "trang_thai":  "Đang giao"
+    },
+    {
+        "_id":  "DH049",
+        "khachhang_id":  "KH005",
+        "ngay_dat":  "2026-10-22T11:20:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP038",
+                             "ten_sanpham":  "Áo hoodie nam basic nỉ bông túi Kangaroo",
+                             "so_luong":  1,
+                             "don_gia":  399000,
+                             "thanh_tien":  399000
+                         },
+                         {
+                             "sanpham_id":  "SP047",
+                             "ten_sanpham":  "Quần jogger nỉ thể thao bo gấu dày dặn ấm áp",
+                             "so_luong":  1,
+                             "don_gia":  349000,
+                             "thanh_tien":  349000
+                         }
+                     ],
+        "tong_tien":  748000,
+        "trang_thai":  "Đang xử lý"
+    },
+    {
+        "_id":  "DH050",
+        "khachhang_id":  "KH019",
+        "ngay_dat":  "2026-10-24T08:00:00Z",
+        "chi_tiet":  [
+                         {
+                             "sanpham_id":  "SP051",
+                             "ten_sanpham":  "Đầm len dệt kim dáng suông cổ lọ Thu Đông cao cấp",
+                             "so_luong":  1,
+                             "don_gia":  599000,
+                             "thanh_tien":  599000
+                         },
+                         {
+                             "sanpham_id":  "SP050",
+                             "ten_sanpham":  "Chân váy thể thao Pickleball / Tennis xếp ly có quần trong",
+                             "so_luong":  1,
+                             "don_gia":  279000,
+                             "thanh_tien":  279000
+                         }
+                     ],
+        "tong_tien":  878000,
+        "trang_thai":  "Chờ xác nhận"
+    }
+]

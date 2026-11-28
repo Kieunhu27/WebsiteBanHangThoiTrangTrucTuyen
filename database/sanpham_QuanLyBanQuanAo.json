@@ -1,0 +1,3567 @@
+[
+  {
+    "_id": "SP001",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Trắng kem",
+        "ton_kho": 20
+      },
+      {
+        "size": "M",
+        "mau": "Trắng kem",
+        "ton_kho": 25
+      },
+      {
+        "size": "L",
+        "mau": "Hồng pastel",
+        "ton_kho": 15
+      },
+      {
+        "size": "Freesize",
+        "mau": "Hồng pastel",
+        "ton_kho": 18
+      }
+    ],
+    "danhmuc_id": "DM02",
+    "gia_ban": 255000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/LytrW3BvCS3iZ1G3d93wDvAVcoN5WHkIaWDimHrX.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Áo babydoll cổ sen Sajin Top tơ thêu hoa cổ trụ viền bèo - - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP002",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Đen tuyền",
+        "ton_kho": 21
+      },
+      {
+        "size": "M",
+        "mau": "Đen tuyền",
+        "ton_kho": 26
+      },
+      {
+        "size": "L",
+        "mau": "Xanh baby",
+        "ton_kho": 16
+      },
+      {
+        "size": "Freesize",
+        "mau": "Xanh baby",
+        "ton_kho": 19
+      }
+    ],
+    "danhmuc_id": "DM04",
+    "gia_ban": 245000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/xU10TVUSoJNlbYwwEtbJkbK77yXXsPcFnPuGro9o.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Áo thun kiểu nữ THE C.I.U, áo thun babyblue tay ngắn phối viền ren - Lenka Top",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP003",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Hồng pastel",
+        "ton_kho": 22
+      },
+      {
+        "size": "M",
+        "mau": "Hồng pastel",
+        "ton_kho": 27
+      },
+      {
+        "size": "L",
+        "mau": "Be nhạt",
+        "ton_kho": 17
+      },
+      {
+        "size": "Freesize",
+        "mau": "Be nhạt",
+        "ton_kho": 20
+      }
+    ],
+    "danhmuc_id": "DM02",
+    "gia_ban": 305000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/KHpapkN35zNvqMUpl1lJx8AlYEoBZaQ3aGzJowq4.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Áo polo nữ Lexi Polo Top tay ngắn cổ sen phối viền ren - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP004",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Trắng",
+        "ton_kho": 23
+      },
+      {
+        "size": "M",
+        "mau": "Trắng",
+        "ton_kho": 28
+      },
+      {
+        "size": "L",
+        "mau": "Đen nhám",
+        "ton_kho": 18
+      },
+      {
+        "size": "Freesize",
+        "mau": "Đen nhám",
+        "ton_kho": 21
+      }
+    ],
+    "danhmuc_id": "DM01",
+    "gia_ban": 355000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/7OwcXwWERC32sDihQnHsCwaRW8p2ElwtGrXsxUWk.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Áo polo nữ tay ngắn Mary Polo Tee cổ bo tròn phối màu layer - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP005",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Xanh bơ",
+        "ton_kho": 24
+      },
+      {
+        "size": "M",
+        "mau": "Xanh bơ",
+        "ton_kho": 29
+      },
+      {
+        "size": "L",
+        "mau": "Trắng ngọc",
+        "ton_kho": 19
+      },
+      {
+        "size": "Freesize",
+        "mau": "Trắng ngọc",
+        "ton_kho": 22
+      }
+    ],
+    "danhmuc_id": "DM01",
+    "gia_ban": 235000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/xGA2jefr50PX6lXqReigwMyyLPy9cKXsckyhqi9V.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Áo thun cổ thuyền Nini Tee nhiều màu form ôm tôn dáng - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP006",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Nâu tây",
+        "ton_kho": 25
+      },
+      {
+        "size": "M",
+        "mau": "Nâu tây",
+        "ton_kho": 30
+      },
+      {
+        "size": "L",
+        "mau": "Be sáng",
+        "ton_kho": 20
+      },
+      {
+        "size": "Freesize",
+        "mau": "Be sáng",
+        "ton_kho": 23
+      }
+    ],
+    "danhmuc_id": "DM02",
+    "gia_ban": 255000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/xK2dNKaLz7icKoHQ4yimyYQvJglJf7pXCGA078u6.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Áo xô babydoll tay ngắn Fyn Top cổ vuông tay bồng layer viền ren - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP007",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Xám tiêu",
+        "ton_kho": 26
+      },
+      {
+        "size": "M",
+        "mau": "Xám tiêu",
+        "ton_kho": 31
+      },
+      {
+        "size": "L",
+        "mau": "Đen khói",
+        "ton_kho": 21
+      },
+      {
+        "size": "Freesize",
+        "mau": "Đen khói",
+        "ton_kho": 24
+      }
+    ],
+    "danhmuc_id": "DM02",
+    "gia_ban": 265000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/YIkfM7pCxKssjeiB5r4nc4Ruqm9icwsiNYbtP0ug.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Áo babydoll tay ngắn Jimmy Top cổ bèo phối ren form rộng - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP008",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Xanh denim",
+        "ton_kho": 27
+      },
+      {
+        "size": "M",
+        "mau": "Xanh denim",
+        "ton_kho": 32
+      },
+      {
+        "size": "L",
+        "mau": "Xanh nhạt",
+        "ton_kho": 22
+      },
+      {
+        "size": "Freesize",
+        "mau": "Xanh nhạt",
+        "ton_kho": 25
+      }
+    ],
+    "danhmuc_id": "DM01",
+    "gia_ban": 325000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/97XjXdG6X48THPbwBMw64HKHj2CDOfrxMBwJkpRy.png",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Áo thun dài tay ôm body Letty Long Sleeve Tee - C18 áo thun tay dài cổ vuông nhún ngực - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP009",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Tím pastel",
+        "ton_kho": 28
+      },
+      {
+        "size": "M",
+        "mau": "Tím pastel",
+        "ton_kho": 33
+      },
+      {
+        "size": "L",
+        "mau": "Trắng sữa",
+        "ton_kho": 23
+      },
+      {
+        "size": "Freesize",
+        "mau": "Trắng sữa",
+        "ton_kho": 26
+      }
+    ],
+    "danhmuc_id": "DM08",
+    "gia_ban": 675000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/Zh1cdja0h1oyDdbvzj4NY6n2Qkzu5eun2rtuomuB.png",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Đầm xòe hai dây Kayla Dress - C18 đầm tafta dáng dài phối nơ đi tiệc - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP010",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Trắng kem",
+        "ton_kho": 29
+      },
+      {
+        "size": "M",
+        "mau": "Trắng kem",
+        "ton_kho": 34
+      },
+      {
+        "size": "L",
+        "mau": "Hồng pastel",
+        "ton_kho": 24
+      },
+      {
+        "size": "Freesize",
+        "mau": "Hồng pastel",
+        "ton_kho": 27
+      }
+    ],
+    "danhmuc_id": "DM02",
+    "gia_ban": 355000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/5C2O0stDbIAvBcfAfb3wLJtW9lgTdUj48E7V0jVB.png",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Áo sơ mi cổ sen THE C.I.U, áo kiểu tay ngắn phối ren - Suna Top - C18",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP011",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Đen tuyền",
+        "ton_kho": 30
+      },
+      {
+        "size": "M",
+        "mau": "Đen tuyền",
+        "ton_kho": 35
+      },
+      {
+        "size": "L",
+        "mau": "Xanh baby",
+        "ton_kho": 25
+      },
+      {
+        "size": "Freesize",
+        "mau": "Xanh baby",
+        "ton_kho": 18
+      }
+    ],
+    "danhmuc_id": "DM06",
+    "gia_ban": 335000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/0KiDOdPKxxOgU7wY61mK74zBSmp5otxoZXVPV3jD.png",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Chân váy chữ A Wendy Skirt - C18 chân váy ngắn đính nơ cạp đai - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP012",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Hồng pastel",
+        "ton_kho": 31
+      },
+      {
+        "size": "M",
+        "mau": "Hồng pastel",
+        "ton_kho": 36
+      },
+      {
+        "size": "L",
+        "mau": "Be nhạt",
+        "ton_kho": 26
+      },
+      {
+        "size": "Freesize",
+        "mau": "Be nhạt",
+        "ton_kho": 19
+      }
+    ],
+    "danhmuc_id": "DM02",
+    "gia_ban": 415000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/vNMZH5MtfKTv4pqW44MAaZ19Z6uj2hhdbhwQyZSv.png",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Áo sơ mi linen Minzy Top - C18 áo kiểu tay dài cổ cao viền bèo - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP013",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Trắng",
+        "ton_kho": 32
+      },
+      {
+        "size": "M",
+        "mau": "Trắng",
+        "ton_kho": 37
+      },
+      {
+        "size": "L",
+        "mau": "Đen nhám",
+        "ton_kho": 15
+      },
+      {
+        "size": "Freesize",
+        "mau": "Đen nhám",
+        "ton_kho": 20
+      }
+    ],
+    "danhmuc_id": "DM05",
+    "gia_ban": 475000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/sVZricsYyd1Op17dxXzHUw7IKdbztmVS2pkL41ZG.png",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Đầm dáng A Celina Dress - C18 đầm ngắn cổ vuông dáng xòe đính nơ ngực - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP014",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Xanh bơ",
+        "ton_kho": 33
+      },
+      {
+        "size": "M",
+        "mau": "Xanh bơ",
+        "ton_kho": 38
+      },
+      {
+        "size": "L",
+        "mau": "Trắng ngọc",
+        "ton_kho": 16
+      },
+      {
+        "size": "Freesize",
+        "mau": "Trắng ngọc",
+        "ton_kho": 21
+      }
+    ],
+    "danhmuc_id": "DM06",
+    "gia_ban": 395000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/YFwxGHWhBV2gbnJjlYhMyVhrywOa7zAPbDJTHhBz.png",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Chân váy lụa chữ A Pila Skirt - C18 chân váy ngắn cạp cao thắt nơ bản to - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP015",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Nâu tây",
+        "ton_kho": 34
+      },
+      {
+        "size": "M",
+        "mau": "Nâu tây",
+        "ton_kho": 39
+      },
+      {
+        "size": "L",
+        "mau": "Be sáng",
+        "ton_kho": 17
+      },
+      {
+        "size": "Freesize",
+        "mau": "Be sáng",
+        "ton_kho": 22
+      }
+    ],
+    "danhmuc_id": "DM01",
+    "gia_ban": 265000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/TgzbZixC5bq6nF0ioxAOgIJRnz3Yo9C6JZHHIlsk.png",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Áo thun tay dài Amy Long Sleeve Tee - C18 áo thun ôm body cổ thuyền phối dây buộc cổ - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP016",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Xám tiêu",
+        "ton_kho": 20
+      },
+      {
+        "size": "M",
+        "mau": "Xám tiêu",
+        "ton_kho": 40
+      },
+      {
+        "size": "L",
+        "mau": "Đen khói",
+        "ton_kho": 18
+      },
+      {
+        "size": "Freesize",
+        "mau": "Đen khói",
+        "ton_kho": 23
+      }
+    ],
+    "danhmuc_id": "DM05",
+    "gia_ban": 595000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/r1lprnHp10bBkWIqU360C2ROoLZOzKDTIz0M2see.png",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Đầm xòe bí Ariel Dress - C18 đầm tay ngắn hạ eo dáng xòe bồng - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP017",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Xanh denim",
+        "ton_kho": 21
+      },
+      {
+        "size": "M",
+        "mau": "Xanh denim",
+        "ton_kho": 41
+      },
+      {
+        "size": "L",
+        "mau": "Xanh nhạt",
+        "ton_kho": 19
+      },
+      {
+        "size": "Freesize",
+        "mau": "Xanh nhạt",
+        "ton_kho": 24
+      }
+    ],
+    "danhmuc_id": "DM08",
+    "gia_ban": 595000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/mljTqncm6wc0jHHiBugfu87RgczWboXBxeMmNfKl.png",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Đầm tafta hai dây Yoona Dress - C18 đầm xòe bí thắt nơ bản to - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP018",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Tím pastel",
+        "ton_kho": 22
+      },
+      {
+        "size": "M",
+        "mau": "Tím pastel",
+        "ton_kho": 42
+      },
+      {
+        "size": "L",
+        "mau": "Trắng sữa",
+        "ton_kho": 20
+      },
+      {
+        "size": "Freesize",
+        "mau": "Trắng sữa",
+        "ton_kho": 25
+      }
+    ],
+    "danhmuc_id": "DM06",
+    "gia_ban": 295000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/cXwLUrSkJBHnvsyNWzM9s9mJfnjAbvpxmDS5Ggw9.png",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Chân váy xòe chữ A Amber Skirt - C18 chân váy ngắn cạp cao màu trắng viền ren - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP019",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Trắng kem",
+        "ton_kho": 23
+      },
+      {
+        "size": "M",
+        "mau": "Trắng kem",
+        "ton_kho": 43
+      },
+      {
+        "size": "L",
+        "mau": "Hồng pastel",
+        "ton_kho": 21
+      },
+      {
+        "size": "Freesize",
+        "mau": "Hồng pastel",
+        "ton_kho": 26
+      }
+    ],
+    "danhmuc_id": "DM01",
+    "gia_ban": 335000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/FtvKPEWZCuC2SJQMZ6rsBLwfHVpUsMasSgpFIAw9.png",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Áo thun polo nữ Stacy Polo Tee - C18 áo polo tay ngắn nhún phồng phối ren vintage - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP020",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Đen tuyền",
+        "ton_kho": 24
+      },
+      {
+        "size": "M",
+        "mau": "Đen tuyền",
+        "ton_kho": 44
+      },
+      {
+        "size": "L",
+        "mau": "Xanh baby",
+        "ton_kho": 22
+      },
+      {
+        "size": "Freesize",
+        "mau": "Xanh baby",
+        "ton_kho": 27
+      }
+    ],
+    "danhmuc_id": "DM06",
+    "gia_ban": 325000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/6kNpj5dCZTuTaQ6xXif8CIcSBZHKLq4oII6ZzNbd.png",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Chân váy chữ A Habi Skirt - C18 chân váy trơn ngắn cạp cao thanh lịch - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP021",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Hồng pastel",
+        "ton_kho": 25
+      },
+      {
+        "size": "M",
+        "mau": "Hồng pastel",
+        "ton_kho": 25
+      },
+      {
+        "size": "L",
+        "mau": "Be nhạt",
+        "ton_kho": 23
+      },
+      {
+        "size": "Freesize",
+        "mau": "Be nhạt",
+        "ton_kho": 18
+      }
+    ],
+    "danhmuc_id": "DM02",
+    "gia_ban": 335000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/PgcvAPgdRCb9MmAIiILQ20WobQIIHdVqeqmdn1hX.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Áo trễ vai kate Lumia Top phối ren thắt nơ - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP022",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Trắng",
+        "ton_kho": 26
+      },
+      {
+        "size": "M",
+        "mau": "Trắng",
+        "ton_kho": 26
+      },
+      {
+        "size": "L",
+        "mau": "Đen nhám",
+        "ton_kho": 24
+      },
+      {
+        "size": "Freesize",
+        "mau": "Đen nhám",
+        "ton_kho": 19
+      }
+    ],
+    "danhmuc_id": "DM03",
+    "gia_ban": 475000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/7eFA3WnRiAfSCk174jUMSPIZnMvHcssnnHO04Hpj.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Quần tây ống rộng Jin Pants - JIN01 cạp cao vắt chéo xếp ly tôn dáng - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP023",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Xanh bơ",
+        "ton_kho": 27
+      },
+      {
+        "size": "M",
+        "mau": "Xanh bơ",
+        "ton_kho": 27
+      },
+      {
+        "size": "L",
+        "mau": "Trắng ngọc",
+        "ton_kho": 25
+      },
+      {
+        "size": "Freesize",
+        "mau": "Trắng ngọc",
+        "ton_kho": 20
+      }
+    ],
+    "danhmuc_id": "DM02",
+    "gia_ban": 345000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/D8yhG7hTaT5ybbvVsAFmHf1jSmazNTObO8MT7SyM.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Áo trễ vai caro  Fiona Top dáng peplum chiết eo - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP024",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Nâu tây",
+        "ton_kho": 28
+      },
+      {
+        "size": "M",
+        "mau": "Nâu tây",
+        "ton_kho": 28
+      },
+      {
+        "size": "L",
+        "mau": "Be sáng",
+        "ton_kho": 26
+      },
+      {
+        "size": "Freesize",
+        "mau": "Be sáng",
+        "ton_kho": 21
+      }
+    ],
+    "danhmuc_id": "DM03",
+    "gia_ban": 475000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/4d9yA2geJdYec9hSq7qSTqn5xKlkohtbLNy24jIn.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Quần tây ống rộng cạp cao xếp ly dáng suông Maddy Pants - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP025",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Xám tiêu",
+        "ton_kho": 29
+      },
+      {
+        "size": "M",
+        "mau": "Xám tiêu",
+        "ton_kho": 29
+      },
+      {
+        "size": "L",
+        "mau": "Đen khói",
+        "ton_kho": 15
+      },
+      {
+        "size": "Freesize",
+        "mau": "Đen khói",
+        "ton_kho": 22
+      }
+    ],
+    "danhmuc_id": "DM06",
+    "gia_ban": 405000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/lVkbp6jXPTTLFz9oHAJB9jSZXHsDjadNqYRcWY6e.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Chân váy ngắn chữ A Ivy Skirt - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP026",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Xanh denim",
+        "ton_kho": 30
+      },
+      {
+        "size": "M",
+        "mau": "Xanh denim",
+        "ton_kho": 30
+      },
+      {
+        "size": "L",
+        "mau": "Xanh nhạt",
+        "ton_kho": 16
+      },
+      {
+        "size": "Freesize",
+        "mau": "Xanh nhạt",
+        "ton_kho": 23
+      }
+    ],
+    "danhmuc_id": "DM03",
+    "gia_ban": 535000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/uv08kPN52jSBUi8um5P8ANOK5FWjklxwTmj20VZU.png",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Quần jean ống đứng Straight Jeans - 072602 cạp cao dáng suông hack dáng - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP027",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Tím pastel",
+        "ton_kho": 31
+      },
+      {
+        "size": "M",
+        "mau": "Tím pastel",
+        "ton_kho": 31
+      },
+      {
+        "size": "L",
+        "mau": "Trắng sữa",
+        "ton_kho": 17
+      },
+      {
+        "size": "Freesize",
+        "mau": "Trắng sữa",
+        "ton_kho": 24
+      }
+    ],
+    "danhmuc_id": "DM03",
+    "gia_ban": 535000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/JQoTn2GWXGyYRMJyRC5DHYwTUn08JJwI4Aur60QX.png",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Quần jean ống rộng Wide Leg Jeans - 072603 cạp cao màu xanh đen hack dáng - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP028",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Trắng kem",
+        "ton_kho": 32
+      },
+      {
+        "size": "M",
+        "mau": "Trắng kem",
+        "ton_kho": 32
+      },
+      {
+        "size": "L",
+        "mau": "Hồng pastel",
+        "ton_kho": 18
+      },
+      {
+        "size": "Freesize",
+        "mau": "Hồng pastel",
+        "ton_kho": 25
+      }
+    ],
+    "danhmuc_id": "DM01",
+    "gia_ban": 275000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/YU9Lj7LddmWFaAUVP3DJi7X5Zybzz9SXta5Cqz2Y.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Áo thun baby tee Bambi Tee tay ngắn ôm body tôn dáng - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP029",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Đen tuyền",
+        "ton_kho": 33
+      },
+      {
+        "size": "M",
+        "mau": "Đen tuyền",
+        "ton_kho": 33
+      },
+      {
+        "size": "L",
+        "mau": "Xanh baby",
+        "ton_kho": 19
+      },
+      {
+        "size": "Freesize",
+        "mau": "Xanh baby",
+        "ton_kho": 26
+      }
+    ],
+    "danhmuc_id": "DM01",
+    "gia_ban": 295000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/6oTK2wwXyRWcrI4Q3O71rKn7i8iV6oADCuVVuHao.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Áo thun dài tay raglan kẻ sọc Gavin Long Sleeve Tee - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP030",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Hồng pastel",
+        "ton_kho": 34
+      },
+      {
+        "size": "M",
+        "mau": "Hồng pastel",
+        "ton_kho": 34
+      },
+      {
+        "size": "L",
+        "mau": "Be nhạt",
+        "ton_kho": 20
+      },
+      {
+        "size": "Freesize",
+        "mau": "Be nhạt",
+        "ton_kho": 27
+      }
+    ],
+    "danhmuc_id": "DM05",
+    "gia_ban": 495000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/VxYuIjw8LQ2Brd2STW7w7t3OW2pCa3EtUPsTnwmm.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Đầm xòe chấm bi nhí Kima Dress tay phồng cổ sen xếp tầng - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP031",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Trắng",
+        "ton_kho": 20
+      },
+      {
+        "size": "M",
+        "mau": "Trắng",
+        "ton_kho": 35
+      },
+      {
+        "size": "L",
+        "mau": "Đen nhám",
+        "ton_kho": 21
+      },
+      {
+        "size": "Freesize",
+        "mau": "Đen nhám",
+        "ton_kho": 18
+      }
+    ],
+    "danhmuc_id": "DM05",
+    "gia_ban": 395000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/UslpPcoyLDMckDfUoUPZb2sAcTeeyZx7HJLqyS6F.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Đầm kate xòe Natalia Dress tay phồng cổ trụ chiết eo - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP032",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Xanh bơ",
+        "ton_kho": 21
+      },
+      {
+        "size": "M",
+        "mau": "Xanh bơ",
+        "ton_kho": 36
+      },
+      {
+        "size": "L",
+        "mau": "Trắng ngọc",
+        "ton_kho": 22
+      },
+      {
+        "size": "Freesize",
+        "mau": "Trắng ngọc",
+        "ton_kho": 19
+      }
+    ],
+    "danhmuc_id": "DM01",
+    "gia_ban": 305000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/1jibMzNVKHVGE6Ugng5aoXEs8rKfQo59AOr1jX9y.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Áo thun baby tee Chita Tee ôm body in chữ Confident - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP033",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Nâu tây",
+        "ton_kho": 22
+      },
+      {
+        "size": "M",
+        "mau": "Nâu tây",
+        "ton_kho": 37
+      },
+      {
+        "size": "L",
+        "mau": "Be sáng",
+        "ton_kho": 23
+      },
+      {
+        "size": "Freesize",
+        "mau": "Be sáng",
+        "ton_kho": 20
+      }
+    ],
+    "danhmuc_id": "DM05",
+    "gia_ban": 435000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/ADdV1JK0Hfk2yd69AlEKIcarm4ovfiACGmKXmS95.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Đầm xòe chấm bi Eva Dress cổ sơ mi phối thắt lưng - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP034",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Xám tiêu",
+        "ton_kho": 23
+      },
+      {
+        "size": "M",
+        "mau": "Xám tiêu",
+        "ton_kho": 38
+      },
+      {
+        "size": "L",
+        "mau": "Đen khói",
+        "ton_kho": 24
+      },
+      {
+        "size": "Freesize",
+        "mau": "Đen khói",
+        "ton_kho": 21
+      }
+    ],
+    "danhmuc_id": "DM05",
+    "gia_ban": 355000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/HKF3VTOAhkBsOT1MygwfPSGx246MGVKpNrPPHRft.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Đầm babydoll Hani Dress form rộng cổ sen thắt nơ - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP035",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Xanh denim",
+        "ton_kho": 24
+      },
+      {
+        "size": "M",
+        "mau": "Xanh denim",
+        "ton_kho": 39
+      },
+      {
+        "size": "L",
+        "mau": "Xanh nhạt",
+        "ton_kho": 25
+      },
+      {
+        "size": "Freesize",
+        "mau": "Xanh nhạt",
+        "ton_kho": 22
+      }
+    ],
+    "danhmuc_id": "DM05",
+    "gia_ban": 455000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/Z9KgnAm9hUQ6BMmP0mWJGWaOvru6UflszE75j0fD.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Đầm chữ A sát nách Barbie Dress cổ thuyền xếp tầng bèo - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP036",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Tím pastel",
+        "ton_kho": 25
+      },
+      {
+        "size": "M",
+        "mau": "Tím pastel",
+        "ton_kho": 40
+      },
+      {
+        "size": "L",
+        "mau": "Trắng sữa",
+        "ton_kho": 26
+      },
+      {
+        "size": "Freesize",
+        "mau": "Trắng sữa",
+        "ton_kho": 23
+      }
+    ],
+    "danhmuc_id": "DM05",
+    "gia_ban": 495000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/GOdDfuQv1L6yGqcOwBw0J5HgNpFIljOULxg5GcFz.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Đầm trễ vai Sina Dress nhún ngực bo eo - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP037",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Trắng kem",
+        "ton_kho": 26
+      },
+      {
+        "size": "M",
+        "mau": "Trắng kem",
+        "ton_kho": 41
+      },
+      {
+        "size": "L",
+        "mau": "Hồng pastel",
+        "ton_kho": 15
+      },
+      {
+        "size": "Freesize",
+        "mau": "Hồng pastel",
+        "ton_kho": 24
+      }
+    ],
+    "danhmuc_id": "DM02",
+    "gia_ban": 375000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/8NbJDNEkwH3M7hpNoB83eLOcfWhPkMc0lArqK2E1.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Áo kiểu chấm bi Laura Top tay ngắn phối bèo - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP038",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Đen tuyền",
+        "ton_kho": 27
+      },
+      {
+        "size": "M",
+        "mau": "Đen tuyền",
+        "ton_kho": 42
+      },
+      {
+        "size": "L",
+        "mau": "Xanh baby",
+        "ton_kho": 16
+      },
+      {
+        "size": "Freesize",
+        "mau": "Xanh baby",
+        "ton_kho": 25
+      }
+    ],
+    "danhmuc_id": "DM03",
+    "gia_ban": 495000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/6CWGCB3ixtVWzPnZCfDgkJNwU4j5UBZ5wkzqrSG4.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Quần ống suông nữ Fumi Pants xếp ly phối cúc - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP039",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Hồng pastel",
+        "ton_kho": 28
+      },
+      {
+        "size": "M",
+        "mau": "Hồng pastel",
+        "ton_kho": 43
+      },
+      {
+        "size": "L",
+        "mau": "Be nhạt",
+        "ton_kho": 17
+      },
+      {
+        "size": "Freesize",
+        "mau": "Be nhạt",
+        "ton_kho": 26
+      }
+    ],
+    "danhmuc_id": "DM03",
+    "gia_ban": 455000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/UW3RTamZICZNEqXNGdou7djw347mWSMViPwusTNz.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Quần ống suông nữ Cici Pants cạp cao dáng rộng - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP040",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Trắng",
+        "ton_kho": 29
+      },
+      {
+        "size": "M",
+        "mau": "Trắng",
+        "ton_kho": 44
+      },
+      {
+        "size": "L",
+        "mau": "Đen nhám",
+        "ton_kho": 18
+      },
+      {
+        "size": "Freesize",
+        "mau": "Đen nhám",
+        "ton_kho": 27
+      }
+    ],
+    "danhmuc_id": "DM01",
+    "gia_ban": 295000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/Z3fqkvVQbQPIJfqfyYTb5xVspK2a9fpQ2m5o5uQf.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Áo thun ôm body tay ngắn Suga Tee cổ tròn in chữ - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP041",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Xanh bơ",
+        "ton_kho": 30
+      },
+      {
+        "size": "M",
+        "mau": "Xanh bơ",
+        "ton_kho": 25
+      },
+      {
+        "size": "L",
+        "mau": "Trắng ngọc",
+        "ton_kho": 19
+      },
+      {
+        "size": "Freesize",
+        "mau": "Trắng ngọc",
+        "ton_kho": 18
+      }
+    ],
+    "danhmuc_id": "DM01",
+    "gia_ban": 335000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/iYmDbm192DJ27AByBus02xSGxO3h7D6OAMXbqPLs.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Áo thun nữ cotton tay ngắn Dami Tee cổ tròn in chữ - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP042",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Nâu tây",
+        "ton_kho": 31
+      },
+      {
+        "size": "M",
+        "mau": "Nâu tây",
+        "ton_kho": 26
+      },
+      {
+        "size": "L",
+        "mau": "Be sáng",
+        "ton_kho": 20
+      },
+      {
+        "size": "Freesize",
+        "mau": "Be sáng",
+        "ton_kho": 19
+      }
+    ],
+    "danhmuc_id": "DM08",
+    "gia_ban": 455000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/sKPs9OUq4YCinCHKERRj1H5zX5Qvm94ssAGEAoTl.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Đầm midi dáng xòe Yura Dress váy dài hai dây (ko kèm áo trong) - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP043",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Xám tiêu",
+        "ton_kho": 32
+      },
+      {
+        "size": "M",
+        "mau": "Xám tiêu",
+        "ton_kho": 27
+      },
+      {
+        "size": "L",
+        "mau": "Đen khói",
+        "ton_kho": 21
+      },
+      {
+        "size": "Freesize",
+        "mau": "Đen khói",
+        "ton_kho": 20
+      }
+    ],
+    "danhmuc_id": "DM08",
+    "gia_ban": 495000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/CIcmjT2MBCkxsG72VSBo4NQEdKkrWLUpOUUdtV4h.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Đầm hai dây sọc caro Mavis Dress dáng dài chiết eo đính cúc - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP044",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Xanh denim",
+        "ton_kho": 33
+      },
+      {
+        "size": "M",
+        "mau": "Xanh denim",
+        "ton_kho": 28
+      },
+      {
+        "size": "L",
+        "mau": "Xanh nhạt",
+        "ton_kho": 22
+      },
+      {
+        "size": "Freesize",
+        "mau": "Xanh nhạt",
+        "ton_kho": 21
+      }
+    ],
+    "danhmuc_id": "DM03",
+    "gia_ban": 355000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/3z0pPkgWDQeRkUxpoDfNPRT8rWQ2X28VEelLtCSA.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Áo gile nữ kaki Ella Top cổ V chiết eo dáng peplum - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP045",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Tím pastel",
+        "ton_kho": 34
+      },
+      {
+        "size": "M",
+        "mau": "Tím pastel",
+        "ton_kho": 29
+      },
+      {
+        "size": "L",
+        "mau": "Trắng sữa",
+        "ton_kho": 23
+      },
+      {
+        "size": "Freesize",
+        "mau": "Trắng sữa",
+        "ton_kho": 22
+      }
+    ],
+    "danhmuc_id": "DM03",
+    "gia_ban": 485000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/boZqa2ha13XNXBLr4eih7xSpTMHP8E60UydWcYk3.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Quần jean ống rộng nữ lưng cao Wide Leg Jeans - 102504 dáng suông basic - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP046",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Trắng kem",
+        "ton_kho": 20
+      },
+      {
+        "size": "M",
+        "mau": "Trắng kem",
+        "ton_kho": 30
+      },
+      {
+        "size": "L",
+        "mau": "Hồng pastel",
+        "ton_kho": 24
+      },
+      {
+        "size": "Freesize",
+        "mau": "Hồng pastel",
+        "ton_kho": 23
+      }
+    ],
+    "danhmuc_id": "DM01",
+    "gia_ban": 295000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/Fx86JKpVWyWP4Cgffa3rnlqv3YITbCe0EER1L0II.png",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Áo thun giấy tay dài Sherry Long Sleeve Tee - C17 cổ thuyền in chữ - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP047",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Đen tuyền",
+        "ton_kho": 21
+      },
+      {
+        "size": "M",
+        "mau": "Đen tuyền",
+        "ton_kho": 31
+      },
+      {
+        "size": "L",
+        "mau": "Xanh baby",
+        "ton_kho": 25
+      },
+      {
+        "size": "Freesize",
+        "mau": "Xanh baby",
+        "ton_kho": 24
+      }
+    ],
+    "danhmuc_id": "DM07",
+    "gia_ban": 405000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/C7gjx081qaBIs6PnyozzwqOEMN5yTbosZNDyAaiz.png",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Quần yếm jean dáng ngắn Hailey Overall Short - C17 - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP048",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Hồng pastel",
+        "ton_kho": 22
+      },
+      {
+        "size": "M",
+        "mau": "Hồng pastel",
+        "ton_kho": 32
+      },
+      {
+        "size": "L",
+        "mau": "Be nhạt",
+        "ton_kho": 26
+      },
+      {
+        "size": "Freesize",
+        "mau": "Be nhạt",
+        "ton_kho": 25
+      }
+    ],
+    "danhmuc_id": "DM06",
+    "gia_ban": 355000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/wJw1xkm0g6N2Wad2hPyybiVkSTON9YMDWRb6ipi6.png",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Quần short jean cạp cao Candice Short - C17 ống rộng chỉ nổi - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP049",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Trắng",
+        "ton_kho": 23
+      },
+      {
+        "size": "M",
+        "mau": "Trắng",
+        "ton_kho": 33
+      },
+      {
+        "size": "L",
+        "mau": "Đen nhám",
+        "ton_kho": 15
+      },
+      {
+        "size": "Freesize",
+        "mau": "Đen nhám",
+        "ton_kho": 26
+      }
+    ],
+    "danhmuc_id": "DM06",
+    "gia_ban": 395000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/zxwN39wMVZ4wZkrhLoTFP3c9aMSf2YQdyFdbA21D.png",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Chân váy ngắn denim lụa chữ A Ruby Skirt - C17 - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP050",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Xanh bơ",
+        "ton_kho": 24
+      },
+      {
+        "size": "M",
+        "mau": "Xanh bơ",
+        "ton_kho": 34
+      },
+      {
+        "size": "L",
+        "mau": "Trắng ngọc",
+        "ton_kho": 16
+      },
+      {
+        "size": "Freesize",
+        "mau": "Trắng ngọc",
+        "ton_kho": 27
+      }
+    ],
+    "danhmuc_id": "DM03",
+    "gia_ban": 395000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/g8kqVAWGlETeIeXEjdqc3DjzqQWkiNaaYr2UJn9r.png",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Áo kiểu denim lụa cổ V xếp ly Sophia Top - C17 - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP051",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Nâu tây",
+        "ton_kho": 25
+      },
+      {
+        "size": "M",
+        "mau": "Nâu tây",
+        "ton_kho": 35
+      },
+      {
+        "size": "L",
+        "mau": "Be sáng",
+        "ton_kho": 17
+      },
+      {
+        "size": "Freesize",
+        "mau": "Be sáng",
+        "ton_kho": 18
+      }
+    ],
+    "danhmuc_id": "DM06",
+    "gia_ban": 495000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/UiDuaVZV3DL8ecGl6pNw71gfrtUAdmLxEIi77dOA.png",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Đầm jean tay ngắn Sachi Dress - C17 cổ sơ mi xếp ly chân váy - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP052",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Xám tiêu",
+        "ton_kho": 26
+      },
+      {
+        "size": "M",
+        "mau": "Xám tiêu",
+        "ton_kho": 36
+      },
+      {
+        "size": "L",
+        "mau": "Đen khói",
+        "ton_kho": 18
+      },
+      {
+        "size": "Freesize",
+        "mau": "Đen khói",
+        "ton_kho": 19
+      }
+    ],
+    "danhmuc_id": "DM02",
+    "gia_ban": 405000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/49YCv57f1VDKMwBooMEcjscv9XuiUHL3pUIqVEEa.png",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Áo sơ mi linen tay dài Elisa Shirt - C17 cổ bèo phối bèo - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP053",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Xanh denim",
+        "ton_kho": 27
+      },
+      {
+        "size": "M",
+        "mau": "Xanh denim",
+        "ton_kho": 37
+      },
+      {
+        "size": "L",
+        "mau": "Xanh nhạt",
+        "ton_kho": 19
+      },
+      {
+        "size": "Freesize",
+        "mau": "Xanh nhạt",
+        "ton_kho": 20
+      }
+    ],
+    "danhmuc_id": "DM07",
+    "gia_ban": 395000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/EdEHY7XO5V04UEuD9DPN0Fssi0BtokdZLE8UleUu.png",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Áo cổ yếm denim dáng peplum Caroline Top - C17 - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP054",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Tím pastel",
+        "ton_kho": 28
+      },
+      {
+        "size": "M",
+        "mau": "Tím pastel",
+        "ton_kho": 38
+      },
+      {
+        "size": "L",
+        "mau": "Trắng sữa",
+        "ton_kho": 20
+      },
+      {
+        "size": "Freesize",
+        "mau": "Trắng sữa",
+        "ton_kho": 21
+      }
+    ],
+    "danhmuc_id": "DM08",
+    "gia_ban": 495000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/z0PmugrENm539jj1Wmr5sSdCjZE61yKQTvF7ZE3F.png",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Đầm hai dây denim đính nơ bản to Mariko Dress - C17 - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP055",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Trắng kem",
+        "ton_kho": 29
+      },
+      {
+        "size": "M",
+        "mau": "Trắng kem",
+        "ton_kho": 39
+      },
+      {
+        "size": "L",
+        "mau": "Hồng pastel",
+        "ton_kho": 21
+      },
+      {
+        "size": "Freesize",
+        "mau": "Hồng pastel",
+        "ton_kho": 22
+      }
+    ],
+    "danhmuc_id": "DM05",
+    "gia_ban": 495000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/AT3VQ6Y70X5NPMQPHFTdA05oWLOFWPfoSbtr0rqA.png",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Đầm caro xòe tay ngắn xếp ly Amora Dress - C17 - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP056",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Đen tuyền",
+        "ton_kho": 30
+      },
+      {
+        "size": "M",
+        "mau": "Đen tuyền",
+        "ton_kho": 40
+      },
+      {
+        "size": "L",
+        "mau": "Xanh baby",
+        "ton_kho": 22
+      },
+      {
+        "size": "Freesize",
+        "mau": "Xanh baby",
+        "ton_kho": 23
+      }
+    ],
+    "danhmuc_id": "DM06",
+    "gia_ban": 475000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/I4HCVbSDLrPRreXdLOnm9FrdFy8XyuUX43FPMBbx.png",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Chân váy midi caro vạt xéo Renny Skirt - C17 - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP057",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Hồng pastel",
+        "ton_kho": 31
+      },
+      {
+        "size": "M",
+        "mau": "Hồng pastel",
+        "ton_kho": 41
+      },
+      {
+        "size": "L",
+        "mau": "Be nhạt",
+        "ton_kho": 23
+      },
+      {
+        "size": "Freesize",
+        "mau": "Be nhạt",
+        "ton_kho": 24
+      }
+    ],
+    "danhmuc_id": "DM01",
+    "gia_ban": 255000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/OYDTYkFUti13hDWAqgxgUDbwCk8JjDiN3eHn6sCs.png",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Áo babytee cotton tay ngắn Miala Tee - C17 - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP058",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Trắng",
+        "ton_kho": 32
+      },
+      {
+        "size": "M",
+        "mau": "Trắng",
+        "ton_kho": 42
+      },
+      {
+        "size": "L",
+        "mau": "Đen nhám",
+        "ton_kho": 24
+      },
+      {
+        "size": "Freesize",
+        "mau": "Đen nhám",
+        "ton_kho": 25
+      }
+    ],
+    "danhmuc_id": "DM03",
+    "gia_ban": 395000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/LCL7me6LzOXKw4kYKCbpAmWRIP2uNRsgRGsWp0i0.png",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Áo kiểu jean cổ vuông Jia Top - C17 chiết eo xẻ vạt - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP059",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Xanh bơ",
+        "ton_kho": 33
+      },
+      {
+        "size": "M",
+        "mau": "Xanh bơ",
+        "ton_kho": 43
+      },
+      {
+        "size": "L",
+        "mau": "Trắng ngọc",
+        "ton_kho": 25
+      },
+      {
+        "size": "Freesize",
+        "mau": "Trắng ngọc",
+        "ton_kho": 26
+      }
+    ],
+    "danhmuc_id": "DM06",
+    "gia_ban": 395000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/hKCCgZeBRZAoJQ3Gkks7MvcFTe6SzdJaFyo5hj1q.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Quần short kaki dáng lửng Solar Short cạp cao ống rộng - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP060",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Nâu tây",
+        "ton_kho": 34
+      },
+      {
+        "size": "M",
+        "mau": "Nâu tây",
+        "ton_kho": 44
+      },
+      {
+        "size": "L",
+        "mau": "Be sáng",
+        "ton_kho": 26
+      },
+      {
+        "size": "Freesize",
+        "mau": "Be sáng",
+        "ton_kho": 27
+      }
+    ],
+    "danhmuc_id": "DM02",
+    "gia_ban": 335000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/VfJCxzrKQTKruTWLcoiGGGrLnKls7S7R6elBmCtk.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Áo kiểu tay ngắn Davika Top chiết eo phối cúc nổi - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP061",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Xám tiêu",
+        "ton_kho": 20
+      },
+      {
+        "size": "M",
+        "mau": "Xám tiêu",
+        "ton_kho": 25
+      },
+      {
+        "size": "L",
+        "mau": "Đen khói",
+        "ton_kho": 15
+      },
+      {
+        "size": "Freesize",
+        "mau": "Đen khói",
+        "ton_kho": 18
+      }
+    ],
+    "danhmuc_id": "DM02",
+    "gia_ban": 355000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/BGvsKeoNpZgJ6IUwxnnWxPzIY9eR8tIyZiiZW4tw.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Áo babydoll tơ Taka Top cổ V phồng dáng bí - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP062",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Xanh denim",
+        "ton_kho": 21
+      },
+      {
+        "size": "M",
+        "mau": "Xanh denim",
+        "ton_kho": 26
+      },
+      {
+        "size": "L",
+        "mau": "Xanh nhạt",
+        "ton_kho": 16
+      },
+      {
+        "size": "Freesize",
+        "mau": "Xanh nhạt",
+        "ton_kho": 19
+      }
+    ],
+    "danhmuc_id": "DM02",
+    "gia_ban": 335000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/pIduMPEdCWxiZYjndu8k79UEveMEq2VYfAlYCQiI.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Áo sơ mi caro Kissy Top sát nách form babydoll xếp ly - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP063",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Tím pastel",
+        "ton_kho": 22
+      },
+      {
+        "size": "M",
+        "mau": "Tím pastel",
+        "ton_kho": 27
+      },
+      {
+        "size": "L",
+        "mau": "Trắng sữa",
+        "ton_kho": 17
+      },
+      {
+        "size": "Freesize",
+        "mau": "Trắng sữa",
+        "ton_kho": 20
+      }
+    ],
+    "danhmuc_id": "DM08",
+    "gia_ban": 365000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/SetVFtK2fYWlCQZBg7CYuVcWuH9xpQLxQl8xjMC7.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Áo ống denim Fancy Top áo gập viền dáng peplum - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP064",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Trắng kem",
+        "ton_kho": 23
+      },
+      {
+        "size": "M",
+        "mau": "Trắng kem",
+        "ton_kho": 28
+      },
+      {
+        "size": "L",
+        "mau": "Hồng pastel",
+        "ton_kho": 18
+      },
+      {
+        "size": "Freesize",
+        "mau": "Hồng pastel",
+        "ton_kho": 21
+      }
+    ],
+    "danhmuc_id": "DM02",
+    "gia_ban": 375000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/B404Nakyj9MDBwSnSS76vTm7xP8cGfE18PK8rzm0.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Áo trễ vai sọc caro Sam Top tay phồng nhún eo - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP065",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Đen tuyền",
+        "ton_kho": 24
+      },
+      {
+        "size": "M",
+        "mau": "Đen tuyền",
+        "ton_kho": 29
+      },
+      {
+        "size": "L",
+        "mau": "Xanh baby",
+        "ton_kho": 19
+      },
+      {
+        "size": "Freesize",
+        "mau": "Xanh baby",
+        "ton_kho": 22
+      }
+    ],
+    "danhmuc_id": "DM06",
+    "gia_ban": 435000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/T24oCwK2gzYlcgpkGjEFxWr85F1weWEUVWAbDkId.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Chân váy midi sọc caro Somi Midi Skirt vạt xéo lệch tà - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP066",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Hồng pastel",
+        "ton_kho": 25
+      },
+      {
+        "size": "M",
+        "mau": "Hồng pastel",
+        "ton_kho": 30
+      },
+      {
+        "size": "L",
+        "mau": "Be nhạt",
+        "ton_kho": 20
+      },
+      {
+        "size": "Freesize",
+        "mau": "Be nhạt",
+        "ton_kho": 23
+      }
+    ],
+    "danhmuc_id": "DM02",
+    "gia_ban": 355000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/F6uq2RZkWSGVUwvEJlGkQPVRHyUFEgRQBvauigaX.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Áo thun giấy tay dài layer 2 lớp Ruka Top - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP067",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Trắng",
+        "ton_kho": 26
+      },
+      {
+        "size": "M",
+        "mau": "Trắng",
+        "ton_kho": 31
+      },
+      {
+        "size": "L",
+        "mau": "Đen nhám",
+        "ton_kho": 21
+      },
+      {
+        "size": "Freesize",
+        "mau": "Đen nhám",
+        "ton_kho": 24
+      }
+    ],
+    "danhmuc_id": "DM06",
+    "gia_ban": 395000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/Bbvm7SUmnMRur1XefoaN1Jp1oVr6KAh3clWwaHoH.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Chân váy dài xòe vạt xéo Liam Midi Skirt - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP068",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Xanh bơ",
+        "ton_kho": 27
+      },
+      {
+        "size": "M",
+        "mau": "Xanh bơ",
+        "ton_kho": 32
+      },
+      {
+        "size": "L",
+        "mau": "Trắng ngọc",
+        "ton_kho": 22
+      },
+      {
+        "size": "Freesize",
+        "mau": "Trắng ngọc",
+        "ton_kho": 25
+      }
+    ],
+    "danhmuc_id": "DM05",
+    "gia_ban": 435000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/SqGg9xbevkLOn6fah8VlnblFBwnHCrzO2FXF12BX.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Đầm babydoll tay ngắn cổ sen phối caro Nancy Dress - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP069",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Nâu tây",
+        "ton_kho": 28
+      },
+      {
+        "size": "M",
+        "mau": "Nâu tây",
+        "ton_kho": 33
+      },
+      {
+        "size": "L",
+        "mau": "Be sáng",
+        "ton_kho": 23
+      },
+      {
+        "size": "Freesize",
+        "mau": "Be sáng",
+        "ton_kho": 26
+      }
+    ],
+    "danhmuc_id": "DM05",
+    "gia_ban": 495000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/7Rpphcj32jXdycOmkMkru8PLX6pnH4niItTeNS1m.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Đầm xòe cổ vuông Miso Dress - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP070",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Xám tiêu",
+        "ton_kho": 29
+      },
+      {
+        "size": "M",
+        "mau": "Xám tiêu",
+        "ton_kho": 34
+      },
+      {
+        "size": "L",
+        "mau": "Đen khói",
+        "ton_kho": 24
+      },
+      {
+        "size": "Freesize",
+        "mau": "Đen khói",
+        "ton_kho": 27
+      }
+    ],
+    "danhmuc_id": "DM05",
+    "gia_ban": 535000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/E5Trcbs843vpmUakDFgoafLagjodLnF1C7XFRUhe.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Đầm xòe lệch vai Nala Dress - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP071",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Xanh denim",
+        "ton_kho": 30
+      },
+      {
+        "size": "M",
+        "mau": "Xanh denim",
+        "ton_kho": 35
+      },
+      {
+        "size": "L",
+        "mau": "Xanh nhạt",
+        "ton_kho": 25
+      },
+      {
+        "size": "Freesize",
+        "mau": "Xanh nhạt",
+        "ton_kho": 18
+      }
+    ],
+    "danhmuc_id": "DM03",
+    "gia_ban": 425000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/aDklzOG6MasIZX9xXz451Z6qyjQXOvlA8yyS1Y0O.png",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Quần jean ống loe Celine Pants - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP072",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Tím pastel",
+        "ton_kho": 31
+      },
+      {
+        "size": "M",
+        "mau": "Tím pastel",
+        "ton_kho": 36
+      },
+      {
+        "size": "L",
+        "mau": "Trắng sữa",
+        "ton_kho": 26
+      },
+      {
+        "size": "Freesize",
+        "mau": "Trắng sữa",
+        "ton_kho": 19
+      }
+    ],
+    "danhmuc_id": "DM07",
+    "gia_ban": 355000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/hGA9ZK1yuLSfSUUKF1wuzRfiWDiW7YL6YClkkRHo.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Set lụa Leonor Top & Clay Pants - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP073",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Trắng kem",
+        "ton_kho": 32
+      },
+      {
+        "size": "M",
+        "mau": "Trắng kem",
+        "ton_kho": 37
+      },
+      {
+        "size": "L",
+        "mau": "Hồng pastel",
+        "ton_kho": 15
+      },
+      {
+        "size": "Freesize",
+        "mau": "Hồng pastel",
+        "ton_kho": 20
+      }
+    ],
+    "danhmuc_id": "DM07",
+    "gia_ban": 375000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/j5Ujcr9cQrxFp0Hz2X7nhA6q4fP9bhng956A5ykD.png",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Set Mika Top & Mika Short - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP074",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Đen tuyền",
+        "ton_kho": 33
+      },
+      {
+        "size": "M",
+        "mau": "Đen tuyền",
+        "ton_kho": 38
+      },
+      {
+        "size": "L",
+        "mau": "Xanh baby",
+        "ton_kho": 16
+      },
+      {
+        "size": "Freesize",
+        "mau": "Xanh baby",
+        "ton_kho": 21
+      }
+    ],
+    "danhmuc_id": "DM06",
+    "gia_ban": 335000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/SwAFGTXW7BBAN6g7C9wP5GydFtrvBFb7XibDh3yE.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Quần xòe giả váy Pera Short - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP075",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Hồng pastel",
+        "ton_kho": 34
+      },
+      {
+        "size": "M",
+        "mau": "Hồng pastel",
+        "ton_kho": 39
+      },
+      {
+        "size": "L",
+        "mau": "Be nhạt",
+        "ton_kho": 17
+      },
+      {
+        "size": "Freesize",
+        "mau": "Be nhạt",
+        "ton_kho": 22
+      }
+    ],
+    "danhmuc_id": "DM02",
+    "gia_ban": 355000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/Zd7RPnyAP1ryFuitVhr3IHbQuoZcWyzurdLgpYEW.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Áo kiểu cổ vuông Lucie Top - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP076",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Trắng",
+        "ton_kho": 20
+      },
+      {
+        "size": "M",
+        "mau": "Trắng",
+        "ton_kho": 40
+      },
+      {
+        "size": "L",
+        "mau": "Đen nhám",
+        "ton_kho": 18
+      },
+      {
+        "size": "Freesize",
+        "mau": "Đen nhám",
+        "ton_kho": 23
+      }
+    ],
+    "danhmuc_id": "DM06",
+    "gia_ban": 365000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/lamvsCSKVpxEO3MegP7HOHSsAP0qSFjP44KW57GN.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Quần short nữ Camila Short - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP077",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Xanh bơ",
+        "ton_kho": 21
+      },
+      {
+        "size": "M",
+        "mau": "Xanh bơ",
+        "ton_kho": 41
+      },
+      {
+        "size": "L",
+        "mau": "Trắng ngọc",
+        "ton_kho": 19
+      },
+      {
+        "size": "Freesize",
+        "mau": "Trắng ngọc",
+        "ton_kho": 24
+      }
+    ],
+    "danhmuc_id": "DM02",
+    "gia_ban": 375000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/RtoKKcT2ceCTPOk9tFtJ4gQcasAtmlTPN2xVpB0M.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Áo kiểu caro Irina Top - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP078",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Nâu tây",
+        "ton_kho": 22
+      },
+      {
+        "size": "M",
+        "mau": "Nâu tây",
+        "ton_kho": 42
+      },
+      {
+        "size": "L",
+        "mau": "Be sáng",
+        "ton_kho": 20
+      },
+      {
+        "size": "Freesize",
+        "mau": "Be sáng",
+        "ton_kho": 25
+      }
+    ],
+    "danhmuc_id": "DM03",
+    "gia_ban": 475000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/xytyko403G7ypPYkbcpRQITLt5GVSYuOnwGIzH1R.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Quần dài ống rộng Destiny Pants - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP079",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Xám tiêu",
+        "ton_kho": 23
+      },
+      {
+        "size": "M",
+        "mau": "Xám tiêu",
+        "ton_kho": 43
+      },
+      {
+        "size": "L",
+        "mau": "Đen khói",
+        "ton_kho": 21
+      },
+      {
+        "size": "Freesize",
+        "mau": "Đen khói",
+        "ton_kho": 26
+      }
+    ],
+    "danhmuc_id": "DM02",
+    "gia_ban": 335000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/7LHPZWbPMjRVMZin1VDt4DiixxBrxxPFtitnLcJT.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Áo kiểu lệch vai Kimmy Top - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP080",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Xanh denim",
+        "ton_kho": 24
+      },
+      {
+        "size": "M",
+        "mau": "Xanh denim",
+        "ton_kho": 44
+      },
+      {
+        "size": "L",
+        "mau": "Xanh nhạt",
+        "ton_kho": 22
+      },
+      {
+        "size": "Freesize",
+        "mau": "Xanh nhạt",
+        "ton_kho": 27
+      }
+    ],
+    "danhmuc_id": "DM03",
+    "gia_ban": 475000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/bumA7KUtLP4vyrSTgYmF84u7wkxvYG0hoZzbQq3O.png",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Quần denim ống cong Fallon Pants 2 - MN09 - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP081",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Tím pastel",
+        "ton_kho": 25
+      },
+      {
+        "size": "M",
+        "mau": "Tím pastel",
+        "ton_kho": 25
+      },
+      {
+        "size": "L",
+        "mau": "Trắng sữa",
+        "ton_kho": 23
+      },
+      {
+        "size": "Freesize",
+        "mau": "Trắng sữa",
+        "ton_kho": 18
+      }
+    ],
+    "danhmuc_id": "DM06",
+    "gia_ban": 345000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/6F2oArhu5bsTHPsZJyiHl8ZNUL0ccHcHmtytk7jH.png",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Quần short lưng cao Monas Short - MN13 - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP082",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Trắng kem",
+        "ton_kho": 26
+      },
+      {
+        "size": "M",
+        "mau": "Trắng kem",
+        "ton_kho": 26
+      },
+      {
+        "size": "L",
+        "mau": "Hồng pastel",
+        "ton_kho": 24
+      },
+      {
+        "size": "Freesize",
+        "mau": "Hồng pastel",
+        "ton_kho": 19
+      }
+    ],
+    "danhmuc_id": "DM02",
+    "gia_ban": 395000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/qIaoO3qX7ht7Lr4f1MgcdDvvPRfaB1EtKS7wqPKO.png",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Áo kiểu tay phồng Gaga Top - MN13 - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP083",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Đen tuyền",
+        "ton_kho": 27
+      },
+      {
+        "size": "M",
+        "mau": "Đen tuyền",
+        "ton_kho": 27
+      },
+      {
+        "size": "L",
+        "mau": "Xanh baby",
+        "ton_kho": 25
+      },
+      {
+        "size": "Freesize",
+        "mau": "Xanh baby",
+        "ton_kho": 20
+      }
+    ],
+    "danhmuc_id": "DM06",
+    "gia_ban": 365000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/WPYHAplnoOqrxtXtnYLvW8iiUG7rUFTc3aUGmwLc.png",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Chân váy chữ A Gaga Skirt - MN13 - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP084",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Hồng pastel",
+        "ton_kho": 28
+      },
+      {
+        "size": "M",
+        "mau": "Hồng pastel",
+        "ton_kho": 28
+      },
+      {
+        "size": "L",
+        "mau": "Be nhạt",
+        "ton_kho": 26
+      },
+      {
+        "size": "Freesize",
+        "mau": "Be nhạt",
+        "ton_kho": 21
+      }
+    ],
+    "danhmuc_id": "DM06",
+    "gia_ban": 365000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/3tkz6xyuhUmo5630bmXoJDduEi7A7C27o1X25zkk.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Quần short kaki Aster Short - MN13 - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP085",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Trắng",
+        "ton_kho": 29
+      },
+      {
+        "size": "M",
+        "mau": "Trắng",
+        "ton_kho": 29
+      },
+      {
+        "size": "L",
+        "mau": "Đen nhám",
+        "ton_kho": 15
+      },
+      {
+        "size": "Freesize",
+        "mau": "Đen nhám",
+        "ton_kho": 22
+      }
+    ],
+    "danhmuc_id": "DM02",
+    "gia_ban": 395000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/8Q5abmLD6rmk8YvA8lij3XYnTVdqqLKmVzlS9aAP.png",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Áo kiểu linen Monas Top - MN13 - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP086",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Xanh bơ",
+        "ton_kho": 30
+      },
+      {
+        "size": "M",
+        "mau": "Xanh bơ",
+        "ton_kho": 30
+      },
+      {
+        "size": "L",
+        "mau": "Trắng ngọc",
+        "ton_kho": 16
+      },
+      {
+        "size": "Freesize",
+        "mau": "Trắng ngọc",
+        "ton_kho": 23
+      }
+    ],
+    "danhmuc_id": "DM05",
+    "gia_ban": 635000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/kpvPwn71Z0szpwjeovTON6ylHXmocUw3qT9iFlSX.png",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Đầm ngắn họa tiết nút Miki Dress - MN13 - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP087",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Nâu tây",
+        "ton_kho": 31
+      },
+      {
+        "size": "M",
+        "mau": "Nâu tây",
+        "ton_kho": 31
+      },
+      {
+        "size": "L",
+        "mau": "Be sáng",
+        "ton_kho": 17
+      },
+      {
+        "size": "Freesize",
+        "mau": "Be sáng",
+        "ton_kho": 24
+      }
+    ],
+    "danhmuc_id": "DM03",
+    "gia_ban": 455000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/DkKNX7Re1LB6DRlryEF3fyS2SudYoFD8cWC1yXTn.png",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Quần kaki ống rộng Gami Pants - MN13 - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP088",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Xám tiêu",
+        "ton_kho": 32
+      },
+      {
+        "size": "M",
+        "mau": "Xám tiêu",
+        "ton_kho": 32
+      },
+      {
+        "size": "L",
+        "mau": "Đen khói",
+        "ton_kho": 18
+      },
+      {
+        "size": "Freesize",
+        "mau": "Đen khói",
+        "ton_kho": 25
+      }
+    ],
+    "danhmuc_id": "DM02",
+    "gia_ban": 395000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/ylaRmkd6o38coAuzzv1MK95x6vzo4jxEPRLLM5nk.png",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Áo gile chấm bi Ivory Top - MN13 - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP089",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Xanh denim",
+        "ton_kho": 33
+      },
+      {
+        "size": "M",
+        "mau": "Xanh denim",
+        "ton_kho": 33
+      },
+      {
+        "size": "L",
+        "mau": "Xanh nhạt",
+        "ton_kho": 19
+      },
+      {
+        "size": "Freesize",
+        "mau": "Xanh nhạt",
+        "ton_kho": 26
+      }
+    ],
+    "danhmuc_id": "DM02",
+    "gia_ban": 335000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/9UPtpllGqY9iLReRdTJbCex6lqZEWR5QdIrd1jLz.png",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Áo kiểu trễ vai tay ngắn Vegan Top - MN13 - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP090",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Tím pastel",
+        "ton_kho": 34
+      },
+      {
+        "size": "M",
+        "mau": "Tím pastel",
+        "ton_kho": 34
+      },
+      {
+        "size": "L",
+        "mau": "Trắng sữa",
+        "ton_kho": 20
+      },
+      {
+        "size": "Freesize",
+        "mau": "Trắng sữa",
+        "ton_kho": 27
+      }
+    ],
+    "danhmuc_id": "DM02",
+    "gia_ban": 395000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/F9er5YIeEzJHCwpe3uwAn5ZHvguOEIsvaLfuuc49.png",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Áo kiểu trễ vai một bên Olivia Top - MN13 - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP091",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Trắng kem",
+        "ton_kho": 20
+      },
+      {
+        "size": "M",
+        "mau": "Trắng kem",
+        "ton_kho": 35
+      },
+      {
+        "size": "L",
+        "mau": "Hồng pastel",
+        "ton_kho": 21
+      },
+      {
+        "size": "Freesize",
+        "mau": "Hồng pastel",
+        "ton_kho": 18
+      }
+    ],
+    "danhmuc_id": "DM06",
+    "gia_ban": 335000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/2sAlZWn8ZdNDm8qG09IslKSTyTt6gOtFixFR0TFT.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Chân váy phối nơ Rei Skirt - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP092",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Đen tuyền",
+        "ton_kho": 21
+      },
+      {
+        "size": "M",
+        "mau": "Đen tuyền",
+        "ton_kho": 36
+      },
+      {
+        "size": "L",
+        "mau": "Xanh baby",
+        "ton_kho": 22
+      },
+      {
+        "size": "Freesize",
+        "mau": "Xanh baby",
+        "ton_kho": 19
+      }
+    ],
+    "danhmuc_id": "DM03",
+    "gia_ban": 595000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/KumqFE7einjy0eHsg7FsNJ5KqpVS2iqjKZD0OxFh.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Quần denim dáng suông Karen Pants - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP093",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Hồng pastel",
+        "ton_kho": 22
+      },
+      {
+        "size": "M",
+        "mau": "Hồng pastel",
+        "ton_kho": 37
+      },
+      {
+        "size": "L",
+        "mau": "Be nhạt",
+        "ton_kho": 23
+      },
+      {
+        "size": "Freesize",
+        "mau": "Be nhạt",
+        "ton_kho": 20
+      }
+    ],
+    "danhmuc_id": "DM08",
+    "gia_ban": 375000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/nBMq9ckaZvEH1V1MgGu86GPTkrncjjfJwblnkT1L.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Áo tank top cổ cao Kami Tank Top - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP094",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Trắng",
+        "ton_kho": 23
+      },
+      {
+        "size": "M",
+        "mau": "Trắng",
+        "ton_kho": 38
+      },
+      {
+        "size": "L",
+        "mau": "Đen nhám",
+        "ton_kho": 24
+      },
+      {
+        "size": "Freesize",
+        "mau": "Đen nhám",
+        "ton_kho": 21
+      }
+    ],
+    "danhmuc_id": "DM02",
+    "gia_ban": 225000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/Q28cRNm7091lWIe8ngIMkOuDuF0HzWhTkYKA3JM0.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Áo kiểu ren hoa Zuma Top - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP095",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Xanh bơ",
+        "ton_kho": 24
+      },
+      {
+        "size": "M",
+        "mau": "Xanh bơ",
+        "ton_kho": 39
+      },
+      {
+        "size": "L",
+        "mau": "Trắng ngọc",
+        "ton_kho": 25
+      },
+      {
+        "size": "Freesize",
+        "mau": "Trắng ngọc",
+        "ton_kho": 22
+      }
+    ],
+    "danhmuc_id": "DM05",
+    "gia_ban": 495000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/yv89vM5TKZcDJGiz5lvS9rUXS74fy3Ih9qXFwVcy.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Váy chữ A Yuri Dress - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP096",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Nâu tây",
+        "ton_kho": 25
+      },
+      {
+        "size": "M",
+        "mau": "Nâu tây",
+        "ton_kho": 40
+      },
+      {
+        "size": "L",
+        "mau": "Be sáng",
+        "ton_kho": 26
+      },
+      {
+        "size": "Freesize",
+        "mau": "Be sáng",
+        "ton_kho": 23
+      }
+    ],
+    "danhmuc_id": "DM03",
+    "gia_ban": 425000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/RyAYueGkHdoOz0ZPyPu6MNGmzHN1PJN7Rdzto8ia.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Quần tây ống rộng Layla Pants - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP097",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Xám tiêu",
+        "ton_kho": 26
+      },
+      {
+        "size": "M",
+        "mau": "Xám tiêu",
+        "ton_kho": 41
+      },
+      {
+        "size": "L",
+        "mau": "Đen khói",
+        "ton_kho": 15
+      },
+      {
+        "size": "Freesize",
+        "mau": "Đen khói",
+        "ton_kho": 24
+      }
+    ],
+    "danhmuc_id": "DM01",
+    "gia_ban": 355000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/PboLk1AxfXQlDQ9G756EG5GAgoVh10c7EI3Mvgpd.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Áo babytee Irene Tee - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP098",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Xanh denim",
+        "ton_kho": 27
+      },
+      {
+        "size": "M",
+        "mau": "Xanh denim",
+        "ton_kho": 42
+      },
+      {
+        "size": "L",
+        "mau": "Xanh nhạt",
+        "ton_kho": 16
+      },
+      {
+        "size": "Freesize",
+        "mau": "Xanh nhạt",
+        "ton_kho": 25
+      }
+    ],
+    "danhmuc_id": "DM06",
+    "gia_ban": 355000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/2oIiGq6CgPP6vqceZ3U32MxbPnwWcEy9CR0Bx8hs.png",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Quần short kaki Flyer Short - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP099",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Tím pastel",
+        "ton_kho": 28
+      },
+      {
+        "size": "M",
+        "mau": "Tím pastel",
+        "ton_kho": 43
+      },
+      {
+        "size": "L",
+        "mau": "Trắng sữa",
+        "ton_kho": 17
+      },
+      {
+        "size": "Freesize",
+        "mau": "Trắng sữa",
+        "ton_kho": 26
+      }
+    ],
+    "danhmuc_id": "DM06",
+    "gia_ban": 355000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/2Jv4iUIHlS9HTuTuMnTOlZZgkjGDdcppIdoeMiPS.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Quần short tây Kara Short - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP100",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Trắng kem",
+        "ton_kho": 29
+      },
+      {
+        "size": "M",
+        "mau": "Trắng kem",
+        "ton_kho": 44
+      },
+      {
+        "size": "L",
+        "mau": "Hồng pastel",
+        "ton_kho": 18
+      },
+      {
+        "size": "Freesize",
+        "mau": "Hồng pastel",
+        "ton_kho": 27
+      }
+    ],
+    "danhmuc_id": "DM02",
+    "gia_ban": 355000,
+    "hinh_anh": "https://minio.theciu.vn/theciu-beta/350/images/BXvus9Ahjk7f17DwHvNDvfmK18utdx2tsg8JRDPL.jpg",
+    "mo_ta": "Thiết kế độc quyền từ THE C.I.U mang phong cách Mùa Hè trẻ trung, ngọt ngào và năng động. Chất liệu vải mềm mát, đường may tinh xảo tỉ mỉ từng chi tiết, dễ dàng phối đồ đi học, đi làm hay dạo phố xinh xắn.",
+    "ten_sanpham": "Áo kiểu linen Meishi Top - THE C.I.U",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP101",
+    "ten_sanpham": "Áo khoác 100% len dệt kim màu trơn - ZARA",
+    "danhmuc_id": "DM04",
+    "gia_ban": 1899000,
+    "hinh_anh": "images/zara/SP101.jpg",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Xanh navy",
+        "ton_kho": 25
+      },
+      {
+        "size": "M",
+        "mau": "Xanh navy",
+        "ton_kho": 32
+      },
+      {
+        "size": "L",
+        "mau": "Đen tuyền",
+        "ton_kho": 18
+      },
+      {
+        "size": "Freesize",
+        "mau": "Xanh navy",
+        "ton_kho": 20
+      }
+    ],
+    "mo_ta": "Áo khoác dệt kim 100% len cao cấp từ BST ZARA Woman Knitwear. Thiết kế cổ tròn, tay dài, cài hàng khuy phía trước tinh tế và thanh lịch, dễ dàng phối cùng sơ mi trắng hay chân váy.",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP102",
+    "ten_sanpham": "Áo khoác dệt kim bề mặt chải - ZARA",
+    "danhmuc_id": "DM04",
+    "gia_ban": 1699000,
+    "hinh_anh": "images/zara/SP102.jpg",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Vàng rêu phối đen",
+        "ton_kho": 22
+      },
+      {
+        "size": "M",
+        "mau": "Vàng rêu phối đen",
+        "ton_kho": 30
+      },
+      {
+        "size": "L",
+        "mau": "Vàng rêu phối đen",
+        "ton_kho": 15
+      },
+      {
+        "size": "Freesize",
+        "mau": "Vàng rêu phối đen",
+        "ton_kho": 20
+      }
+    ],
+    "mo_ta": "Áo khoác dệt kim chất liệu bề mặt chải xù mềm mại phong cách vintage retro từ ZARA. Họa tiết dệt đan màu sắc độc đáo, cổ tròn viền len ôm gọn dáng, cúc cài kim loại sang trọng.",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP103",
+    "ten_sanpham": "Áo khoác dệt kim cổ nhún bèo - ZARA",
+    "danhmuc_id": "DM04",
+    "gia_ban": 1699000,
+    "hinh_anh": "images/zara/SP103.jpg",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Đen tuyền",
+        "ton_kho": 26
+      },
+      {
+        "size": "M",
+        "mau": "Đen tuyền",
+        "ton_kho": 35
+      },
+      {
+        "size": "L",
+        "mau": "Đen tuyền",
+        "ton_kho": 16
+      },
+      {
+        "size": "Freesize",
+        "mau": "Đen tuyền",
+        "ton_kho": 22
+      }
+    ],
+    "mo_ta": "Áo khoác dệt kim màu đen sang trọng với điểm nhấn cổ áo may nhún bèo nữ tính đài các. Hàng khuy ngọc trai viền kim loại vàng gold tôn nét đài các tiểu thư châu Âu.",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP104",
+    "ten_sanpham": "Áo khoác dệt kim peplum - ZARA",
+    "danhmuc_id": "DM04",
+    "gia_ban": 1399000,
+    "hinh_anh": "images/zara/SP104.jpg",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Đen than",
+        "ton_kho": 24
+      },
+      {
+        "size": "M",
+        "mau": "Đen than",
+        "ton_kho": 34
+      },
+      {
+        "size": "L",
+        "mau": "Xanh rêu",
+        "ton_kho": 18
+      },
+      {
+        "size": "Freesize",
+        "mau": "Đen than",
+        "ton_kho": 20
+      }
+    ],
+    "mo_ta": "Áo cardigan dệt kim gân nổi phom dáng peplum xòe nhẹ tôn trọn vòng eo thon gọn. Thiết kế cổ tròn sâu, cúc cài mạ vàng nổi bật từ bộ sưu tập ZARA Woman.",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP105",
+    "ten_sanpham": "Áo khoác dệt kim vặn thừng ráp bèo - ZARA",
+    "danhmuc_id": "DM04",
+    "gia_ban": 1299000,
+    "hinh_anh": "images/zara/SP105.jpg",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Hồng pastel",
+        "ton_kho": 28
+      },
+      {
+        "size": "M",
+        "mau": "Hồng pastel",
+        "ton_kho": 38
+      },
+      {
+        "size": "L",
+        "mau": "Trắng sữa",
+        "ton_kho": 19
+      },
+      {
+        "size": "Freesize",
+        "mau": "Hồng pastel",
+        "ton_kho": 25
+      }
+    ],
+    "mo_ta": "Cardigan len màu hồng phấn dệt họa tiết vặn thừng kết hợp đường viền gấu áo lượn sóng ráp bèo điệu đà. Phom dáng lửng trẻ trung dễ mix cùng chân váy xòe hoặc quần jeans cạp cao.",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP106",
+    "ten_sanpham": "Áo khoác dệt kim Soft - ZARA",
+    "danhmuc_id": "DM04",
+    "gia_ban": 1299000,
+    "hinh_anh": "images/zara/SP106.jpg",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Nâu be",
+        "ton_kho": 30
+      },
+      {
+        "size": "M",
+        "mau": "Nâu be",
+        "ton_kho": 42
+      },
+      {
+        "size": "L",
+        "mau": "Xám tiêu",
+        "ton_kho": 20
+      },
+      {
+        "size": "Freesize",
+        "mau": "Nâu be",
+        "ton_kho": 25
+      }
+    ],
+    "mo_ta": "Áo khoác cardigan chất liệu len dệt sợi Soft siêu mềm mịn và nhẹ êm ái khi chạm vào làn da. Tông màu be sáng thanh lịch, dễ phối cùng áo cổ lọ bên trong và quần jean ống suông.",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP107",
+    "ten_sanpham": "Áo khoác mũ trùm đầu 95% len - ZARA",
+    "danhmuc_id": "DM04",
+    "gia_ban": 3199000,
+    "hinh_anh": "images/zara/SP107.jpg",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Camel be",
+        "ton_kho": 18
+      },
+      {
+        "size": "M",
+        "mau": "Camel be",
+        "ton_kho": 25
+      },
+      {
+        "size": "L",
+        "mau": "Đen tuyền",
+        "ton_kho": 14
+      },
+      {
+        "size": "Freesize",
+        "mau": "Camel be",
+        "ton_kho": 16
+      }
+    ],
+    "mo_ta": "Áo khoác cardigan hoodie cao cấp với 95% thành phần sợi len lông cừu tự nhiên giữ nhiệt vượt trội. Khóa kéo kim loại hai chiều cao cấp, phom dáng thể thao phóng khoáng.",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP108",
+    "ten_sanpham": "Áo khoác dệt kim cấu trúc sờn - ZARA",
+    "danhmuc_id": "DM04",
+    "gia_ban": 1899000,
+    "hinh_anh": "images/zara/SP108.jpg",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Xanh đen denim",
+        "ton_kho": 20
+      },
+      {
+        "size": "M",
+        "mau": "Xanh đen denim",
+        "ton_kho": 28
+      },
+      {
+        "size": "L",
+        "mau": "Xám khói",
+        "ton_kho": 15
+      },
+      {
+        "size": "Freesize",
+        "mau": "Xanh đen denim",
+        "ton_kho": 18
+      }
+    ],
+    "mo_ta": "Thiết kế áo khoác len dệt kim xử lý bề mặt hiệu ứng cấu trúc sờn độc đáo mang đậm phong cách đường phố Châu Âu. Phom dáng đứng cứng cáp, phối túi tiện dụng.",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP109",
+    "ten_sanpham": "Áo khoác khóa kéo 100% len - ZARA",
+    "danhmuc_id": "DM04",
+    "gia_ban": 1899000,
+    "hinh_anh": "images/zara/SP109.jpg",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Nâu đất",
+        "ton_kho": 22
+      },
+      {
+        "size": "M",
+        "mau": "Nâu đất",
+        "ton_kho": 30
+      },
+      {
+        "size": "L",
+        "mau": "Xám tro",
+        "ton_kho": 16
+      },
+      {
+        "size": "Freesize",
+        "mau": "Nâu đất",
+        "ton_kho": 20
+      }
+    ],
+    "mo_ta": "Áo khoác len dệt kim 100% len nguyên chất với phom suông tối giản Minimalist, cổ bẻ thanh lịch và khóa kéo kim loại mạ bạc chạy dọc thân áo.",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP110",
+    "ten_sanpham": "Áo khoác dệt kim phối vải kiểu - ZARA",
+    "danhmuc_id": "DM04",
+    "gia_ban": 1399000,
+    "hinh_anh": "images/zara/SP110.jpg",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Đen tuyền",
+        "ton_kho": 25
+      },
+      {
+        "size": "M",
+        "mau": "Đen tuyền",
+        "ton_kho": 32
+      },
+      {
+        "size": "L",
+        "mau": "Trắng ngà",
+        "ton_kho": 16
+      },
+      {
+        "size": "Freesize",
+        "mau": "Đen tuyền",
+        "ton_kho": 20
+      }
+    ],
+    "mo_ta": "Cardigan dệt kim họa tiết hoa ren đục lỗ lãng mạn phong cách Parisienne. Đường viền bèo lượn sóng tinh tế quanh cổ và gấu áo, tạo điểm nhấn nhẹ nhàng cho set đồ.",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP111",
+    "ten_sanpham": "Áo khoác dệt kim ôm khóa kéo - ZARA",
+    "danhmuc_id": "DM04",
+    "gia_ban": 1399000,
+    "hinh_anh": "images/zara/SP111.jpg",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Đen huyền bí",
+        "ton_kho": 28
+      },
+      {
+        "size": "M",
+        "mau": "Đen huyền bí",
+        "ton_kho": 36
+      },
+      {
+        "size": "L",
+        "mau": "Đen huyền bí",
+        "ton_kho": 18
+      },
+      {
+        "size": "Freesize",
+        "mau": "Đen huyền bí",
+        "ton_kho": 22
+      }
+    ],
+    "mo_ta": "Áo khoác cardigan ôm sát cơ thể với các đường rã cúp ngực tôn dáng triệt để. Cổ đứng cao giữ ấm, chất len co giãn thoải mái cho mọi vận động.",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP112",
+    "ten_sanpham": "Áo khoác dệt kim phối ren - ZARA",
+    "danhmuc_id": "DM04",
+    "gia_ban": 1299000,
+    "hinh_anh": "images/zara/SP112.jpg",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Xám chì viền trắng",
+        "ton_kho": 24
+      },
+      {
+        "size": "M",
+        "mau": "Xám chì viền trắng",
+        "ton_kho": 34
+      },
+      {
+        "size": "L",
+        "mau": "Xám chì viền trắng",
+        "ton_kho": 17
+      },
+      {
+        "size": "Freesize",
+        "mau": "Xám chì viền trắng",
+        "ton_kho": 20
+      }
+    ],
+    "mo_ta": "Áo khoác len cardigan dệt kim mỏng nhẹ màu xám chì phối viền ren trắng tinh xảo ở cổ và tay áo. Phom áo ôm nhẹ vừa vặn, cài hàng khuy xà cừ cổ điển.",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP113",
+    "ten_sanpham": "Áo khoác dệt kim đính hạt trang sức - ZARA",
+    "danhmuc_id": "DM04",
+    "gia_ban": 1899000,
+    "hinh_anh": "images/zara/SP113.jpg",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Hồng baby",
+        "ton_kho": 20
+      },
+      {
+        "size": "M",
+        "mau": "Hồng baby",
+        "ton_kho": 28
+      },
+      {
+        "size": "L",
+        "mau": "Hồng baby",
+        "ton_kho": 14
+      },
+      {
+        "size": "Freesize",
+        "mau": "Hồng baby",
+        "ton_kho": 18
+      }
+    ],
+    "mo_ta": "Cardigan len dệt màu hồng pastel ngọt ngào, đường viền cổ áo đính pha lê và hạt trang sức lấp lánh sang trọng. Mẫu áo biểu tượng của sự nữ tính và kiêu kỳ.",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP114",
+    "ten_sanpham": "Áo dệt kim vạt đắp chéo tay ngắn - ZARA",
+    "danhmuc_id": "DM04",
+    "gia_ban": 1299000,
+    "hinh_anh": "images/zara/SP114.jpg",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Yến mạch sáng",
+        "ton_kho": 25
+      },
+      {
+        "size": "M",
+        "mau": "Yến mạch sáng",
+        "ton_kho": 35
+      },
+      {
+        "size": "L",
+        "mau": "Yến mạch sáng",
+        "ton_kho": 18
+      },
+      {
+        "size": "Freesize",
+        "mau": "Yến mạch sáng",
+        "ton_kho": 22
+      }
+    ],
+    "mo_ta": "Áo len dệt kim tay ngắn thiết kế cổ lọ phối vạt đắp chéo hiện đại. Chất len mềm mịn dệt mật độ cao, thích hợp diện trong tiết trời giao mùa hoặc layer cùng áo khoác ngoài.",
+    "trang_thai": "Đang bán"
+  },
+  {
+    "_id": "SP115",
+    "ten_sanpham": "Áo khoác len cài khuy cổ tròn - ZARA",
+    "danhmuc_id": "DM04",
+    "gia_ban": 1499000,
+    "hinh_anh": "images/zara/SP115.jpg",
+    "bien_the": [
+      {
+        "size": "S",
+        "mau": "Nâu lạc đà Camel",
+        "ton_kho": 26
+      },
+      {
+        "size": "M",
+        "mau": "Nâu lạc đà Camel",
+        "ton_kho": 36
+      },
+      {
+        "size": "L",
+        "mau": "Nâu lạc đà Camel",
+        "ton_kho": 18
+      },
+      {
+        "size": "Freesize",
+        "mau": "Nâu lạc đà Camel",
+        "ton_kho": 22
+      }
+    ],
+    "mo_ta": "Áo cardigan dệt kim dáng cổ điển màu nâu camel thời thượng, cổ tròn bo viền gân chắc chắn, cúc áo màu ngọc trai sang nhã. Item chuẩn phong cách Parisian Chic.",
+    "trang_thai": "Đang bán"
+  }
+]

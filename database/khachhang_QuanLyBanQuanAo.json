@@ -1,0 +1,162 @@
+[
+  {
+    "_id": "KH001",
+    "ho_ten": "Nguyễn Minh Anh",
+    "email": "kh001@example.com",
+    "so_dien_thoai": "0900197531",
+    "dia_chi": "16 Đường Số 2, TP. Hồ Chí Minh",
+    "hang_tv": "Thường"
+  },
+  {
+    "_id": "KH002",
+    "ho_ten": "Trần Hoàng Nam",
+    "email": "kh002@example.com",
+    "so_dien_thoai": "0900395062",
+    "dia_chi": "17 Đường Số 3, TP. Hồ Chí Minh",
+    "hang_tv": "Bạc"
+  },
+  {
+    "_id": "KH003",
+    "ho_ten": "Lê Thảo Vy",
+    "email": "kh003@example.com",
+    "so_dien_thoai": "0900592593",
+    "dia_chi": "18 Đường Số 4, TP. Hồ Chí Minh",
+    "hang_tv": "Vàng"
+  },
+  {
+    "_id": "KH004",
+    "ho_ten": "Phạm Gia Huy",
+    "email": "kh004@example.com",
+    "so_dien_thoai": "0900790124",
+    "dia_chi": "19 Đường Số 5, TP. Hồ Chí Minh",
+    "hang_tv": "Kim cương"
+  },
+  {
+    "_id": "KH005",
+    "ho_ten": "Võ Khánh Linh",
+    "email": "kh005@example.com",
+    "so_dien_thoai": "0900987655",
+    "dia_chi": "20 Đường Số 6, TP. Hồ Chí Minh",
+    "hang_tv": "Vàng"
+  },
+  {
+    "_id": "KH006",
+    "ho_ten": "Đặng Quốc Bảo",
+    "email": "kh006@example.com",
+    "so_dien_thoai": "0901185186",
+    "dia_chi": "21 Đường Số 7, TP. Hồ Chí Minh",
+    "hang_tv": "Thường"
+  },
+  {
+    "_id": "KH007",
+    "ho_ten": "Bùi Ngọc Hân",
+    "email": "kh007@example.com",
+    "so_dien_thoai": "0901382717",
+    "dia_chi": "22 Đường Số 8, TP. Hồ Chí Minh",
+    "hang_tv": "Bạc"
+  },
+  {
+    "_id": "KH008",
+    "ho_ten": "Huỳnh Tuấn Kiệt",
+    "email": "kh008@example.com",
+    "so_dien_thoai": "0901580248",
+    "dia_chi": "23 Đường Số 9, TP. Hồ Chí Minh",
+    "hang_tv": "Vàng"
+  },
+  {
+    "_id": "KH009",
+    "ho_ten": "Phan Trúc Mai",
+    "email": "kh009@example.com",
+    "so_dien_thoai": "0901777779",
+    "dia_chi": "24 Đường Số 10, TP. Hồ Chí Minh",
+    "hang_tv": "Kim cương"
+  },
+  {
+    "_id": "KH010",
+    "ho_ten": "Đỗ Nhật Minh",
+    "email": "kh010@example.com",
+    "so_dien_thoai": "0901975310",
+    "dia_chi": "25 Đường Số 11, TP. Hồ Chí Minh",
+    "hang_tv": "Thường"
+  },
+  {
+    "_id": "KH011",
+    "ho_ten": "Ngô Mỹ Linh",
+    "email": "kh011@example.com",
+    "so_dien_thoai": "0902172841",
+    "dia_chi": "26 Đường Số 12, TP. Hồ Chí Minh",
+    "hang_tv": "Thường"
+  },
+  {
+    "_id": "KH012",
+    "ho_ten": "Lý Bảo Trân",
+    "email": "kh012@example.com",
+    "so_dien_thoai": "0902370372",
+    "dia_chi": "27 Đường Số 1, TP. Hồ Chí Minh",
+    "hang_tv": "Bạc"
+  },
+  {
+    "_id": "KH013",
+    "ho_ten": "Mai Đức Thành",
+    "email": "kh013@example.com",
+    "so_dien_thoai": "0902567903",
+    "dia_chi": "28 Đường Số 2, TP. Hồ Chí Minh",
+    "hang_tv": "Vàng"
+  },
+  {
+    "_id": "KH014",
+    "ho_ten": "Đinh Ngọc Phương",
+    "email": "kh014@example.com",
+    "so_dien_thoai": "0902765434",
+    "dia_chi": "29 Đường Số 3, TP. Hồ Chí Minh",
+    "hang_tv": "Kim cương"
+  },
+  {
+    "_id": "KH015",
+    "ho_ten": "Trương Hải Đăng",
+    "email": "kh015@example.com",
+    "so_dien_thoai": "0902962965",
+    "dia_chi": "30 Đường Số 4, TP. Hồ Chí Minh",
+    "hang_tv": "Vàng"
+  },
+  {
+    "_id": "KH016",
+    "ho_ten": "Hồ Thanh Trúc",
+    "email": "kh016@example.com",
+    "so_dien_thoai": "0903160496",
+    "dia_chi": "31 Đường Số 5, TP. Hồ Chí Minh",
+    "hang_tv": "Thường"
+  },
+  {
+    "_id": "KH017",
+    "ho_ten": "Tạ Gia Hân",
+    "email": "kh017@example.com",
+    "so_dien_thoai": "0903358027",
+    "dia_chi": "32 Đường Số 6, TP. Hồ Chí Minh",
+    "hang_tv": "Bạc"
+  },
+  {
+    "_id": "KH018",
+    "ho_ten": "Vũ Đức Anh",
+    "email": "kh018@example.com",
+    "so_dien_thoai": "0903555558",
+    "dia_chi": "33 Đường Số 7, TP. Hồ Chí Minh",
+    "hang_tv": "Vàng"
+  },
+  {
+    "_id": "KH019",
+    "ho_ten": "Nguyễn Bảo Ngọc",
+    "email": "kh019@example.com",
+    "so_dien_thoai": "0903753089",
+    "dia_chi": "34 Đường Số 8, TP. Hồ Chí Minh",
+    "hang_tv": "Kim cương"
+  },
+  {
+    "_id": "KH020",
+    "ho_ten": "Trần Minh Khang",
+    "email": "kh020@example.com",
+    "so_dien_thoai": "0903950620",
+    "dia_chi": "35 Đường Số 9, TP. Hồ Chí Minh",
+    "hang_tv": "Thường"
+  }
+]

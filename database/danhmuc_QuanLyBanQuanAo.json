@@ -1,0 +1,50 @@
+[
+  {
+    "_id": "DM01",
+    "ten_danh_muc": "Áo thun & Baby Tee",
+    "mo_ta": "Áo thun ôm body, baby tee, polo nữ năng động THE C.I.U",
+    "so_san_pham": 13
+  },
+  {
+    "_id": "DM02",
+    "ten_danh_muc": "Áo sơ mi & Áo kiểu",
+    "mo_ta": "Áo babydoll, sơ mi cổ sen, áo kiểu tiểu thư xinh xắn",
+    "so_san_pham": 25
+  },
+  {
+    "_id": "DM03",
+    "ten_danh_muc": "Quần jean & Denim",
+    "mo_ta": "Quần jean ống rộng, baggy và ống suông hack dáng",
+    "so_san_pham": 16
+  },
+  {
+    "_id": "DM04",
+    "ten_danh_muc": "Áo khoác & Cardigan",
+    "mo_ta": "Cardigan len dệt, blazer may đo, áo khoác dạ nhẹ nhàng",
+    "so_san_pham": 16
+  },
+  {
+    "_id": "DM05",
+    "ten_danh_muc": "Váy & Đầm tiểu thư",
+    "mo_ta": "Đầm xòe công chúa, đầm hoa nhí, đầm dáng A dự tiệc",
+    "so_san_pham": 14
+  },
+  {
+    "_id": "DM06",
+    "ten_danh_muc": "Chân váy & Quần short",
+    "mo_ta": "Chân váy chữ A, chân váy xếp ly, quần short cạp cao",
+    "so_san_pham": 20
+  },
+  {
+    "_id": "DM07",
+    "ten_danh_muc": "Set bộ & Yếm dạo phố",
+    "mo_ta": "Set áo kèm chân váy/quần, đầm yếm trẻ trung năng động",
+    "so_san_pham": 4
+  },
+  {
+    "_id": "DM08",
+    "ten_danh_muc": "Áo hai dây & Croptop",
+    "mo_ta": "Áo croptop tôn eo, áo hai dây quyến rũ thời thượng",
+    "so_san_pham": 7
+  }
+]

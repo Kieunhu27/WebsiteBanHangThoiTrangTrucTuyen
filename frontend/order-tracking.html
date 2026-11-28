@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tra cứu đơn hàng - THE C.I.U</title>
+  <meta name="description" content="Kiểm tra trạng thái đơn hàng thời trang nữ THE C.I.U nhanh chóng bằng mã đơn hoặc số điện thoại.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌸</text></svg>">
+  <style>
+    /* Tracking Timeline CSS */
+    .timeline {
+      display: flex;
+      justify-content: space-between;
+      position: relative;
+      margin: 36px 0;
+    }
+    .timeline::before {
+      content: '';
+      position: absolute;
+      top: 20px;
+      left: 10%;
+      right: 10%;
+      height: 3px;
+      background: var(--border);
+      z-index: 1;
+    }
+    .timeline-progress {
+      position: absolute;
+      top: 20px;
+      left: 10%;
+      height: 3px;
+      background: var(--accent);
+      z-index: 2;
+      transition: width 0.4s ease;
+    }
+    .timeline-step {
+      position: relative;
+      z-index: 3;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 25%;
+    }
+    .step-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: #fff;
+      border: 2px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      margin-bottom: 8px;
+      transition: all 0.3s ease;
+    }
+    .timeline-step.completed .step-icon {
+      border-color: var(--accent);
+      background: var(--accent);
+      color: #fff;
+    }
+    .timeline-step.active .step-icon {
+      border-color: var(--accent);
+      background: #fff;
+      color: var(--accent);
+      box-shadow: 0 0 0 4px rgba(201,164,106,0.2);
+    }
+    .step-label {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-align: center;
+    }
+    .timeline-step.completed .step-label,
+    .timeline-step.active .step-label {
+      color: var(--black);
+    }
+    .timeline-step.cancelled .step-icon {
+      border-color: var(--danger);
+      background: var(--danger);
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <!-- HEADER -->
+  <header id="header">
+    <div class="container">
+      <div class="header-inner">
+        <div class="header-logo">
+          <a href="index.html" class="logo-text">THE C.I.U<span class="logo-dot"></span></a>
+        </div>
+        <nav class="header-nav">
+          <a href="index.html" class="nav-link">Trang chủ</a>
+          <a href="products.html" class="nav-link">Sản phẩm</a>
+          <a href="cart.html" class="nav-link">Giỏ hàng</a>
+          <a href="favorites.html" class="nav-link">Yêu thích</a>
+        </nav>
+        <div class="header-actions">
+          <a href="cart.html" class="icon-btn" title="Giỏ hàng">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+            <span id="cart-badge" style="display:none">0</span>
+          </a>
+          <a href="admin.html" class="icon-btn" title="Cổng Quản trị viên (Admin)" style="color:var(--accent);">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><circle cx="12" cy="11" r="3"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main style="padding-top: calc(var(--header-height) + 32px); min-height: 80vh; background: #fafafa;">
+    <div class="container" style="max-width: 900px; padding-bottom: 60px;">
+      <!-- Title -->
+      <div style="text-align: center; margin-bottom: 32px;">
+        <h1 style="font-family: var(--font-display); font-size: 32px; font-weight: 700; margin-bottom: 8px;">Tra cứu tiến độ đơn hàng</h1>
+        <p style="color: var(--text-secondary); font-size: 15px;">Nhập Mã đơn hàng (VD: DH001) hoặc Số điện thoại đặt hàng để theo dõi tình trạng bưu kiện</p>
+      </div>
+
+      <!-- Search Box -->
+      <div style="background: #fff; border: 1px solid var(--border); border-radius: var(--radius-md); padding: 24px; box-shadow: var(--shadow-sm); margin-bottom: 32px;">
+        <form onsubmit="handleSearchOrder(event)" style="display: flex; gap: 12px; flex-wrap: wrap;">
+          <input type="text" id="tracking-input" class="form-input" placeholder="Nhập mã đơn hàng (VD: DH001) hoặc số điện thoại..." style="flex: 1; min-width: 260px;" required>
+          <button type="submit" id="btn-search-order" class="btn btn-primary" style="padding: 12px 28px; display:inline-flex; align-items:center; gap:8px;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            Tra cứu ngay
+          </button>
+        </form>
+      </div>
+
+      <!-- Result Container -->
+      <div id="tracking-results-container">
+        <!-- Default Guide / Empty -->
+        <div id="tracking-guide" class="empty-state" style="background: #fff; border-radius: var(--radius-md); border: 1px solid var(--border);">
+          <div class="empty-state-icon" style="font-size:0;">
+            <svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="margin:0 auto 16px;display:block;"><rect width="16" height="13" x="1" y="6" rx="2"/><circle cx="16" cy="18" r="2"/><circle cx="6" cy="18" r="2"/><path d="M17 9h4l2 4v5h-2"/></svg>
+          </div>
+          <div class="empty-state-title">Chưa có thông tin tra cứu</div>
+          <div class="empty-state-desc">Hãy nhập mã đơn hàng của bạn vào ô bên trên để kiểm tra lộ trình vận chuyển và chi tiết kiện hàng.</div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-logo">THE C.I.U</div>
+          <p class="footer-brand-desc">Thương hiệu thời trang nữ trẻ trung, hiện đại và dẫn đầu xu hướng Gen-Z. Tự tin thể hiện phong cách của riêng bạn.</p>
+        </div>
+        <div>
+          <div class="footer-col-title">Khám phá</div>
+          <div class="footer-links">
+            <a href="products.html?danhmuc=DM01" class="footer-link">Áo thun & Baby Tee</a>
+            <a href="products.html?danhmuc=DM02" class="footer-link">Áo sơ mi & Kiểu</a>
+            <a href="products.html?danhmuc=DM05" class="footer-link">Váy & Đầm tiểu thư</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title">Hỗ trợ</div>
+          <div class="footer-links">
+            <a href="order-tracking.html" class="footer-link">Tra cứu đơn hàng</a>
+            <a href="cart.html" class="footer-link">Giỏ hàng</a>
+            <a href="admin.html" class="footer-link">Quản trị viên</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title">Liên hệ</div>
+          <div class="footer-links">
+            <span class="footer-link" style="display:flex;align-items:center;gap:6px;">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              73 Nguyễn Gia Trí, P.25, Bình Thạnh, TP.HCM
+            </span>
+            <span class="footer-link" style="display:flex;align-items:center;gap:6px;">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              Hotline: 070 790 5599
+            </span>
+            <span class="footer-link" style="display:flex;align-items:center;gap:6px;">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              cskh@theciu.vn
+            </span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>© 2026 THE C.I.U Fashion. Báo cáo Đồ án NoSQL MongoDB - Hồ Thị Mỹ Duyên.</div>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast-container"></div>
+
+  <script src="js/api.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/cart.js"></script>
+  <script>
+    Cart.updateBadge();
+
+    async function handleSearchOrder(e) {
+      if (e) e.preventDefault();
+      const input = document.getElementById('tracking-input');
+      const query = input.value.trim();
+      if (!query) return;
+
+      const container = document.getElementById('tracking-results-container');
+      container.innerHTML = `<div class="empty-state" style="background:#fff; border-radius:var(--radius-md);"><div style="font-size:15px; color:var(--text-muted);">Đang tra cứu dữ liệu từ hệ thống...</div></div>`;
+
+      try {
+        const res = await DonHangAPI.lookup(query);
+        if (res.success && res.data && res.data.length > 0) {
+          renderOrderList(res.data);
+        } else {
+          // Thử tìm chính xác bằng getById nếu query là DHxxx
+          if (query.toUpperCase().startsWith('DH')) {
+            try {
+              const singleRes = await DonHangAPI.getById(query.toUpperCase());
+              if (singleRes.success && singleRes.data) {
+                renderOrderList([singleRes.data]);
+                return;
+              }
+            } catch {}
+          }
+
+          container.innerHTML = `
+            <div class="empty-state" style="background:#fff; border-radius:var(--radius-md); border:1px solid var(--border);">
+              <div class="empty-state-icon" style="font-size:0;">
+                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="var(--text-muted)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="margin:0 auto 12px;display:block;"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              </div>
+              <div class="empty-state-title">Không tìm thấy đơn hàng</div>
+              <div class="empty-state-desc">Không tìm thấy đơn hàng nào khớp với từ khóa "<strong>${query}</strong>". Vui lòng kiểm tra lại mã đơn hoặc số điện thoại.</div>
+            </div>
+          `;
+        }
+      } catch (err) {
+        container.innerHTML = `
+          <div class="empty-state" style="background:#fff; border-radius:var(--radius-md); border:1px solid var(--border);">
+            <div class="empty-state-icon" style="font-size:0;">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#E65100" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="margin:0 auto 12px;display:block;"><circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="8" y2="12"/><line x1="12" x2="12.01" y1="16" y2="16"/></svg>
+            </div>
+            <div class="empty-state-title">Có lỗi xảy ra</div>
+            <div class="empty-state-desc">${err.message || 'Không thể kết nối tới máy chủ. Vui lòng thử lại sau.'}</div>
+          </div>
+        `;
+      }
+    }
+
+    function renderOrderList(orders) {
+      const container = document.getElementById('tracking-results-container');
+      container.innerHTML = orders.map(order => renderOrderCard(order)).join('');
+    }
+
+    function renderOrderCard(order) {
+      const isCancelled = order.trang_thai === 'Đã hủy';
+      
+      // Tính % tiến độ timeline
+      let progressWidth = '0%';
+      let step1 = 'completed';
+      let step2 = '';
+      let step3 = '';
+      let step4 = '';
+
+      if (order.trang_thai === 'Chờ xác nhận') {
+        progressWidth = '10%';
+        step1 = 'active';
+      } else if (order.trang_thai === 'Đang giao') {
+        progressWidth = '50%';
+        step1 = 'completed';
+        step2 = 'active';
+      } else if (order.trang_thai === 'Đã giao') {
+        progressWidth = '80%';
+        step1 = 'completed';
+        step2 = 'completed';
+        step3 = 'completed';
+      }
+
+      const formattedDate = order.ngay_dat ? new Date(order.ngay_dat).toLocaleString('vi-VN') : 'Mới đặt';
+
+      return `
+        <div style="background:#fff; border:1px solid var(--border); border-radius:var(--radius-md); padding:32px; margin-bottom:28px; box-shadow:var(--shadow-sm);">
+          <!-- Header card -->
+          <div style="display:flex; justify-content:space-between; align-items:flex-start; border-bottom:1px solid var(--border); padding-bottom:16px; margin-bottom:24px; flex-wrap:wrap; gap:12px;">
+            <div>
+              <div style="font-size:12px; color:var(--text-muted); text-transform:uppercase; letter-spacing:1px; margin-bottom:4px;">Mã đơn hàng</div>
+              <div style="font-family:var(--font-display); font-size:24px; font-weight:700; color:var(--accent);">${order._id}</div>
+              <div style="font-size:13px; color:var(--text-secondary); margin-top:4px;">Ngày đặt: ${formattedDate}</div>
+            </div>
+            <div style="text-align:right;">
+              ${getStatusBadge(order.trang_thai)}
+            </div>
+          </div>
+
+          <!-- Timeline -->
+          ${!isCancelled ? `
+            <div class="timeline">
+              <div class="timeline-progress" style="width: ${progressWidth};"></div>
+              <div class="timeline-step ${step1}">
+                <div class="step-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/></svg>
+                </div>
+                <div class="step-label">Chờ xác nhận</div>
+              </div>
+              <div class="timeline-step ${step2}">
+                <div class="step-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="13" x="1" y="6" rx="2"/><circle cx="16" cy="18" r="2"/><circle cx="6" cy="18" r="2"/><path d="M17 9h4l2 4v5h-2"/></svg>
+                </div>
+                <div class="step-label">Đang giao hàng</div>
+              </div>
+              <div class="timeline-step ${step3}">
+                <div class="step-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                </div>
+                <div class="step-label">Đã giao hàng</div>
+              </div>
+            </div>
+          ` : `
+            <div style="background:#fff5f5; border:1px solid #feb2b2; border-radius:var(--radius-sm); padding:16px; text-align:center; color:var(--danger); margin-bottom:24px; display:flex; align-items:center; justify-content:center; gap:8px;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="8" y2="12"/><line x1="12" x2="12.01" y1="16" y2="16"/></svg>
+              <span><strong>Đơn hàng đã bị hủy.</strong> Nếu cần hỗ trợ thêm, vui lòng liên hệ Hotline 1900 6868.</span>
+            </div>
+          `}
+
+          <!-- Thông tin giao nhận -->
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:20px; background:#fafafa; border-radius:var(--radius-sm); padding:16px; margin-bottom:24px; font-size:14px;">
+            <div>
+              <div style="color:var(--text-muted); font-size:12px; margin-bottom:4px;">NGƯỜI NHẬN</div>
+              <div style="font-weight:600;">${order.ten_nguoi_nhan || (order.khach_hang ? order.khach_hang.ho_ten : 'Khách hàng')}</div>
+              <div style="color:var(--text-secondary); margin-top:2px; display:flex; align-items:center; gap:4px;">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                ${order.so_dien_thoai_nhan || (order.khach_hang ? order.khach_hang.so_dien_thoai : '-')}
+              </div>
+            </div>
+            <div>
+              <div style="color:var(--text-muted); font-size:12px; margin-bottom:4px;">ĐỊA CHỈ NHẬN HÀNG</div>
+              <div style="font-weight:600;">${order.dia_chi_giao || (order.khach_hang ? order.khach_hang.dia_chi : '-')}</div>
+            </div>
+          </div>
+
+          <!-- Chi tiết sản phẩm -->
+          <div style="margin-bottom:24px;">
+            <div style="font-weight:700; font-size:15px; margin-bottom:12px;">Sản phẩm trong đơn (${order.chi_tiet ? order.chi_tiet.length : 0})</div>
+            <div style="display:flex; flex-direction:column; gap:10px;">
+              ${(order.chi_tiet || []).map(item => `
+                <div style="display:flex; justify-content:space-between; align-items:center; padding:10px 14px; background:#fff; border:1px solid var(--border); border-radius:var(--radius-sm);">
+                  <div style="display:flex; align-items:center; gap:12px;">
+                    <img src="${getProductImage(item.sanpham_id)}" alt="${item.ten_sanpham}" 
+                         style="width:48px; height:56px; object-fit:cover; border-radius:4px;"
+                         onerror="this.src='https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=400&q=80'">
+                    <div>
+                      <div style="font-weight:600; font-size:14px;"><a href="product-detail.html?id=${item.sanpham_id}" style="color:var(--black);">${item.ten_sanpham}</a></div>
+                      <div style="font-size:12px; color:var(--text-muted);">Số lượng: ${item.so_luong} × ${formatVND(item.don_gia)}</div>
+                    </div>
+                  </div>
+                  <div style="font-weight:700; font-size:14px; color:var(--black);">${formatVND(item.thanh_tien)}</div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+
+          <!-- Tổng kết thanh toán -->
+          <div style="border-top:1px solid var(--border); padding-top:16px; display:flex; flex-direction:column; gap:8px;">
+            ${order.so_tien_giam ? `
+              <div style="display:flex; justify-content:space-between; font-size:14px;">
+                <span>Giảm giá (${order.ma_giam_gia}):</span>
+                <span style="color:var(--success); font-weight:600;">- ${formatVND(order.so_tien_giam)}</span>
+              </div>
+            ` : ''}
+            <div style="display:flex; justify-content:space-between; font-size:18px; font-weight:700;">
+              <span>Tổng thanh toán:</span>
+              <span style="color:var(--accent); font-size:20px;">${formatVND(order.tong_tien)}</span>
+            </div>
+            ${order.trang_thai === 'Chờ xác nhận' ? `
+              <div style="display:flex; justify-content:space-between; align-items:center; margin-top:16px; padding-top:14px; border-top:1px dashed var(--border); flex-wrap:wrap; gap:10px;">
+                <span style="font-size:13px; color:var(--text-muted);">
+                  💡 Đơn hàng đang chờ xác nhận, bạn có thể tự hủy nếu đổi ý:
+                </span>
+                <button class="btn btn-secondary btn-sm" style="color:var(--danger); border-color:#FCA5A5; padding:6px 14px;" onclick="cancelCustomerOrder('${order._id}')">
+                  Hủy đơn hàng
+                </button>
+              </div>
+            ` : ''}
+          </div>
+        </div>
+      `;
+    }
+
+    function getStatusBadge(status) {
+      if (status === 'Đã giao') return '<span class="badge badge-success">Đã giao thành công</span>';
+      if (status === 'Đang giao') return '<span class="badge badge-info">Đang vận chuyển</span>';
+      if (status === 'Đã hủy') return '<span class="badge badge-danger">Đã hủy</span>';
+      return '<span class="badge badge-warning">Chờ xác nhận</span>';
+    }
+
+    async function cancelCustomerOrder(orderId) {
+      const reason = prompt('Vui lòng nhập lý do bạn muốn hủy đơn hàng (ví dụ: Tôi muốn đổi size/màu, thay đổi địa chỉ...):', 'Tôi muốn thay đổi thông tin đơn');
+      if (reason === null) return; // Người dùng ấn Hủy prompt
+
+      try {
+        const res = await DonHangAPI.cancel(orderId, reason);
+        if (res.success) {
+          showToast('Đã hủy đơn hàng thành công. Sản phẩm đã được hoàn trả tồn kho!', 'success');
+          handleSearchOrder();
+        } else {
+          showToast(res.message || 'Không thể hủy đơn hàng', 'error');
+        }
+      } catch (err) {
+        showToast(err.message || 'Lỗi khi hủy đơn hàng', 'error');
+      }
+    }
+
+    // Tự động tìm kiếm nếu có query param ?orderId=DHxxx
+    window.addEventListener('DOMContentLoaded', () => {
+      const urlParams = new URLSearchParams(window.location.search);
+      const orderId = urlParams.get('orderId');
+      if (orderId) {
+        document.getElementById('tracking-input').value = orderId;
+        handleSearchOrder();
+      }
+    });
+  </script>
+
+  <!-- GSAP + ScrollTrigger -->
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/gsap-animations.js"></script>
+  <script src="js/page-transitions.js"></script>
+</body>
+</html>

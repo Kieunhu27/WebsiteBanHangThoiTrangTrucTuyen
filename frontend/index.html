@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>THE C.I.U - BST MÙA HÈ 2026 | Thời Trang Nữ Trẻ Trung & Năng Động</title>
+  <meta name="description" content="Khám phá bộ sưu tập Mùa Hè 2026 mới nhất tại THE C.I.U. Phong cách trẻ trung, năng động với đầm hoa nhí, áo kiểu babydoll, baby tee, chân váy xinh xắn.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="https://api.theciu.vn/img/apple-touch-icon.png">
+</head>
+<body>
+  <!-- THE C.I.U PRELOADER -->
+  <div id="luxury-preloader">
+    <div class="preloader-brand">THE C.I.U</div>
+    <div class="preloader-sub">BST Mùa Hè 2026 · Năng Động & Rực Rỡ</div>
+    <div class="preloader-bar-wrap">
+      <div class="preloader-bar" id="preloader-bar"></div>
+    </div>
+    <div class="preloader-count" id="preloader-count">00%</div>
+  </div>
+
+  <!-- TOP ANNOUNCEMENT BAR -->
+  <div class="announcement-bar">
+    <span>☀️ <strong>THE C.I.U</strong> · BST MÙA HÈ 2026 - SUMMER VIBES RỰC RỠ & TƯƠI TẮN</span>
+    <span style="opacity:0.4">•</span>
+    <span>🚚 MIỄN PHÍ VẬN CHUYỂN TOÀN QUỐC ĐƠN TỪ 399K</span>
+    <span style="opacity:0.4">•</span>
+    <span>🔄 ĐỔI TRẢ TRONG VÒNG 7 NGÀY DỄ DÀNG</span>
+    <span style="opacity:0.4">•</span>
+    <span>✨ NÀNG THƠ NẮNG HÈ TỰ TIN TỎA SÁNG</span>
+  </div>
+
+  <!-- HEADER -->
+  <header id="header">
+    <div class="container">
+      <div class="header-inner">
+        <div class="header-logo">
+          <a href="index.html" class="logo-text">THE C.I.U<span class="logo-dot"></span></a>
+        </div>
+        <nav class="header-nav">
+          <a href="index.html" class="nav-link active">Trang chủ</a>
+          <a href="products.html" class="nav-link">Sản phẩm</a>
+          <a href="products.html?danhmuc=DM05" class="nav-link">Đầm & Váy</a>
+          <a href="products.html?danhmuc=DM02" class="nav-link">Áo kiểu</a>
+          <a href="products.html?danhmuc=DM06" class="nav-link">Chân váy</a>
+          <a href="cart.html" class="nav-link" id="nav-cart-link">Giỏ hàng</a>
+          <a href="favorites.html" class="nav-link" id="nav-favorites-link">Yêu thích</a>
+        </nav>
+        <div class="header-actions">
+          <div class="header-search">
+            <span style="display:flex;align-items:center;color:var(--text-muted);">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+            </span>
+            <input type="text" id="header-search-input" placeholder="Tìm đầm, áo kiểu, chân váy THE C.I.U..." autocomplete="off">
+          </div>
+          <button class="icon-btn" id="cart-btn" title="Giỏ hàng">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+            <span id="cart-badge" style="display:none">0</span>
+          </button>
+          <a href="admin.html" class="icon-btn" title="Cổng Quản trị viên (Admin)" style="color:var(--accent);">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><circle cx="12" cy="11" r="3"/></svg>
+          </a>
+          <button class="mobile-menu-btn" id="mobile-menu-btn">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- CART DRAWER -->
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <aside class="cart-drawer" id="cart-drawer">
+    <div class="cart-header">
+      <span class="cart-header-title">Túi mua sắm THE C.I.U</span>
+      <button class="cart-close" id="cart-close">✕</button>
+    </div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-footer" id="cart-footer"></div>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main>
+    <!-- THE C.I.U HERO SECTION (EDITORIAL CLOTHES RACK & LOOKBOOK) -->
+    <!-- ============================================================ -->
+    <section class="hero-rail-section" id="hero-rail">
+      <!-- Rail Header Branding -->
+      <div class="rail-header-brand">
+        <h1 class="rail-title-script">THE C.I.U · BST Mùa Hè 2026</h1>
+        <div class="rail-batch-subtitle">BỘ SƯU TẬP MÙA HÈ RỰC RỠ & NĂNG ĐỘNG</div>
+        <div class="rail-tagline">Tươi tắn đón nắng hè cùng đầm hoa, áo babydoll, baby tee và chân váy xinh xắn</div>
+      </div>
+
+      <!-- Real Clothes Rack Interactive Stage (High Fashion Photography Carousel) -->
+      <div class="hero-rail-viewport" id="hero-rail-viewport">
+        <!-- Floating Clothes Rail Metal Pipe -->
+        <div class="real-rail-pole">
+          <div class="rail-pole-bar"></div>
+          <div class="rail-mount left"></div>
+          <div class="rail-mount right"></div>
+        </div>
+
+        <!-- Hanging Garments Track -->
+        <div class="real-clothes-track" id="real-clothes-track">
+          <!-- Populated dynamically with real photographic garments on hangers -->
+        </div>
+
+        <!-- Floating Navigation Arrow Controls -->
+        <button class="rail-nav-btn rail-prev" id="rail-prev-btn" aria-label="Sản phẩm trước">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+        </button>
+        <button class="rail-nav-btn rail-next" id="rail-next-btn" aria-label="Sản phẩm tiếp theo">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+        </button>
+
+        <!-- Dynamic Interaction Hint -->
+        <div class="rail-click-hint">
+          <span class="hint-pulse-dot"></span>
+          <span>Nhấp vào áo để chọn & lắc đung đưa · Kéo ngang để lướt sào đồ THE C.I.U</span>
+        </div>
+      </div>
+
+      <!-- Bottom Garment Info & Action Card -->
+      <div class="hero-rail-info-card" id="rail-info-card">
+        <h2 class="rail-item-name" id="rail-item-name">Đầm xòe hai dây Kayla Dress nơ đi tiệc</h2>
+
+        <div class="rail-item-colors" id="rail-color-picker">
+          <button class="rail-color-dot active" data-color="#FFFFFF" style="background:#FFFFFF;border:1px solid #ccc;" title="Trắng ngọc"></button>
+          <button class="rail-color-dot" data-color="#FFE5EC" style="background:#FFE5EC" title="Hồng pastel"></button>
+          <button class="rail-color-dot" data-color="#1A1A1C" style="background:#1A1A1C" title="Đen tuyền"></button>
+        </div>
+
+        <div class="rail-item-meta">
+          <span class="rail-item-price" id="rail-item-price">675.000₫</span>
+          <span class="rail-meta-divider">·</span>
+          <span class="rail-item-fabric" id="rail-item-fabric">Tafta ánh kim cao cấp giữ phom xòe</span>
+        </div>
+
+        <div class="rail-action-row">
+          <button class="btn-rail-availability" id="rail-add-cart-btn">
+            <span>THÊM VÀO TÚI HÀNG</span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </button>
+          <a href="product-detail.html?id=SP009" class="btn-rail-detail" id="rail-detail-btn" title="Xem chi tiết thiết kế này">
+            <span>XEM CHI TIẾT</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          </a>
+        </div>
+
+        <!-- 7-Garment Indicator Dots -->
+        <div class="rail-item-dots" id="rail-dots"></div>
+      </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="section-sm">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">Danh mục</div>
+          <h2 class="section-title">Khám phá theo phong cách</h2>
+        </div>
+        <div class="categories-grid" id="categories-grid">
+          <!-- Skeleton -->
+          <div class="category-card"><div class="skeleton" style="height:36px;margin-bottom:12px"></div><div class="skeleton" style="height:16px"></div></div>
+          <div class="category-card"><div class="skeleton" style="height:36px;margin-bottom:12px"></div><div class="skeleton" style="height:16px"></div></div>
+          <div class="category-card"><div class="skeleton" style="height:36px;margin-bottom:12px"></div><div class="skeleton" style="height:16px"></div></div>
+          <div class="category-card"><div class="skeleton" style="height:36px;margin-bottom:12px"></div><div class="skeleton" style="height:16px"></div></div>
+          <div class="category-card"><div class="skeleton" style="height:36px;margin-bottom:12px"></div><div class="skeleton" style="height:16px"></div></div>
+          <div class="category-card"><div class="skeleton" style="height:36px;margin-bottom:12px"></div><div class="skeleton" style="height:16px"></div></div>
+          <div class="category-card"><div class="skeleton" style="height:36px;margin-bottom:12px"></div><div class="skeleton" style="height:16px"></div></div>
+          <div class="category-card"><div class="skeleton" style="height:36px;margin-bottom:12px"></div><div class="skeleton" style="height:16px"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PRODUCTS -->
+    <section class="section" style="background:var(--gray-light)">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">Nổi bật</div>
+          <h2 class="section-title">Sản phẩm được yêu thích</h2>
+          <p class="section-desc">Những sản phẩm được khách hàng đánh giá cao nhất trong bộ sưu tập của chúng tôi</p>
+        </div>
+        <div class="products-grid" id="featured-products">
+          <!-- Skeleton loading -->
+          <div class="skeleton-card">${skeletonCardHTML()}</div>
+          <div class="skeleton-card">${skeletonCardHTML()}</div>
+          <div class="skeleton-card">${skeletonCardHTML()}</div>
+          <div class="skeleton-card">${skeletonCardHTML()}</div>
+        </div>
+        <div class="text-center mt-8">
+          <a href="products.html" class="btn btn-dark">Xem tất cả sản phẩm</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEW PRODUCTS -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag">Mới nhất</div>
+          <h2 class="section-title">Sản phẩm mới về</h2>
+          <p class="section-desc">Cập nhật xu hướng thời trang mới nhất từ bộ sưu tập 2026</p>
+        </div>
+        <div class="products-grid" id="new-products">
+          <div class="skeleton-card">${skeletonCardHTML()}</div>
+          <div class="skeleton-card">${skeletonCardHTML()}</div>
+          <div class="skeleton-card">${skeletonCardHTML()}</div>
+          <div class="skeleton-card">${skeletonCardHTML()}</div>
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- THE C.I.U BRAND STORY SECTION -->
+    <section class="brand-story-section">
+      <div class="container">
+        <div class="brand-story-grid">
+          <div class="brand-story-media">
+            <div class="brand-story-img-wrap" data-parallax="0.08">
+              <img src="https://minio.theciu.vn/theciu-beta/1000/images/rVglEs23LwY0tA1yclNfeWqWxfC10HTFQ5JHoK3k.png" alt="THE C.I.U Brand Story" loading="lazy">
+            </div>
+            <div class="brand-story-accent-box"></div>
+          </div>
+          <div class="brand-story-content">
+            <div class="section-tag" style="color:var(--accent);letter-spacing:0.25em;">VỀ THƯƠNG HIỆU THE C.I.U</div>
+            <div class="editorial-quote">
+              "Thời trang là cách bạn thể hiện cá tính riêng — trẻ trung, ngọt ngào và tràn đầy năng lượng tích cực mỗi ngày."
+            </div>
+            <p class="brand-story-body">
+              Ra đời từ năm 2016 tại Sài Gòn, <strong>THE C.I.U</strong> là thương hiệu thời trang nữ được hàng triệu bạn trẻ yêu thích nhờ phong cách nữ tính, hiện đại và luôn dẫn đầu xu hướng. Từ những chiếc đầm hoa nhí bồng bềnh, áo babydoll thêu hoa đến chân váy tôn dáng, THE C.I.U luôn chăm chút từng đường may để mang lại sự tự tin cho các cô gái.
+            </p>
+            <a href="products.html" class="btn-luxury-primary">Khám phá bộ sưu tập THE C.I.U →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- THE C.I.U LOOKBOOK SECTION -->
+    <section class="lookbook-section" id="lookbook">
+      <div class="container">
+        <div class="lookbook-header">
+          <div>
+            <div class="section-tag" style="color:var(--accent);letter-spacing:0.25em;">Lookbook Mùa Hè 2026</div>
+            <h2 class="section-title">Summer Dream Collection · Nàng Thơ Nắng Hè</h2>
+          </div>
+          <a href="products.html" class="btn-luxury-text">Xem toàn bộ bộ sưu tập →</a>
+        </div>
+        <div class="lookbook-grid">
+          <div class="lookbook-card" data-parallax="0.04">
+            <div class="lookbook-card-img">
+              <img src="https://minio.theciu.vn/theciu-beta/350/images/Zh1cdja0h1oyDdbvzj4NY6n2Qkzu5eun2rtuomuB.png" alt="Đầm Kayla Dress Tafta" loading="lazy">
+            </div>
+            <div class="lookbook-card-caption">
+              <div class="lookbook-season">Look 01 · Party Look</div>
+              <div class="lookbook-title">Đầm Kayla Dress Tafta Ánh Kim</div>
+            </div>
+          </div>
+          <div class="lookbook-card" data-parallax="0.08">
+            <div class="lookbook-card-img">
+              <img src="https://minio.theciu.vn/theciu-beta/350/images/LytrW3BvCS3iZ1G3d93wDvAVcoN5WHkIaWDimHrX.jpg" alt="Áo Babydoll Sajin Top" loading="lazy">
+            </div>
+            <div class="lookbook-card-caption">
+              <div class="lookbook-season">Look 02 · Sweet Daily</div>
+              <div class="lookbook-title">Áo Babydoll Sajin Top Cổ Sen Thêu Hoa</div>
+            </div>
+          </div>
+          <div class="lookbook-card" data-parallax="0.04">
+            <div class="lookbook-card-img">
+              <img src="https://minio.theciu.vn/theciu-beta/350/images/0KiDOdPKxxOgU7wY61mK74zBSmp5otxoZXVPV3jD.png" alt="Chân Váy Chữ A Wendy" loading="lazy">
+            </div>
+            <div class="lookbook-card-caption">
+              <div class="lookbook-season">Look 03 · Chic Style</div>
+              <div class="lookbook-title">Chân Váy Chữ A Wendy Skirt Cạp Đai Nơ</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROMO BANNER -->
+    <section class="section-sm">
+      <div class="container">
+        <div class="promo-banner" id="promo-banner">
+          <div>
+            <div class="section-tag" style="color:var(--accent)">Ưu đãi dành riêng cho bạn</div>
+            <h2 class="section-title" style="color:var(--white);margin-bottom:16px">Mã giảm giá THE C.I.U hôm nay</h2>
+            <p style="color:rgba(255,255,255,0.7);margin-bottom:28px;font-size:15px">Nhập mã khi thanh toán để nhận ngay ưu đãi giảm tới 20%. Nhấp vào mã để sao chép.</p>
+            <div class="promo-codes" id="promo-codes">
+              <div class="promo-code-chip skeleton" style="width:140px;height:44px"></div>
+              <div class="promo-code-chip skeleton" style="width:140px;height:44px"></div>
+              <div class="promo-code-chip skeleton" style="width:140px;height:44px"></div>
+            </div>
+          </div>
+          <div style="text-align:center">
+            <div style="width:72px;height:72px;margin:0 auto 16px;border-radius:50%;background:rgba(235,47,150,0.2);display:flex;align-items:center;justify-content:center;color:#ff85c0;">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m20.59 13.41-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
+            </div>
+            <a href="products.html" class="btn btn-primary">Mua sắm ngay</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BRAND FEATURES SECTION -->
+    <section class="section-sm brand-section">
+      <div class="container">
+        <div class="brand-features">
+          <div class="brand-feature">
+            <div class="brand-feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62l-3.48-4.35A1 1 0 0 0 17.52 8H14v10Z"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg>
+            </div>
+            <div class="brand-feature-title">Freeship từ 399K</div>
+            <div class="brand-feature-desc">Giao hàng hỏa tốc toàn quốc từ 1-3 ngày làm việc</div>
+          </div>
+          <div class="brand-feature">
+            <div class="brand-feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 4-4 4 4"/><path d="M7 5v10a4 4 0 0 0 4 4h10"/><path d="m21 15-4 4-4-4"/><path d="M17 19V9a4 4 0 0 0-4-4H3"/></svg>
+            </div>
+            <div class="brand-feature-title">Đổi trả 7 ngày</div>
+            <div class="brand-feature-desc">Hỗ trợ đổi size và đổi mẫu tận nơi nhanh chóng</div>
+          </div>
+          <div class="brand-feature">
+            <div class="brand-feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+            </div>
+            <div class="brand-feature-title">Thiết kế độc quyền</div>
+            <div class="brand-feature-desc">Sản phẩm tự thiết kế & sản xuất chuẩn form THE C.I.U</div>
+          </div>
+          <div class="brand-feature">
+            <div class="brand-feature-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
+            </div>
+            <div class="brand-feature-title">Hotline 0775 665 912</div>
+            <div class="brand-feature-desc">Hỗ trợ tư vấn phối đồ & chọn size nhiệt tình</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-logo">THE C.I.U<span style="color:var(--accent)">.</span></div>
+          <p class="footer-brand-desc">Thương hiệu thời trang nữ trẻ trung, năng động và xu hướng dành cho giới trẻ, ra đời từ năm 2016.</p>
+          <p style="font-size:13px;color:var(--text-muted);margin-bottom:12px;">Hotline: 0775 665 912 · Email: cskh@theciu.vn</p>
+          <div class="footer-socials">
+            <a href="https://www.facebook.com/The.C.I.U.2016/" target="_blank" class="social-link" title="Facebook">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="https://www.instagram.com/theciusaigon/" target="_blank" class="social-link" title="Instagram">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+            </a>
+            <a href="https://www.tiktok.com/@theciusaigon" target="_blank" class="social-link" title="TikTok">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 3 15.68a6.34 6.34 0 0 0 6.33 6.32 6.34 6.34 0 0 0 6.34-6.32V8.65a8.28 8.28 0 0 0 4.92 1.62v-3.46a4.84 4.84 0 0 1-1-.12z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title">Danh mục THE C.I.U</div>
+          <div class="footer-links" id="footer-links">
+            <a href="products.html?danhmuc=DM01" class="footer-link">Áo thun & Baby Tee</a>
+            <a href="products.html?danhmuc=DM02" class="footer-link">Áo sơ mi & Áo kiểu</a>
+            <a href="products.html?danhmuc=DM05" class="footer-link">Váy & Đầm tiểu thư</a>
+            <a href="products.html?danhmuc=DM03" class="footer-link">Quần jean & Denim</a>
+            <a href="products.html?danhmuc=DM06" class="footer-link">Chân váy & Quần short</a>
+            <a href="products.html?danhmuc=DM04" class="footer-link">Áo khoác & Cardigan</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title">Chính sách & Hỗ trợ</div>
+          <div class="footer-links">
+            <a href="#" class="footer-link">Hướng dẫn chọn size</a>
+            <a href="#" class="footer-link">Chính sách đổi trả trong 7 ngày</a>
+            <a href="#" class="footer-link">Chính sách vận chuyển toàn quốc</a>
+            <a href="#" class="footer-link">Hỏi đáp thường gặp (FAQs)</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title">Liên hệ THE C.I.U</div>
+          <div class="footer-links">
+            <span class="footer-link" style="display:flex;align-items:center;gap:6px;">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              TP. Hồ Chí Minh (Gò Vấp, Q.10, Phú Nhuận)
+            </span>
+            <span class="footer-link" style="display:flex;align-items:center;gap:6px;">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              0775 665 912
+            </span>
+            <span class="footer-link" style="display:flex;align-items:center;gap:6px;">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              cskh@theciu.vn
+            </span>
+            <span class="footer-link" style="display:flex;align-items:center;gap:6px;">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              8:30 - 22:00 hàng ngày
+            </span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 THE C.I.U. Đồ án môn Cơ sở dữ liệu NoSQL - Database: QuanLyBanQuanAo</span>
+        <span style="display:inline-flex;align-items:center;gap:6px;">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          MongoDB + Node.js + Express
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast-container"></div>
+
+  <!-- SCRIPTS -->
+  <script src="js/utils.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/cart.js"></script>
+  <script>
+    // ===== HEADER SCROLL =====
+    window.addEventListener('scroll', () => {
+      document.getElementById('header').classList.toggle('scrolled', window.scrollY > 20);
+    });
+
+    // ===== CART DRAWER (GSAP Powered) =====
+    const cartOverlay = document.getElementById('cart-overlay');
+    const cartDrawer = document.getElementById('cart-drawer');
+    const cartBtn = document.getElementById('cart-btn');
+    const cartClose = document.getElementById('cart-close');
+
+    function openCart() {
+      if (window.VelourCartDrawer && typeof window.VelourCartDrawer.open === 'function') {
+        window.VelourCartDrawer.open();
+      } else {
+        cartOverlay.classList.add('open');
+        cartDrawer.classList.add('open');
+        renderCart();
+      }
+    }
+
+    function closeCart() {
+      if (window.VelourCartDrawer && typeof window.VelourCartDrawer.close === 'function') {
+        window.VelourCartDrawer.close();
+      } else {
+        cartOverlay.classList.remove('open');
+        cartDrawer.classList.remove('open');
+      }
+    }
+
+    cartBtn.addEventListener('click', openCart);
+    cartClose.addEventListener('click', closeCart);
+    cartOverlay.addEventListener('click', closeCart);
+
+    function renderCart() {
+      const items = Cart.get();
+      const cartItemsEl = document.getElementById('cart-items');
+      const cartFooterEl = document.getElementById('cart-footer');
+
+      if (items.length === 0) {
+        cartItemsEl.innerHTML = `<div class="cart-empty" style="text-align:center;padding:48px 20px;">
+          <div class="cart-empty-icon" style="margin-bottom:16px;">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="margin:0 auto;display:block;"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          </div>
+          <div style="font-size:16px;font-weight:600;margin-bottom:6px;color:var(--text-primary);">Giỏ hàng đang trống</div>
+          <p style="color:var(--text-muted);font-size:13px;">Hãy chọn các thiết kế thời trang yêu thích</p>
+        </div>`;
+        cartFooterEl.innerHTML = '';
+        return;
+      }
+
+      cartItemsEl.innerHTML = items.map(item => `
+        <div class="cart-item">
+          <div class="cart-item-img">
+            <img src="${item.hinh_anh}" alt="${item.ten_sanpham}" onerror="this.src='https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=200&q=80'">
+          </div>
+          <div>
+            <div class="cart-item-name">${item.ten_sanpham}</div>
+            <div class="cart-item-variant">${item.size} · ${item.mau}</div>
+            <div class="cart-item-controls">
+              <div class="cart-item-qty">
+                <button class="cart-qty-btn" onclick="cartChangeQty('${item.sanpham_id}','${item.size}','${item.mau}',${item.so_luong - 1})">−</button>
+                <span class="cart-qty-num">${item.so_luong}</span>
+                <button class="cart-qty-btn" onclick="cartChangeQty('${item.sanpham_id}','${item.size}','${item.mau}',${item.so_luong + 1})">+</button>
+              </div>
+              <button class="cart-item-delete" onclick="cartRemove('${item.sanpham_id}','${item.size}','${item.mau}')" title="Xóa sản phẩm">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/></svg>
+              </button>
+            </div>
+          </div>
+          <div class="cart-item-price">${formatVND(item.gia_ban * item.so_luong)}</div>
+        </div>
+      `).join('');
+
+      cartFooterEl.innerHTML = `
+        <div class="cart-total">
+          <span>Tổng cộng</span>
+          <span>${formatVND(Cart.getTotal())}</span>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:8px;">
+          <a href="checkout.html" class="btn btn-primary btn-full" onclick="closeCart()">Thanh toán ngay →</a>
+          <a href="cart.html" class="btn btn-secondary btn-full" style="text-align:center; padding:12px; font-size:13px; font-weight:600; text-decoration:none;">Xem toàn bộ giỏ hàng</a>
+          <button class="btn btn-ghost btn-full" style="margin-top:4px" onclick="closeCart()">Tiếp tục mua sắm</button>
+        </div>
+      `;
+    }
+
+    function cartChangeQty(id, size, mau, qty) { Cart.updateQuantity(id, size, mau, qty); renderCart(); }
+    function cartRemove(id, size, mau) { Cart.remove(id, size, mau); renderCart(); }
+    window.addEventListener('cartUpdated', renderCart);
+
+    // ===== HEADER SEARCH =====
+    document.getElementById('header-search-input').addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') {
+        const q = e.target.value.trim();
+        if (q) window.location.href = `products.html?search=${encodeURIComponent(q)}`;
+      }
+    });
+
+    // ===== LOAD CATEGORIES =====
+    async function loadCategories() {
+      try {
+        const res = await DanhMucAPI.getAll();
+        const grid = document.getElementById('categories-grid');
+        grid.innerHTML = res.data.map(dm => `
+          <div class="category-card" onclick="window.location.href='products.html?danhmuc=${dm._id}'">
+            <img class="category-card-bg" src="${getCategoryImage(dm._id)}" alt="${dm.ten_danh_muc}" loading="lazy"
+                 onerror="this.src='https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=600&q=80'">
+            <div class="category-card-overlay">
+              <div class="category-name">${dm.ten_danh_muc}</div>
+              <div class="category-count">${dm.so_san_pham} sản phẩm</div>
+              <span class="category-btn-text">Khám phá →</span>
+            </div>
+          </div>
+        `).join('');
+      } catch(e) {
+        document.getElementById('categories-grid').innerHTML = `<div class="empty-state" style="grid-column:1/-1"><div>Không thể tải danh mục. Vui lòng kiểm tra kết nối backend.</div></div>`;
+      }
+    }
+
+    function getColorHex(name) {
+      const map = {
+        'Đen': '#1a1a1a', 'Đen nhám': '#222222', 'Đen khói': '#2d2d2d',
+        'Trắng': '#fcfcfc', 'Trắng kem': '#f5f0eb',
+        'Xanh': '#2b5278', 'Xanh navy': '#1b2a47', 'Xanh than': '#19283d',
+        'Xanh dương': '#2563eb', 'Xanh nhạt': '#7ba4d5', 'Xanh pastel': '#a8c5da',
+        'Xanh rêu': '#3e4f3a', 'Rêu': '#4d5d47', 'Xanh lá': '#2e7d32', 'Xanh lá đậm': '#1b4d24',
+        'Xanh bơ': '#8a9a5b', 'Xanh olive': '#556b2f', 'Xanh indigo': '#203a6b',
+        'Be': '#d8cbb8', 'Be sáng': '#e8dfd2', 'Be sữa': '#f0e6d6', 'Be nhạt': '#ede3d5',
+        'Nâu': '#6f4e37', 'Nâu tây': '#7a5230', 'Nâu đất': '#5c3d2e', 'Nâu cà phê': '#4b3621', 'Nâu camel': '#9e6d42', 'Nâu rêu': '#5d4f3b',
+        'Xám': '#7f8c8d', 'Xám chì': '#474d52', 'Xám tiêu': '#949599', 'Xám đậm': '#505458', 'Xám lông chuột': '#5c5e62', 'Xám tro': '#696c70', 'Xám than': '#383b40', 'Ghi xám': '#707780', 'Xám ghi': '#68727d', 'Xám nhạt': '#b5b8bd',
+        'Hồng': '#e89da2', 'Hồng phấn': '#f4c2c2', 'Hồng đất': '#c48b8b', 'Tím pastel': '#c8b6d6', 'Tím than': '#2d2238'
+      };
+      return map[name] || '#888888';
+    }
+
+    // ===== LOAD FEATURED PRODUCTS =====
+    async function loadFeatured() {
+      try {
+        const res = await SanPhamAPI.getNoiBat();
+        const el = document.getElementById('featured-products');
+        if (!res.data || !res.data.length) {
+          const allRes = await SanPhamAPI.getAll({ limit: 4, trang_thai: 'Đang bán' });
+          el.innerHTML = renderProductCards(allRes.data);
+        } else {
+          el.innerHTML = renderProductCards(res.data.slice(0, 4));
+        }
+      } catch(e) {
+        try {
+          const localRes = await fetch('../database/sanpham_QuanLyBanQuanAo.json');
+          const allLocal = await localRes.json();
+          const featured = allLocal.filter(p => ['SP029', 'SP031', 'SP044', 'SP001'].includes(p._id));
+          document.getElementById('featured-products').innerHTML = renderProductCards(featured.length ? featured : allLocal.slice(0, 4));
+        } catch(err) {
+          document.getElementById('featured-products').innerHTML = renderConnectionError();
+        }
+      }
+    }
+
+    // ===== LOAD NEW PRODUCTS =====
+    async function loadNew() {
+      try {
+        const res = await SanPhamAPI.getMoi();
+        document.getElementById('new-products').innerHTML = renderProductCards(res.data.slice(0, 4));
+      } catch(e) {
+        try {
+          const localRes = await fetch('../database/sanpham_QuanLyBanQuanAo.json');
+          const allLocal = await localRes.json();
+          const newItems = allLocal.slice(-4).reverse();
+          document.getElementById('new-products').innerHTML = renderProductCards(newItems);
+        } catch(err) {
+          document.getElementById('new-products').innerHTML = renderConnectionError();
+        }
+      }
+    }
+
+    // ===== LOAD PROMO CODES =====
+    async function loadPromos() {
+      try {
+        const res = await KhuyenMaiAPI.getAll();
+        const active = res.data.filter(km => km.trang_thai === 'Đang áp dụng').slice(0, 4);
+        document.getElementById('promo-codes').innerHTML = active.map(km => `
+          <div class="promo-code-chip" onclick="copyPromoCode('${km.ma_giam_gia}')" title="Click để sao chép">
+            <span class="code">${km.ma_giam_gia}</span>
+            <span class="value">Giảm ${formatVND(km.gia_tri_giam)}</span>
+          </div>
+        `).join('') || '<p style="color:rgba(255,255,255,0.5)">Hiện chưa có mã giảm giá</p>';
+      } catch(e) {
+        try {
+          const localRes = await fetch('../database/khuyenmai_QuanLyBanQuanAo.json');
+          const promos = await localRes.json();
+          document.getElementById('promo-codes').innerHTML = promos.slice(0, 4).map(km => `
+            <div class="promo-code-chip" onclick="copyPromoCode('${km.ma_giam_gia}')" title="Click để sao chép">
+              <span class="code">${km.ma_giam_gia}</span>
+              <span class="value">Giảm ${formatVND(km.gia_tri_giam)}</span>
+            </div>
+          `).join('');
+        } catch(err) {
+          document.getElementById('promo-codes').innerHTML = '<p style="color:rgba(255,255,255,0.5)">Không thể tải mã giảm giá</p>';
+        }
+      }
+    }
+
+    function copyPromoCode(code) {
+      navigator.clipboard.writeText(code).then(() => showToast(`Đã sao chép mã: ${code}`, 'success'));
+    }
+
+    // ===== RENDER PRODUCT CARDS =====
+    function renderProductCards(products) {
+      if (!products || !products.length) return '<div class="empty-state" style="grid-column:1/-1"><div class="empty-state-icon" style="font-size:0;"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="var(--text-muted)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="margin:0 auto 12px;display:block;"><rect width="20" height="14" x="2" y="7" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></div><div style="font-size:15px;color:var(--text-muted);">Không có sản phẩm nào</div></div>';
+      return products.map(sp => {
+        const colors = Array.from(new Set((sp.bien_the || []).map(b => b.mau))).slice(0, 4);
+        const colorDots = colors.map(c => `<span class="color-dot" style="background:${getColorHex(c)}" title="${c}"></span>`).join('') +
+          ((sp.bien_the || []).length > colors.length ? `<span class="color-more">+${(sp.bien_the || []).length - colors.length}</span>` : '');
+
+        const totalTonKho = (sp.bien_the || []).reduce((sum, b) => sum + Math.max(0, b.ton_kho || 0), 0);
+        const isOutOfStock = sp.trang_thai === 'Hết hàng' || totalTonKho <= 0;
+
+        let badgeHtml = '';
+        if (isOutOfStock) {
+          badgeHtml = '<span class="product-card-badge badge-out-of-stock">ĐÃ HẾT HÀNG</span>';
+        } else if (sp._id >= 'SP029') {
+          badgeHtml = '<span class="product-card-badge badge-summer">☀️ Mùa Hè 2026</span>';
+        } else if (['SP001', 'SP003', 'SP009', 'SP014', 'SP022'].includes(sp._id)) {
+          badgeHtml = '<span class="product-card-badge badge-hot">🔥 Bán chạy</span>';
+        } else if (['SP002', 'SP007', 'SP016'].includes(sp._id)) {
+          badgeHtml = '<span class="product-card-badge badge-new">Mới</span>';
+        }
+
+        const imgSrc = sp.hinh_anh || getProductImage(sp._id);
+
+        return `
+          <div class="product-card ${isOutOfStock ? 'out-of-stock' : ''}">
+            <div class="product-card-img">
+              <a href="product-detail.html?id=${sp._id}">
+                <img src="${imgSrc}" alt="${sp.ten_sanpham}" loading="lazy"
+                  onerror="this.src='https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=400&q=80'">
+              </a>
+              ${badgeHtml}
+              <button class="product-card-wishlist ${Wishlist.has(sp._id) ? 'active' : ''}" data-wishlist-id="${sp._id}" onclick="event.stopPropagation(); toggleFav(this, '${sp._id}')" title="Yêu thích">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="${Wishlist.has(sp._id) ? '#e53e3e' : 'none'}" stroke="${Wishlist.has(sp._id) ? '#e53e3e' : 'currentColor'}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>
+                </svg>
+              </button>
+            </div>
+            <div class="product-card-body">
+              <div class="product-card-colors">${colorDots}</div>
+              <div class="product-card-cat">${sp.danhmuc_id}</div>
+              <div class="product-card-name"><a href="product-detail.html?id=${sp._id}">${sp.ten_sanpham}</a></div>
+              <div class="product-card-footer">
+                <div class="product-price">${formatVND(sp.gia_ban)}</div>
+                <button class="product-card-add ${isOutOfStock ? 'disabled' : ''}" 
+                  onclick="${isOutOfStock ? `showToast('Sản phẩm này đã hết hàng!', 'warning')` : `quickAddToCart('${sp._id}')`}" 
+                  title="${isOutOfStock ? 'Sản phẩm đã hết hàng' : 'Thêm vào giỏ'}"
+                  ${isOutOfStock ? 'disabled' : ''}>
+                  ${isOutOfStock ? '✕' : '+'}
+                </button>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderConnectionError() {
+      return `<div class="empty-state" style="grid-column:1/-1">
+        <div class="empty-state-icon" style="font-size:0;">
+          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#E65100" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="margin:0 auto 12px;display:block;"><circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="8" y2="12"/><line x1="12" x2="12.01" y1="16" y2="16"/></svg>
+        </div>
+        <div class="empty-state-title">Không thể kết nối máy chủ</div>
+        <div class="empty-state-desc">Vui lòng kiểm tra backend đang chạy tại port 5000</div>
+      </div>`;
+    }
+
+    // Quick add to cart (sản phẩm đầu tiên - kiểm tra tồn kho chặt chẽ)
+    async function quickAddToCart(spId) {
+      try {
+        const res = await SanPhamAPI.getById(spId);
+        const sp = res.data;
+        const totalStock = (sp.bien_the || []).reduce((sum, b) => sum + Math.max(0, b.ton_kho || 0), 0);
+        if (sp.trang_thai === 'Hết hàng' || totalStock <= 0) {
+          showToast(`Sản phẩm "${sp.ten_sanpham}" đã hết hàng!`, 'warning');
+          return;
+        }
+        const bt = sp.bien_the && sp.bien_the.find(b => b.ton_kho > 0);
+        if (!bt) {
+          showToast(`Sản phẩm "${sp.ten_sanpham}" tạm hết hàng!`, 'warning');
+          return;
+        }
+        Cart.add(sp, bt.size, bt.mau, 1);
+      } catch(e) {
+        showToast('Có lỗi xảy ra', 'error');
+      }
+    }
+
+    // Wishlist Toggle
+    async function toggleFav(btn, spId) {
+      try {
+        const res = await SanPhamAPI.getById(spId);
+        const sp = res.data;
+        const isAdded = Wishlist.toggle(sp);
+        btn.classList.toggle('active', isAdded);
+        const icon = btn.querySelector('svg');
+        if (icon) {
+          icon.setAttribute('fill', isAdded ? '#e53e3e' : 'none');
+          icon.setAttribute('stroke', isAdded ? '#e53e3e' : 'currentColor');
+        }
+      } catch(e) {
+        showToast('Có lỗi xảy ra khi lưu yêu thích', 'error');
+      }
+    }
+    window.toggleFav = toggleFav;
+
+    // Load stats
+    async function loadStats() {
+      // Stats được lấy từ các API public
+    }
+
+    // ===== PROFILE MODAL LOGIC =====
+    function openProfileModal() {
+      const modal = document.getElementById('profile-modal');
+      if (modal) modal.classList.add('open');
+    }
+    function closeProfileModal() {
+      const modal = document.getElementById('profile-modal');
+      if (modal) modal.classList.remove('open');
+    }
+    window.openProfileModal = openProfileModal;
+    window.closeProfileModal = closeProfileModal;
+
+    const navProfileLink = document.getElementById('nav-profile-link');
+    if (navProfileLink) {
+      navProfileLink.addEventListener('click', (e) => {
+        e.preventDefault();
+        openProfileModal();
+      });
+    }
+
+    // navCartLink navigates naturally to cart.html page
+
+    const navFavoritesLink = document.getElementById('nav-favorites-link');
+    if (navFavoritesLink) {
+      navFavoritesLink.addEventListener('click', (e) => {
+        e.preventDefault();
+        const feat = document.getElementById('featured-products');
+        if (feat) feat.scrollIntoView({ behavior: 'smooth' });
+      });
+    }
+
+    // ===== INIT =====
+    Cart.updateBadge();
+    loadCategories();
+    loadFeatured();
+    loadNew();
+    loadPromos();
+  </script>
+
+  <!-- Lenis Smooth Scroll -->
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+
+  <!-- GSAP + ScrollTrigger + Flip -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/Flip.min.js"></script>
+  <script src="js/gsap-animations.js"></script>
+  <script src="js/page-transitions.js"></script>
+
+  <!-- VIP CUSTOMER PROFILE MODAL -->
+  <div class="profile-modal-backdrop" id="profile-modal" onclick="if(event.target === this) closeProfileModal()">
+    <div class="profile-modal-dialog">
+      <button class="profile-modal-close" onclick="closeProfileModal()">✕</button>
+      <div class="profile-header">
+        <div class="profile-avatar">VIP</div>
+        <div class="profile-info">
+          <div class="profile-tier-badge">✦ THE C.I.U CLUB MEMBER</div>
+          <h3 class="profile-name">Hội Viên Thân Thiết</h3>
+          <p class="profile-email">member@theciu.vn · Hạng Kim Cương</p>
+        </div>
+      </div>
+      
+      <div class="profile-stats-grid">
+        <div class="profile-stat-box">
+          <div class="profile-stat-val">1.250</div>
+          <div class="profile-stat-lbl">Điểm tích luỹ</div>
+        </div>
+        <div class="profile-stat-box">
+          <div class="profile-stat-val">06</div>
+          <div class="profile-stat-lbl">Đơn đã hoàn tất</div>
+        </div>
+        <div class="profile-stat-box">
+          <div class="profile-stat-val">15%</div>
+          <div class="profile-stat-lbl">Đặc quyền giảm giá</div>
+        </div>
+      </div>
+
+      <div class="profile-menu-list">
+        <a href="order-tracking.html" class="profile-menu-item">
+          <span class="item-icon">📦</span>
+          <span class="item-text">Tra cứu tiến độ & lịch sử đơn hàng</span>
+          <span class="item-arrow">→</span>
+        </a>
+        <a href="#featured-products" class="profile-menu-item" onclick="closeProfileModal()">
+          <span class="item-icon">🤍</span>
+          <span class="item-text">Danh sách thiết kế yêu thích</span>
+          <span class="item-arrow">→</span>
+        </a>
+        <a href="admin.html" class="profile-menu-item">
+          <span class="item-icon">⚙️</span>
+          <span class="item-text">Cổng quản trị viên hệ thống (Admin)</span>
+          <span class="item-arrow">→</span>
+        </a>
+      </div>
+
+      <div class="profile-modal-footer">
+        <button class="btn btn-primary btn-full" onclick="closeProfileModal()">Đóng cửa sổ</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive Real Clothes Rail Engine -->
+  <script src="js/three-scene.js"></script>
+
+  <!-- THE C.I.U AI Stylist Chatbot -->
+  <script src="js/chatbot.js?v=2.0"></script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+[
+    {
+        "_id":  "KM01",
+        "ma_giam_gia":  "WELCOME10",
+        "gia_tri_giam":  10000,
+        "ngay_bat_dau":  "2026-01-01T00:00:00.000Z",
+        "ngay_ket_thuc":  "2026-12-31T23:59:59.000Z"
+    },
+    {
+        "_id":  "KM02",
+        "ma_giam_gia":  "SALE20K",
+        "gia_tri_giam":  20000,
+        "ngay_bat_dau":  "2026-05-01T00:00:00.000Z",
+        "ngay_ket_thuc":  "2026-11-30T23:59:59.000Z"
+    },
+    {
+        "_id":  "KM03",
+        "ma_giam_gia":  "VIP50K",
+        "gia_tri_giam":  50000,
+        "ngay_bat_dau":  "2026-01-01T00:00:00.000Z",
+        "ngay_ket_thuc":  "2026-12-31T23:59:59.000Z"
+    },
+    {
+        "_id":  "KM04",
+        "ma_giam_gia":  "FREESHIP",
+        "gia_tri_giam":  25000,
+        "ngay_bat_dau":  "2026-02-01T00:00:00.000Z",
+        "ngay_ket_thuc":  "2026-11-30T23:59:59.000Z"
+    },
+    {
+        "_id":  "KM05",
+        "ma_giam_gia":  "HE2026",
+        "gia_tri_giam":  30000,
+        "ngay_bat_dau":  "2026-04-01T00:00:00.000Z",
+        "ngay_ket_thuc":  "2026-08-31T23:59:59.000Z"
+    },
+    {
+        "_id":  "KM06",
+        "ma_giam_gia":  "TET2026",
+        "gia_tri_giam":  40000,
+        "ngay_bat_dau":  "2026-01-01T00:00:00.000Z",
+        "ngay_ket_thuc":  "2026-02-28T23:59:59.000Z"
+    },
+    {
+        "_id":  "KM07",
+        "ma_giam_gia":  "OLD2025",
+        "gia_tri_giam":  15000,
+        "ngay_bat_dau":  "2025-01-01T00:00:00.000Z",
+        "ngay_ket_thuc":  "2025-12-31T23:59:59.000Z"
+    },
+    {
+        "_id":  "KM08",
+        "ma_giam_gia":  "CUOINAM",
+        "gia_tri_giam":  35000,
+        "ngay_bat_dau":  "2026-10-01T00:00:00.000Z",
+        "ngay_ket_thuc":  "2026-12-31T23:59:59.000Z"
+    },
+    {
+        "ma_giam_gia":  "THUDONG2026",
+        "ngay_bat_dau":  "2026-10-01T00:00:00.000Z",
+        "gia_tri_giam":  50000,
+        "_id":  "KM09",
+        "ngay_ket_thuc":  "2026-12-31T23:59:59.000Z"
+    },
+    {
+        "ma_giam_gia":  "EXWARM100",
+        "ngay_bat_dau":  "2026-10-15T00:00:00.000Z",
+        "gia_tri_giam":  100000,
+        "_id":  "KM10",
+        "ngay_ket_thuc":  "2026-11-30T23:59:59.000Z"
+    }
+]

@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Giỏ hàng của bạn - THE C.I.U</title>
+  <meta name="description" content="Xem và quản lý sản phẩm trong giỏ hàng của bạn tại THE C.I.U. Miễn phí vận chuyển cho đơn hàng từ 299.000đ.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌸</text></svg>">
+</head>
+<body>
+  <!-- HEADER -->
+  <header id="header">
+    <div class="container">
+      <div class="header-inner">
+        <div class="header-logo">
+          <a href="index.html" class="logo-text">THE C.I.U<span class="logo-dot"></span></a>
+        </div>
+        <nav class="header-nav">
+          <a href="index.html" class="nav-link">Trang chủ</a>
+          <a href="products.html" class="nav-link">Sản phẩm</a>
+          <a href="cart.html" class="nav-link active">Giỏ hàng</a>
+          <a href="favorites.html" class="nav-link">Yêu thích</a>
+        </nav>
+        <div class="header-actions">
+          <div class="header-search">
+            <span style="display:flex;align-items:center;color:var(--text-muted);">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+            </span>
+            <input type="text" id="header-search-input" placeholder="Tìm kiếm sản phẩm..." autocomplete="off">
+          </div>
+          <button class="icon-btn" id="cart-btn" title="Giỏ hàng">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+            <span id="cart-badge" style="display:none">0</span>
+          </button>
+          <a href="admin.html" class="icon-btn" title="Cổng Quản trị viên (Admin)" style="color:var(--accent);">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><circle cx="12" cy="11" r="3"/></svg>
+          </a>
+          <button class="mobile-menu-btn" id="mobile-menu-btn">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- CART DRAWER -->
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <aside class="cart-drawer" id="cart-drawer">
+    <div class="cart-header">
+      <span class="cart-header-title">Giỏ hàng của bạn</span>
+      <button class="cart-close" id="cart-close">✕</button>
+    </div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-footer" id="cart-footer"></div>
+  </aside>
+
+  <!-- MAIN CART PAGE -->
+  <main style="padding-top: calc(var(--header-height) + 32px); min-height: 80vh; background: #fafafa;">
+    <div class="container" style="padding-bottom: 60px;">
+      <!-- Breadcrumb -->
+      <nav style="display:flex; gap:8px; font-size:13px; color:var(--text-muted); margin-bottom:24px;">
+        <a href="index.html" style="color:var(--text-secondary);">Trang chủ</a>
+        <span>/</span>
+        <span style="color:var(--black); font-weight:600;">Giỏ hàng</span>
+      </nav>
+
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:32px; border-bottom:1px solid var(--border); padding-bottom:16px;">
+        <h1 style="font-family:var(--font-display); font-size:28px; font-weight:700;">Giỏ hàng của bạn</h1>
+        <button id="btn-clear-cart" class="btn btn-secondary btn-sm" onclick="clearFullCart()">Xóa toàn bộ</button>
+      </div>
+
+      <div id="cart-page-content" class="checkout-grid">
+        <!-- List of Items -->
+        <div class="checkout-section" style="padding: 24px;">
+          <div id="cart-table-container">
+            <!-- Render items here -->
+          </div>
+          <div style="margin-top: 24px; display:flex; justify-content:space-between; align-items:center;">
+            <a href="products.html" class="btn btn-secondary">← Tiếp tục mua sắm</a>
+          </div>
+        </div>
+
+        <!-- Summary & Checkout Sidebar -->
+        <div class="order-summary" style="top: calc(var(--header-height) + 20px);">
+          <h3 class="checkout-section-title" style="margin-bottom: 20px;">Tóm tắt đơn hàng</h3>
+          
+          <div class="summary-row">
+            <span>Tạm tính (<span id="summary-count">0</span> sản phẩm):</span>
+            <span id="summary-subtotal" class="font-bold">0 ₫</span>
+          </div>
+          <div class="summary-row">
+            <span>Phí vận chuyển:</span>
+            <span id="summary-shipping" style="color: var(--success); font-weight: 600;">Miễn phí</span>
+          </div>
+
+          <div class="summary-row total">
+            <span>Tổng cộng:</span>
+            <span id="summary-total" style="color: var(--accent); font-size: 22px;">0 ₫</span>
+          </div>
+
+          <div style="margin-top: 24px;">
+            <a href="checkout.html" id="btn-checkout-link" class="btn btn-primary w-full" style="text-align: center; padding: 14px;">
+              Tiến hành thanh toán →
+            </a>
+          </div>
+
+          <div style="margin-top: 24px; padding-top: 20px; border-top: 1px dashed var(--border); font-size: 13px; color: var(--text-muted); line-height: 2;">
+            <p style="display:flex;align-items:center;gap:8px;">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+              Cam kết hàng chính hãng 100%
+            </p>
+            <p style="display:flex;align-items:center;gap:8px;">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 4-4 4 4"/><path d="M7 5v10a4 4 0 0 0 4 4h10"/><path d="m21 15-4 4-4-4"/><path d="M17 19V9a4 4 0 0 0-4-4H3"/></svg>
+              Đổi trả dễ dàng trong vòng 7 ngày
+            </p>
+            <p style="display:flex;align-items:center;gap:8px;">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
+              Hỗ trợ nhanh qua Hotline 1900 6868
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Empty State -->
+      <div id="cart-empty-view" class="empty-state" style="display: none; background: #fff; border-radius: var(--radius-md); border: 1px solid var(--border); margin-top: 20px;">
+        <div class="empty-state-icon" style="font-size:0;">
+          <svg width="72" height="72" viewBox="0 0 24 24" fill="none" stroke="#C9A46A" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" style="margin:0 auto 24px;display:block;"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        </div>
+        <h2 class="empty-state-title">Giỏ hàng của bạn đang trống</h2>
+        <p class="empty-state-desc">Hãy khám phá các bộ sưu tập thời trang cao cấp và chọn cho mình trang phục ưng ý nhé!</p>
+        <a href="products.html" class="btn btn-primary" style="display: inline-block;">Khám phá sản phẩm ngay</a>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-logo">THE C.I.U</div>
+          <p class="footer-brand-desc">Thương hiệu thời trang nữ trẻ trung, hiện đại và dẫn đầu xu hướng Gen-Z. Tự tin thể hiện phong cách của riêng bạn.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-link">FB</a>
+            <a href="#" class="social-link">IG</a>
+            <a href="#" class="social-link">TT</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title">Khám phá</div>
+          <div class="footer-links">
+            <a href="products.html?danhmuc=DM01" class="footer-link">Áo thun & Baby Tee</a>
+            <a href="products.html?danhmuc=DM02" class="footer-link">Áo sơ mi & Kiểu</a>
+            <a href="products.html?danhmuc=DM05" class="footer-link">Váy & Đầm tiểu thư</a>
+            <a href="products.html?danhmuc=DM07" class="footer-link">Set bộ & Yếm dạo phố</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title">Hỗ trợ khách hàng</div>
+          <div class="footer-links">
+            <a href="order-tracking.html" class="footer-link">Tra cứu đơn hàng</a>
+            <a href="#" class="footer-link">Chính sách đổi trả</a>
+            <a href="#" class="footer-link">Hướng dẫn chọn size</a>
+            <a href="#" class="footer-link">Bảo mật thông tin</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title">Liên hệ</div>
+          <div class="footer-links">
+            <span class="footer-link" style="display:flex;align-items:center;gap:6px;">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              73 Nguyễn Gia Trí, P.25, Bình Thạnh, TP.HCM
+            </span>
+            <span class="footer-link" style="display:flex;align-items:center;gap:6px;">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              Hotline: 070 790 5599
+            </span>
+            <span class="footer-link" style="display:flex;align-items:center;gap:6px;">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              cskh@theciu.vn
+            </span>
+            <a href="admin.html" class="footer-link" style="display:inline-flex;align-items:center;gap:6px;color:var(--accent); font-weight:600; margin-top:8px;">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg>
+              Cổng Quản Trị Viên
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>© 2026 THE C.I.U Fashion. Báo cáo Đồ án NoSQL MongoDB - Hồ Thị Mỹ Duyên.</div>
+        <div>Thiết kế & Xây dựng chuyên nghiệp</div>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast-container"></div>
+
+  <script src="js/api.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/cart.js"></script>
+  <script>
+    async function renderFullCart() {
+      const items = Cart.get();
+      const contentEl = document.getElementById('cart-page-content');
+      const emptyEl = document.getElementById('cart-empty-view');
+      const tableContainer = document.getElementById('cart-table-container');
+
+      if (!items || items.length === 0) {
+        contentEl.style.display = 'none';
+        emptyEl.style.display = 'block';
+        document.getElementById('btn-clear-cart').style.display = 'none';
+        Cart.updateBadge();
+        return;
+      }
+
+      contentEl.style.display = 'grid';
+      emptyEl.style.display = 'none';
+      document.getElementById('btn-clear-cart').style.display = 'inline-block';
+
+      const hasOutOfStock = items.some(i => i.isOutOfStock || i.ton_kho <= 0);
+
+      let html = '';
+      if (hasOutOfStock) {
+        html += `
+          <div style="background:#FEF2F2; border:1px solid #FCA5A5; color:#B91C1C; padding:14px 18px; border-radius:var(--radius-sm); margin-bottom:16px; font-size:14px; display:flex; align-items:center; gap:10px;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;"><circle cx="12" cy="12" r="10"/><line x1="12" x2="12" y1="8" y2="12"/><line x1="12" x2="12.01" y1="16" y2="16"/></svg>
+            <div><strong>Cảnh báo tồn kho:</strong> Có sản phẩm trong giỏ đã hết hàng. Bạn vui lòng xóa món đồ hết hàng để tiến hành thanh toán nhé!</div>
+          </div>
+        `;
+      }
+
+      html += `<div style="display:flex; flex-direction:column; gap:16px;">`;
+
+      items.forEach(item => {
+        const itemTotal = item.gia_ban * item.so_luong;
+        const isItemOutOfStock = item.isOutOfStock || item.ton_kho <= 0;
+
+        html += `
+          <div style="display:flex; gap:16px; align-items:center; padding:16px; border:${isItemOutOfStock ? '1.5px solid #F87171' : '1px solid var(--border)'}; border-radius:var(--radius-sm); background:${isItemOutOfStock ? '#FFFBFB' : '#fff'};">
+            <a href="product-detail.html?id=${item.sanpham_id}" style="flex-shrink:0; position:relative;">
+              <img src="${item.hinh_anh || getProductImage(item.sanpham_id)}" alt="${item.ten_sanpham}" 
+                   style="width:80px; height:100px; object-fit:cover; border-radius:var(--radius-sm); ${isItemOutOfStock ? 'opacity:0.6; filter:grayscale(40%);' : ''}"
+                   onerror="this.src='https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=400&q=80'">
+            </a>
+            <div style="flex:1;">
+              <a href="product-detail.html?id=${item.sanpham_id}" style="font-weight:600; font-size:16px; color:var(--black); margin-bottom:4px; display:block;">
+                ${item.ten_sanpham}
+              </a>
+              <div style="font-size:13px; color:var(--text-muted); margin-bottom:6px;">
+                Phân loại: <strong style="color:var(--text-secondary);">${item.mau} / Size ${item.size}</strong> 
+                <span style="margin-left:12px; color:${isItemOutOfStock ? '#DC2626' : 'var(--text-muted)'}; font-weight:${isItemOutOfStock ? '700' : 'normal'};">
+                  (${isItemOutOfStock ? 'TẠM HẾT HÀNG' : `Còn lại: ${item.ton_kho}`})
+                </span>
+              </div>
+              ${isItemOutOfStock ? `
+                <div style="display:inline-block; font-size:11px; font-weight:700; color:#DC2626; background:#FEE2E2; padding:2px 8px; border-radius:4px; margin-bottom:6px;">
+                  ⚠️ ĐÃ HẾT HÀNG TRONG KHO
+                </div>
+              ` : ''}
+              <div style="font-weight:700; color:var(--accent); font-size:15px;">
+                ${formatVND(item.gia_ban)}
+              </div>
+            </div>
+
+            <div style="display:flex; align-items:center; gap:8px;">
+              <div class="cart-qty">
+                <button class="cart-qty-btn" onclick="changeQty('${item.sanpham_id}', '${item.size}', '${item.mau}', ${item.so_luong - 1})">-</button>
+                <span class="cart-qty-num">${item.so_luong}</span>
+                <button class="cart-qty-btn ${isItemOutOfStock ? 'disabled' : ''}" ${isItemOutOfStock ? 'disabled' : ''} onclick="${isItemOutOfStock ? `showToast('Sản phẩm đã hết hàng trong kho', 'warning')` : `changeQty('${item.sanpham_id}', '${item.size}', '${item.mau}', ${item.so_luong + 1})`}">+</button>
+              </div>
+            </div>
+
+            <div style="text-align:right; min-width:110px;">
+              <div style="font-weight:700; font-size:16px; color:var(--black);">${formatVND(itemTotal)}</div>
+              <button onclick="removeItem('${item.sanpham_id}', '${item.size}', '${item.mau}')" 
+                      style="background:none; border:none; color:var(--danger); font-size:13px; cursor:pointer; margin-top:6px; padding:2px 4px; display:inline-flex; align-items:center; gap:4px;">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/></svg>
+                Xóa
+              </button>
+            </div>
+          </div>
+        `;
+      });
+
+      html += `</div>`;
+      tableContainer.innerHTML = html;
+
+      // Update Summary
+      const total = Cart.getTotal();
+      const count = Cart.getCount();
+      document.getElementById('summary-count').textContent = count;
+      document.getElementById('summary-subtotal').textContent = formatVND(total);
+      document.getElementById('summary-total').textContent = formatVND(total);
+      Cart.updateBadge();
+
+      // Cập nhật trạng thái nút thanh toán
+      const checkoutBtn = document.getElementById('btn-checkout-link');
+      if (checkoutBtn) {
+        if (hasOutOfStock) {
+          checkoutBtn.style.opacity = '0.5';
+          checkoutBtn.style.cursor = 'not-allowed';
+          checkoutBtn.title = 'Vui lòng xóa sản phẩm hết hàng trước khi thanh toán';
+          checkoutBtn.onclick = (e) => {
+            e.preventDefault();
+            showToast('Giỏ hàng có sản phẩm đã hết hàng. Vui lòng bấm "Xóa" món đồ đó để tiếp tục!', 'warning');
+          };
+        } else {
+          checkoutBtn.style.opacity = '1';
+          checkoutBtn.style.cursor = 'pointer';
+          checkoutBtn.title = '';
+          checkoutBtn.onclick = null;
+        }
+      }
+    }
+
+    function changeQty(id, size, mau, newQty) {
+      Cart.updateQuantity(id, size, mau, newQty);
+      renderFullCart();
+    }
+
+    function removeItem(id, size, mau) {
+      Cart.remove(id, size, mau);
+      renderFullCart();
+    }
+
+    function clearFullCart() {
+      if (confirm('Bạn có chắc chắn muốn làm trống toàn bộ giỏ hàng không?')) {
+        Cart.clear();
+        renderFullCart();
+      }
+    }
+
+    // Search header Enter
+    document.getElementById('header-search-input')?.addEventListener('keypress', (e) => {
+      if (e.key === 'Enter') {
+        const val = e.target.value.trim();
+        if (val) window.location.href = `products.html?search=${encodeURIComponent(val)}`;
+      }
+    });
+
+    // Mobile menu toggle
+    document.getElementById('mobile-menu-btn')?.addEventListener('click', () => {
+      const nav = document.querySelector('.header-nav');
+      if (nav) nav.style.display = nav.style.display === 'flex' ? 'none' : 'flex';
+    });
+
+    // Init
+    window.addEventListener('DOMContentLoaded', async () => {
+      renderFullCart();
+      // Đồng bộ tồn kho từ backend thời gian thực
+      if (Cart.syncWithServer) {
+        const { hasChanges } = await Cart.syncWithServer();
+        if (hasChanges) {
+          renderFullCart();
+        }
+      }
+    });
+    window.addEventListener('cartUpdated', () => renderFullCart());
+  </script>
+
+  <!-- GSAP + ScrollTrigger -->
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/gsap-animations.js"></script>
+  <script src="js/page-transitions.js"></script>
+  <!-- THE C.I.U AI Stylist Chatbot -->
+  <script src="js/chatbot.js?v=2.0"></script>
+</body>
+</html>

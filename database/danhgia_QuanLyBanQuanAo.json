@@ -1,0 +1,324 @@
+[
+    {
+        "_id":  "DG001",
+        "sanpham_id":  "SP008",
+        "khachhang_id":  "KH004",
+        "so_sao":  4,
+        "noi_dung":  "Đúng mẫu mô tả, giao hàng tốt"
+    },
+    {
+        "_id":  "DG002",
+        "sanpham_id":  "SP015",
+        "khachhang_id":  "KH007",
+        "so_sao":  5,
+        "noi_dung":  "Đường may chắc chắn"
+    },
+    {
+        "_id":  "DG003",
+        "sanpham_id":  "SP022",
+        "khachhang_id":  "KH010",
+        "so_sao":  3,
+        "noi_dung":  "Màu sắc giống hình"
+    },
+    {
+        "_id":  "DG004",
+        "sanpham_id":  "SP001",
+        "khachhang_id":  "KH013",
+        "so_sao":  4,
+        "noi_dung":  "Sản phẩm vừa vặn"
+    },
+    {
+        "_id":  "DG005",
+        "sanpham_id":  "SP008",
+        "khachhang_id":  "KH016",
+        "so_sao":  5,
+        "noi_dung":  "Chất lượng phù hợp giá tiền"
+    },
+    {
+        "_id":  "DG006",
+        "sanpham_id":  "SP015",
+        "khachhang_id":  "KH019",
+        "so_sao":  4,
+        "noi_dung":  "Đóng gói cẩn thận"
+    },
+    {
+        "_id":  "DG007",
+        "sanpham_id":  "SP022",
+        "khachhang_id":  "KH002",
+        "so_sao":  5,
+        "noi_dung":  "Kiểu dáng đẹp"
+    },
+    {
+        "_id":  "DG008",
+        "sanpham_id":  "SP001",
+        "khachhang_id":  "KH005",
+        "so_sao":  3,
+        "noi_dung":  "Chất vải đẹp, mặc thoải mái"
+    },
+    {
+        "_id":  "DG009",
+        "sanpham_id":  "SP008",
+        "khachhang_id":  "KH008",
+        "so_sao":  4,
+        "noi_dung":  "Đúng mẫu mô tả, giao hàng tốt"
+    },
+    {
+        "_id":  "DG010",
+        "sanpham_id":  "SP015",
+        "khachhang_id":  "KH011",
+        "so_sao":  5,
+        "noi_dung":  "Đường may chắc chắn"
+    },
+    {
+        "_id":  "DG011",
+        "sanpham_id":  "SP022",
+        "khachhang_id":  "KH014",
+        "so_sao":  4,
+        "noi_dung":  "Màu sắc giống hình"
+    },
+    {
+        "_id":  "DG012",
+        "sanpham_id":  "SP001",
+        "khachhang_id":  "KH017",
+        "so_sao":  5,
+        "noi_dung":  "Sản phẩm vừa vặn"
+    },
+    {
+        "_id":  "DG013",
+        "sanpham_id":  "SP008",
+        "khachhang_id":  "KH020",
+        "so_sao":  3,
+        "noi_dung":  "Chất lượng phù hợp giá tiền"
+    },
+    {
+        "_id":  "DG014",
+        "sanpham_id":  "SP015",
+        "khachhang_id":  "KH003",
+        "so_sao":  4,
+        "noi_dung":  "Đóng gói cẩn thận"
+    },
+    {
+        "_id":  "DG015",
+        "sanpham_id":  "SP022",
+        "khachhang_id":  "KH006",
+        "so_sao":  5,
+        "noi_dung":  "Kiểu dáng đẹp"
+    },
+    {
+        "_id":  "DG016",
+        "sanpham_id":  "SP001",
+        "khachhang_id":  "KH009",
+        "so_sao":  4,
+        "noi_dung":  "Chất vải đẹp, mặc thoải mái"
+    },
+    {
+        "_id":  "DG017",
+        "sanpham_id":  "SP008",
+        "khachhang_id":  "KH012",
+        "so_sao":  5,
+        "noi_dung":  "Đúng mẫu mô tả, giao hàng tốt"
+    },
+    {
+        "_id":  "DG018",
+        "sanpham_id":  "SP015",
+        "khachhang_id":  "KH015",
+        "so_sao":  3,
+        "noi_dung":  "Đường may chắc chắn"
+    },
+    {
+        "_id":  "DG019",
+        "sanpham_id":  "SP022",
+        "khachhang_id":  "KH018",
+        "so_sao":  4,
+        "noi_dung":  "Màu sắc giống hình"
+    },
+    {
+        "_id":  "DG020",
+        "sanpham_id":  "SP001",
+        "khachhang_id":  "KH001",
+        "so_sao":  5,
+        "noi_dung":  "Sản phẩm vừa vặn"
+    },
+    {
+        "_id":  "DG021",
+        "sanpham_id":  "SP008",
+        "khachhang_id":  "KH004",
+        "so_sao":  4,
+        "noi_dung":  "Chất lượng phù hợp giá tiền"
+    },
+    {
+        "_id":  "DG022",
+        "sanpham_id":  "SP015",
+        "khachhang_id":  "KH007",
+        "so_sao":  5,
+        "noi_dung":  "Đóng gói cẩn thận"
+    },
+    {
+        "_id":  "DG023",
+        "sanpham_id":  "SP022",
+        "khachhang_id":  "KH010",
+        "so_sao":  3,
+        "noi_dung":  "Kiểu dáng đẹp"
+    },
+    {
+        "_id":  "DG024",
+        "sanpham_id":  "SP001",
+        "khachhang_id":  "KH013",
+        "so_sao":  4,
+        "noi_dung":  "Chất vải đẹp, mặc thoải mái"
+    },
+    {
+        "_id":  "DG025",
+        "sanpham_id":  "SP008",
+        "khachhang_id":  "KH016",
+        "so_sao":  5,
+        "noi_dung":  "Đúng mẫu mô tả, giao hàng tốt"
+    },
+    {
+        "_id":  "DG026",
+        "sanpham_id":  "SP015",
+        "khachhang_id":  "KH019",
+        "so_sao":  4,
+        "noi_dung":  "Đường may chắc chắn"
+    },
+    {
+        "_id":  "DG027",
+        "sanpham_id":  "SP022",
+        "khachhang_id":  "KH002",
+        "so_sao":  5,
+        "noi_dung":  "Màu sắc giống hình"
+    },
+    {
+        "_id":  "DG028",
+        "sanpham_id":  "SP001",
+        "khachhang_id":  "KH005",
+        "so_sao":  3,
+        "noi_dung":  "Sản phẩm vừa vặn"
+    },
+    {
+        "_id":  "DG029",
+        "sanpham_id":  "SP008",
+        "khachhang_id":  "KH008",
+        "so_sao":  4,
+        "noi_dung":  "Chất lượng phù hợp giá tiền"
+    },
+    {
+        "_id":  "DG030",
+        "sanpham_id":  "SP015",
+        "khachhang_id":  "KH011",
+        "so_sao":  5,
+        "noi_dung":  "Đóng gói cẩn thận"
+    },
+    {
+        "_id":  "DG031",
+        "sanpham_id":  "SP022",
+        "khachhang_id":  "KH014",
+        "so_sao":  4,
+        "noi_dung":  "Kiểu dáng đẹp"
+    },
+    {
+        "_id":  "DG032",
+        "sanpham_id":  "SP001",
+        "khachhang_id":  "KH017",
+        "so_sao":  5,
+        "noi_dung":  "Chất vải đẹp, mặc thoải mái"
+    },
+    {
+        "_id":  "DG033",
+        "sanpham_id":  "SP008",
+        "khachhang_id":  "KH020",
+        "so_sao":  3,
+        "noi_dung":  "Đúng mẫu mô tả, giao hàng tốt"
+    },
+    {
+        "_id":  "DG034",
+        "sanpham_id":  "SP015",
+        "khachhang_id":  "KH003",
+        "so_sao":  4,
+        "noi_dung":  "Đường may chắc chắn"
+    },
+    {
+        "_id":  "DG035",
+        "sanpham_id":  "SP022",
+        "khachhang_id":  "KH006",
+        "so_sao":  5,
+        "noi_dung":  "Màu sắc giống hình"
+    },
+    {
+        "_id":  "DG036",
+        "sanpham_id":  "SP001",
+        "khachhang_id":  "KH009",
+        "so_sao":  4,
+        "noi_dung":  "Sản phẩm vừa vặn"
+    },
+    {
+        "_id":  "DG026",
+        "sanpham_id":  "SP029",
+        "khachhang_id":  "KH003",
+        "so_sao":  5,
+        "noi_dung":  "Áo khoác Daily Wear trượt nước cực tốt, đi mưa phùn không bị ướt, màu đen nam tính rất đẹp."
+    },
+    {
+        "_id":  "DG027",
+        "sanpham_id":  "SP031",
+        "khachhang_id":  "KH009",
+        "so_sao":  5,
+        "noi_dung":  "Áo phao siêu nhẹ nhưng giữ nhiệt rất ấm, bông chần êm ái, form chuẩn dáng người Việt."
+    },
+    {
+        "_id":  "DG028",
+        "sanpham_id":  "SP036",
+        "khachhang_id":  "KH004",
+        "so_sao":  5,
+        "noi_dung":  "Áo giữ nhiệt Ex-Warm mặc ôm sát nhẹ nhàng, không bị cộm bí, chất lượng vượt mong đợi."
+    },
+    {
+        "_id":  "DG029",
+        "sanpham_id":  "SP044",
+        "khachhang_id":  "KH008",
+        "so_sao":  5,
+        "noi_dung":  "Quần kaki Excool co giãn thoải mái tuyệt đối, ngồi làm việc cả ngày không bị nhăn hay gò bó."
+    },
+    {
+        "_id":  "DG030",
+        "sanpham_id":  "SP034",
+        "khachhang_id":  "KH014",
+        "so_sao":  5,
+        "noi_dung":  "Áo khoác Studio tôn dáng eo cực kỳ, chất vải mềm mát tập gym ai cũng hỏi mua ở đâu."
+    },
+    {
+        "_id":  "DG031",
+        "sanpham_id":  "SP048",
+        "khachhang_id":  "KH005",
+        "so_sao":  4,
+        "noi_dung":  "Quần legging Motion cạp cao nén bụng tốt, vải dày dặn không lo lộ khuyết điểm."
+    },
+    {
+        "_id":  "DG032",
+        "sanpham_id":  "SP038",
+        "khachhang_id":  "KH001",
+        "so_sao":  5,
+        "noi_dung":  "Áo hoodie nỉ bông ấm áp, phom rộng đứng phom streetwear chuẩn gu."
+    },
+    {
+        "_id":  "DG033",
+        "sanpham_id":  "SP050",
+        "khachhang_id":  "KH019",
+        "so_sao":  5,
+        "noi_dung":  "Chân váy xếp ly có quần trong rất an tâm, mặc đánh pickleball cực kỳ tiện và xinh."
+    },
+    {
+        "_id":  "DG034",
+        "sanpham_id":  "SP051",
+        "khachhang_id":  "KH012",
+        "so_sao":  5,
+        "noi_dung":  "Đầm len dệt kim suông cổ lọ chất len mịn màng, mặc mùa đông phối áo khoác rất sang."
+    },
+    {
+        "_id":  "DG035",
+        "sanpham_id":  "SP045",
+        "khachhang_id":  "KH011",
+        "so_sao":  4,
+        "noi_dung":  "Quần jeans Copper denim vải đanh dày dặn, form OG slim tôn dáng chân."
+    }
+]
